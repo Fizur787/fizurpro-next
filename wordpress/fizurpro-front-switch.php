@@ -18,6 +18,10 @@ const FZS_STATE = 'on';
 const FZS_FOLDER = 'fp-front';
 /** While set, only visitors with this cookie (=1) see the new front end. Empty string = everyone. */
 const FZS_TEST_COOKIE = '';
+/** Old addresses that moved: old path (no slashes) => new path. */
+const FZS_REDIRECTS = array(
+	'ai-automation' => '/services/ai-workflow-automation/',
+);
 
 function fzs_rules() {
 	$dir = rtrim( ABSPATH, '/' ) . '/' . FZS_FOLDER;
@@ -34,6 +38,11 @@ function fzs_rules() {
 		// Direct visits to the folder go to the clean address.
 		'RewriteCond %{THE_REQUEST} \s/' . $f . '/([^\s?]*)',
 		'RewriteRule ^' . $f . '/ /%1 [R=301,L]',
+	);
+	foreach ( FZS_REDIRECTS as $old => $new ) {
+		$lines[] = 'RewriteRule ^' . preg_quote( $old, '/' ) . '/?$ ' . $new . ' [R=301,L]';
+	}
+	$lines = array_merge( $lines, array(
 		// Pages: /about/ -> /next/about/index.html when the front end has that page.
 		'RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$',
 		$skip,
@@ -48,7 +57,7 @@ function fzs_rules() {
 		'RewriteRule ^ /' . FZS_FOLDER . '%{REQUEST_URI} [L]',
 		'</IfModule>',
 		'# END FizurPro Next',
-	);
+	) );
 	return implode( "\n", $lines ) . "\n";
 }
 
