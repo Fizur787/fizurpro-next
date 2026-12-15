@@ -1,7 +1,7 @@
 name: Build staging preview
 
 # Builds the static preview with live WordPress content and publishes it to the
-# `preview-build` branch, which Hostinger serves at staging.fizurpro.com/next/.
+# `preview-build` branch, which Hostinger serves at staging.fizurpro.com/preview/.
 on:
   push:
     branches: [main]
