@@ -19,5 +19,5 @@ export default function Account() {
 <button type="submit">Sign in</button>
 <p class="acc-note">No account yet? <a href="${BP}/contact/">Contact us</a> and we'll set one up.</p>
 </form></section>`;
-  return <Shell active="" body={body} />;
+  return <Shell active="account" body={body} />;
 }
