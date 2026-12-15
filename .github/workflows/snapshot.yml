@@ -23,6 +23,10 @@ jobs:
               -R 'jpg,jpeg,png,gif,webp,svg,ico,mp4,webm,woff,woff2,ttf,eot,otf' \
               --user-agent="Mozilla/5.0 (snapshot)" "https://fizurpro.com/$p/" || true
           done
+          # Every blog post's HTML only (no assets), to compare SEO tags with the Next.js build.
+          curl -s --retry 4 "https://fizurpro.com/wp-json/wp/v2/posts?per_page=100&_fields=slug" | grep -o '"slug":"[^"]*"' | cut -d'"' -f4 | while read s; do
+            mkdir -p "$s" && curl -s --retry 4 -A "Mozilla/5.0 (snapshot)" "https://fizurpro.com/$s/" -o "$s/index.html" || true
+          done
           curl -s --retry 4 "https://fizurpro.com/wp-json/wp/v2/pages?per_page=100&_fields=id,slug,link,title,template" > pages.json || true
           find . -type f | sort > ../files.txt
           cat ../files.txt
