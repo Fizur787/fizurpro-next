@@ -1,0 +1,60 @@
+// WordPress REST API client. WordPress (fizurpro.com) stays the content back end.
+const WP_URL = (process.env.WP_URL || "https://fizurpro.com").replace(/\/$/, "");
+const OFFLINE = process.env.WP_OFFLINE === "1"; // local builds without network
+
+export type WPPost = {
+  id: number;
+  slug: string;
+  date: string;
+  link: string;
+  title: { rendered: string };
+  excerpt: { rendered: string };
+  content: { rendered: string };
+  yoast_head_json?: unknown;
+};
+
+async function wp<T>(path: string, fallback: T): Promise<T> {
+  if (OFFLINE) return fallback;
+  const res = await fetch(`${WP_URL}/wp-json/wp/v2/${path}`, {
+    headers: { Accept: "application/json" },
+    cache: "force-cache",
+  });
+  if (!res.ok) throw new Error(`WordPress API ${res.status} for ${path}`);
+  return res.json() as Promise<T>;
+}
+
+const FIELDS = "id,slug,date,link,title,excerpt,content";
+
+/** All published posts, newest first (pages through the API). */
+export async function getPosts(): Promise<WPPost[]> {
+  const all: WPPost[] = [];
+  for (let page = 1; page <= 20; page++) {
+    const batch = await wp<WPPost[]>(`posts?per_page=100&page=${page}&_fields=${FIELDS}`, []);
+    all.push(...batch);
+    if (batch.length < 100) break;
+  }
+  return all;
+}
+
+export async function getPost(slug: string): Promise<WPPost | null> {
+  const list = await wp<WPPost[]>(`posts?slug=${encodeURIComponent(slug)}&_fields=${FIELDS}`, []);
+  return list[0] ?? null;
+}
+
+export async function getPage(slug: string): Promise<WPPost | null> {
+  const list = await wp<WPPost[]>(`pages?slug=${encodeURIComponent(slug)}&_fields=${FIELDS}`, []);
+  return list[0] ?? null;
+}
+
+/** Strip tags and decode the few entities WordPress uses in titles/excerpts. */
+export function plain(html: string): string {
+  return html
+    .replace(/<[^>]+>/g, "")
+    .replace(/&#8217;|&rsquo;/g, "’").replace(/&#8216;/g, "‘")
+    .replace(/&#8220;|&#8221;/g, '"').replace(/&#8211;/g, "–").replace(/&#8212;/g, "—")
+    .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/&#038;/g, "&").replace(/\[&hellip;\]|&hellip;/g, "…")
+    .trim();
+}
+
+export const fmtDate = (d: string) =>
+  new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
