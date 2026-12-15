@@ -30,11 +30,16 @@ jobs:
         env:
           WP_URL: https://fizurpro.com
       - name: Publish to preview-build branch
+        # Add a commit on top of the branch (no force push), so Hostinger's git pull can fast-forward.
         run: |
-          cd out
-          git init -q -b preview-build
+          REMOTE="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 --branch preview-build "$REMOTE" pub || { mkdir pub && git -C pub init -q -b preview-build; }
+          find pub -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a out/. pub/
+          cd pub
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add -A
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
           git commit -qm "Preview build ${GITHUB_SHA::7}"
-          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" preview-build
+          git push "$REMOTE" HEAD:preview-build
