@@ -111,3 +111,12 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 .clients .cl-card small{margin-top:6px}
 .clients .cl-card i{position:absolute;top:12px;right:14px;margin:0}
 @media(max-width:640px){.clients .cl-card{min-width:210px;width:210px}}
+/* AI card: the cursor glides to the Automate button, clicks it, then drifts off. */
+@media (prefers-reduced-motion:no-preference){
+.f-panel .cursor{animation:fp-cur 5.2s cubic-bezier(.45,.05,.35,1) infinite;translate:none;scale:1;z-index:3}
+.f-panel .cursor::after{content:"";position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.85);opacity:0;animation:fp-ring 5.2s ease-out infinite}
+.f-panel .automate{animation:pulse 2.4s ease-in-out infinite,fp-press 5.2s ease-in-out infinite}
+@keyframes fp-cur{0%{left:82%;top:104%;opacity:0;scale:1}8%{opacity:1}26%{left:58%;top:74%}44%{left:24%;top:83%;scale:1}49%{left:24%;top:83.6%;scale:.78}54%{left:24%;top:83%;scale:1}66%{left:25%;top:82%;rotate:0deg}84%{left:66%;top:62%;opacity:1;rotate:-6deg}100%{left:82%;top:104%;opacity:0;rotate:0deg}}
+@keyframes fp-ring{0%,47%{opacity:0;scale:.3}50%{opacity:.9;scale:.6}64%,100%{opacity:0;scale:1.9}}
+@keyframes fp-press{0%,46%,58%,100%{scale:1;filter:none}50%{scale:.94;filter:brightness(1.25)}}
+}
