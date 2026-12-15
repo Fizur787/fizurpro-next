@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /wp-admin/admin-ajax.php
+Disallow: /wp-admin/
+
+Sitemap: https://fizurpro.com/sitemap.xml
