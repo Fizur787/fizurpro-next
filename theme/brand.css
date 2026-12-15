@@ -78,4 +78,4 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 .admin-bar .nav{top:44px}@media(max-width:782px){.admin-bar .nav{top:58px}}
 
 /* Centre the main menu links in the header bar on wide screens. */
-@media(min-width:1100px){.nav-links{position:absolute;left:50%;transform:translateX(-50%);margin:0}}
+@media(min-width:1100px){.nav-links{position:absolute;left:50%;transform:translateX(-50%);margin:0}.nav-actions{margin-left:auto}}
