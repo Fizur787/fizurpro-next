@@ -43,6 +43,6 @@ export default async function Page({ params }: Props) {
 <h1 data-fade>${post.title.rendered}</h1>
 <div class="post-meta" data-fade><span>${fmtDate(post.date)}</span><span>${readMins(post)} min read</span></div></div></header>
 <section class="pg-sec"><div class="pg-in">${img ? `<div class="post-cover"><img src="${img}" alt=""></div>` : ""}
-<article class="prose">${post.content.rendered}</article></div></section>`;
+<article class="prose">${post.content.rendered.replace(/(href)="https:\/\/fizurpro\.com\/(?!wp-content|wp-json|wp-admin|wp-includes|crm)/g, `$1="${BP}/`)}</article></div></section>`;
   return <Shell active="insights" body={body} ld={postLd(post)} />;
 }

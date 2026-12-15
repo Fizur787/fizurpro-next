@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { WPPost, plain } from "./wp";
+import { WPPost, plain, getPostSeo } from "./wp";
 import { meta } from "./theme";
 import { cover } from "./cards";
 
@@ -12,15 +12,16 @@ export const robotsMeta: Metadata["robots"] = INDEXABLE
   ? { index: true, follow: true, "max-image-preview": "large" }
   : { index: false, follow: false };
 
-const short = (s: string, n = 160) => (s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "") + "…");
+const short = (s: string, n = 155) => (s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "").replace(/[.,;:!?]+$/, "") + "…");
 const postUrl = (p: WPPost) => `${SITE}/${p.slug}/`;
 
-export function postMeta(p: WPPost): Metadata {
+export async function postMeta(p: WPPost): Promise<Metadata> {
   const title = plain(p.title.rendered);
-  const description = short(plain(p.excerpt.rendered));
+  const seo = await getPostSeo(p.link);
+  const description = seo.description || short(plain(p.excerpt.rendered));
   const img = cover(p, "large");
   return {
-    title: { absolute: `${title} | FizurPro` },
+    title: { absolute: seo.title || `${title} | FizurPro` },
     description,
     alternates: { canonical: postUrl(p) },
     openGraph: { type: "article", siteName: "FizurPro", title, description, url: postUrl(p), images: img ? [img] : undefined,

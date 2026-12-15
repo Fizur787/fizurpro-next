@@ -72,3 +72,20 @@ export function plain(html: string): string {
 
 export const fmtDate = (d: string) =>
   new Date(d).toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+
+/** The SEO title and description WordPress prints for a post (set per post, not exposed in the REST API). */
+export async function getPostSeo(link: string): Promise<{ title?: string; description?: string }> {
+  if (process.env.WP_OFFLINE === "1") return {};
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const res = await fetch(link, { cache: "force-cache", signal: AbortSignal.timeout(30000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const head = (await res.text()).split("</head>")[0];
+      const pick = (re: RegExp) => { const m = head.match(re); return m ? plain(m[1]) : undefined; };
+      return { title: pick(/<title>([\s\S]*?)<\/title>/), description: pick(/<meta name="description" content="([^"]*)"/) };
+    } catch {
+      await new Promise((r) => setTimeout(r, attempt * 3000));
+    }
+  }
+  return {};
+}
