@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { BP, fontsHref, meta, tailHtml, analyticsHead, chatConfig } from "@/lib/theme";
+import { BP, fontsHref, meta, tailHtml, analyticsHead, chatConfig, fpVars } from "@/lib/theme";
 import { SITE, robotsMeta } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -23,6 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {fontsHref && <link rel="stylesheet" href={fontsHref} />}
         {CSS.map((c) => <link key={c} rel="stylesheet" href={`${BP}/theme/${c}.css`} />)}
         <link rel="stylesheet" href={`${BP}/theme/chat.css`} />
+        <script dangerouslySetInnerHTML={{ __html: fpVars() }} />
         <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('fp-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}" }} />
         {analyticsHead().map((a, i) => a.src ? <script key={i} async src={a.src} /> : <script key={i} dangerouslySetInnerHTML={{ __html: a.code! }} />)}
       </head>

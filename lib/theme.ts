@@ -76,4 +76,7 @@ export function analyticsHead(): { src?: string; code?: string }[] {
 
 /** Config for the theme's AI chat (chat.js). */
 export const chatConfig = () =>
-  `var FZCHAT=${JSON.stringify({ rest: `${WP}/wp-json/fzv2/v1/chat`, calendly: "https://calendly.com/aiprofizur/consultation", logo: `${WP}/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg` })};`;
+  `var FZCHAT=${JSON.stringify({ rest: `${WP}/wp-json/fzv2/v1/chat`, calendly: "https://calendly.com/aiprofizur/consultation", logo: "https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" })};`;
+
+export const fpVars = () =>
+  `window.FP_WP=${JSON.stringify(WP)};window.fpLink=function(u){return String(u||"").replace(/^https?:\\/\\/[^\\/]+/,${JSON.stringify(BP)})};`;

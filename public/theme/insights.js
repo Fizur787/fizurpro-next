@@ -12,12 +12,12 @@
         dt=new Date(p.date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
     if(ex.length>130)ex=ex.slice(0,127)+'...';
     var media=img?'<img src="'+img+'" alt="" loading="lazy">':'<div class="pv-art">'+t.charAt(0)+'</div>';
-    return '<a class="pv" href="'+p.link+'"><div class="pv-media">'+media+'<span class="pv-cat">'+c+'</span><span class="pv-time">'+mins+' min read</span></div><div class="pv-b"><span class="pv-d">'+dt+'</span><h3>'+t+'</h3><p>'+ex+'</p><span class="more">Read article <i>&rarr;</i></span></div></a>';
+    return '<a class="pv" href="'+(window.fpLink?fpLink(p.link):p.link)+'"><div class="pv-media">'+media+'<span class="pv-cat">'+c+'</span><span class="pv-time">'+mins+' min read</span></div><div class="pv-b"><span class="pv-d">'+dt+'</span><h3>'+t+'</h3><p>'+ex+'</p><span class="more">Read article <i>&rarr;</i></span></div></a>';
   }
   function load(reset){
     if(reset){page=1;g.innerHTML='<div class="pv-skel"></div><div class="pv-skel"></div><div class="pv-skel"></div>'}
     more.hidden=true;var total=1;
-    fetch('https://fizurpro.com/wp-json/wp/v2/posts?per_page=9&_embed&page='+page+(cat?'&categories='+cat:'')).then(function(r){
+    fetch((window.FP_WP||'https://fizurpro.com')+'/wp-json/wp/v2/posts?per_page=9&_embed&page='+page+(cat?'&categories='+cat:'')).then(function(r){
       total=+r.headers.get('X-WP-TotalPages')||1;if(!r.ok)throw 0;return r.json();
     }).then(function(ps){
       var h=ps.map(card).join('');
@@ -28,7 +28,7 @@
   }
   more.addEventListener('click',function(){page++;load(false)});
   if(bar){
-    fetch('https://fizurpro.com/wp-json/wp/v2/categories?hide_empty=true&per_page=20').then(function(r){return r.json()}).then(function(cs){
+    fetch((window.FP_WP||'https://fizurpro.com')+'/wp-json/wp/v2/categories?hide_empty=true&per_page=20').then(function(r){return r.json()}).then(function(cs){
       bar.innerHTML='<button class="ins-chip on" data-c="0">All</button>'+cs.filter(function(c){return c.count}).map(function(c){return '<button class="ins-chip" data-c="'+c.id+'">'+txt(c.name)+'<small>'+c.count+'</small></button>'}).join('');
     }).catch(function(){});
     bar.addEventListener('click',function(e){

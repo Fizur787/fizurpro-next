@@ -67,7 +67,7 @@ const assets = path.join(snap, "wp-content/themes/fizurpro-v2/assets");
 for (const f of fs.readdirSync(assets)) {
   const name = f.replace(/\?ver=[^.]*(\.[0-9]+)*(\.css)?$/, "");
   let txt = fs.readFileSync(path.join(assets, f), "utf8");
-  txt = txt.replace(/(['"])\/wp-json\//g, "$1https://fizurpro.com/wp-json/");
+  txt = txt.replace(/(['"])\/wp-json\//g, "(window.FP_WP||'https://fizurpro.com')+$1/wp-json/").replace(/href="'\+p\.link\+'"/g, "href=\"'+(window.fpLink?fpLink(p.link):p.link)+'\"");
   fs.writeFileSync(path.join(pub, name), txt);
 }
 console.log(Object.keys(pages).join(" "), "\n", fs.readdirSync(pub).join(" "));
