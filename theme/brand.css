@@ -105,3 +105,9 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 .mm-row{justify-content:center;text-align:center;width:auto;padding:14px 0;font-size:21px}
 .mm-head{width:100%;max-width:340px;margin-bottom:18px}
 .mm-foot{margin-top:30px;padding-top:0;width:100%;max-width:260px}
+/* Client cards: logo on top, company name under it, then the business category. */
+.clients .cl-card{position:relative;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:14px;min-width:240px;width:240px;padding:20px 18px 22px}
+.clients .cl-card>span:not(.cl-logo){display:block}
+.clients .cl-card small{margin-top:6px}
+.clients .cl-card i{position:absolute;top:12px;right:14px;margin:0}
+@media(max-width:640px){.clients .cl-card{min-width:210px;width:210px}}
