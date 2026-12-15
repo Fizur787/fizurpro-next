@@ -81,3 +81,19 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 @media(min-width:1100px){.nav-links{position:absolute;left:50%;transform:translateX(-50%);margin:0}.nav-actions{margin-left:auto}}
 /* Give the hero a little more space below the header bar. */
 @media(min-width:900px){.hero-in{margin-top:56px}.hero .rule{height:24px}}
+/* Phone menu: one list per level, like a drill-down, with arrows and a back button. */
+.mobile-menu{display:none;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:0;font-family:Sora,sans-serif;font-size:19px;font-weight:400;overflow-y:auto}
+.mobile-menu.open{display:flex}
+.mm-panel{display:none;flex-direction:column;min-height:100%;padding:14px 26px 30px}
+#mm[data-p=main] [data-k=main],#mm[data-p=svc] [data-k=svc],#mm[data-p=abt] [data-k=abt],#mm[data-p=con] [data-k=con]{display:flex;animation:mm-in .28s ease}
+@keyframes mm-in{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.mm-top{height:52px;display:flex;align-items:center;margin-bottom:22px}
+.mm-x,.mm-back{background:none;border:0;color:inherit;padding:8px;margin-left:-8px;cursor:pointer;display:inline-flex}
+.mm-x svg,.mm-back svg,.mm-ar{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mm-head{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;margin-bottom:22px}
+.mm-head .mm-back{position:absolute;left:0}
+.mm-head span{font-size:20px;font-weight:500;letter-spacing:.08em}
+.mm-row{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:20px 0;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:none}
+.mm-ar{flex:none;opacity:.85}
+.mm-foot{margin-top:auto;padding-top:34px}
+.mm-foot .btn-nav{display:flex;justify-content:center;width:100%}
