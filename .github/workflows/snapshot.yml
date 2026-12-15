@@ -1,0 +1,37 @@
+name: Snapshot live pages
+
+# One-off helper: saves the live fizurpro.com pages (HTML, CSS, JS) to the
+# `snapshot` branch so the Next.js pages can be ported from the current theme.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snapshot.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download pages and assets
+        run: |
+          mkdir site && cd site
+          for p in "" services about insights contact terms privacy-policy cookie-policy; do
+            wget -q -p -E -H -D fizurpro.com -nH --tries=4 --timeout=30 \
+              -R 'jpg,jpeg,png,gif,webp,svg,ico,mp4,webm,woff,woff2,ttf,eot,otf' \
+              --user-agent="Mozilla/5.0 (snapshot)" "https://fizurpro.com/$p/" || true
+          done
+          curl -s --retry 4 "https://fizurpro.com/wp-json/wp/v2/pages?per_page=100&_fields=id,slug,link,title,template" > pages.json || true
+          find . -type f | sort > ../files.txt
+          cat ../files.txt
+      - name: Publish to snapshot branch
+        run: |
+          cd site
+          git init -q -b snapshot
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Snapshot of live pages"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" snapshot
