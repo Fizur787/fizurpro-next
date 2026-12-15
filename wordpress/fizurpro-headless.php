@@ -22,7 +22,7 @@ function fzh_origins() {
  * Read from the FizurPro CRM capture code and the active theme, so it always matches them.
  */
 function fzh_contact_action() {
-	$cached = get_transient( 'fzh_contact_action' );
+	$cached = get_transient( 'fzh_contact_action2' );
 	if ( is_string( $cached ) && '' !== $cached ) {
 		return $cached;
 	}
@@ -44,7 +44,7 @@ function fzh_contact_action() {
 	if ( '' === $action ) {
 		$action = 'fizurpro_contact';
 	}
-	set_transient( 'fzh_contact_action', $action, DAY_IN_SECONDS );
+	set_transient( 'fzh_contact_action2', $action, DAY_IN_SECONDS );
 	return $action;
 }
 
@@ -53,6 +53,12 @@ add_action( 'rest_api_init', function () {
 		'methods'             => 'GET',
 		'permission_callback' => '__return_true',
 		'callback'            => function () {
+			// REST ignores login cookies without a REST nonce, but admin-post.php does not:
+			// make the token for the same user the form handler will see.
+			$uid = wp_validate_auth_cookie( '', 'logged_in' );
+			if ( $uid ) {
+				wp_set_current_user( $uid );
+			}
 			$res = new WP_REST_Response( array( 'nonce' => wp_create_nonce( fzh_contact_action() ) ) );
 			$res->header( 'Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0' );
 			$res->header( 'X-LiteSpeed-Cache-Control', 'no-cache' );
