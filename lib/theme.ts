@@ -39,3 +39,41 @@ export function navHtml(active: string) {
     .replace(' class="active" aria-current="page"', "")
     .replace(`href="${BP}/${active ? active + "/" : ""}">`, `href="${BP}/${active ? active + "/" : ""}" class="active" aria-current="page">`);
 }
+
+/** WordPress back end that handles forms, chat and stats (staging WP for the preview). */
+export const WP = (process.env.NEXT_PUBLIC_WP_FORMS || "https://staging.fizurpro.com").replace(/\/$/, "");
+/** Google tag, Meta Pixel and visitor stats only run on the real site (FP_ANALYTICS=1). */
+export const ANALYTICS = process.env.FP_ANALYTICS === "1";
+const A = (meta as unknown as { _analytics?: { gt: string; pixel: string } })._analytics || { gt: "", pixel: "" };
+
+/** Widgets the live theme prints after the footer: cookie notice, website assistant, agent data, visitor stats. */
+export function tailHtml() {
+  const esc = (s: string) => s.replace(/\//g, "\\/");
+  let t = html("tail")
+    .replaceAll("https://fizurpro.com/wp-", `${WP}/wp-`)
+    .replaceAll("https:\\/\\/fizurpro.com\\/wp-", `${esc(WP)}\\/wp-`)
+    .replaceAll("https:\\/\\/fizurpro.com\\/privacy-policy\\/", `${esc(BP)}\\/privacy-policy\\/`);
+  if (!ANALYTICS) {
+    // Keep the cookie notice working, but send nothing to Google, Meta or the stats endpoint.
+    t = t.replace(/var GA="G-[A-Z0-9]+"/, 'var GA=""').replace("if(loaded){return;}", "if(loaded||!GA){return;}");
+    t = t.replace(/<script>\s*\(function\(\)\{\s*if\(false\|\|navigator\.webdriver\)[\s\S]*?<\/script>/, "");
+  }
+  return t;
+}
+
+/** Head scripts for analytics, as on the live site (Site Kit Google tag, Meta Pixel held until consent). */
+export function analyticsHead(): { src?: string; code?: string }[] {
+  if (!ANALYTICS) return [];
+  const out: { src?: string; code?: string }[] = [];
+  if (A.gt) {
+    out.push({ src: `https://www.googletagmanager.com/gtag/js?id=${A.gt}` });
+    out.push({ code: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("set","linker",{"domains":["fizurpro.com"]});gtag("js",new Date());gtag("config","${A.gt}");` });
+  }
+  if (A.pixel)
+    out.push({ code: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');var c=null;try{c=localStorage.getItem('fzp_consent')}catch(e){}fbq('consent',c==='yes'?'grant':'revoke');fbq('init','${A.pixel}');fbq('track','PageView');` });
+  return out;
+}
+
+/** Config for the theme's AI chat (chat.js). */
+export const chatConfig = () =>
+  `var FZCHAT=${JSON.stringify({ rest: `${WP}/wp-json/fzv2/v1/chat`, calendly: "https://calendly.com/aiprofizur/consultation", logo: `${WP}/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg` })};`;

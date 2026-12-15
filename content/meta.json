@@ -59,8 +59,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -161,61 +163,6 @@
       },
       {
         "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": [
-              "Organization",
-              "ProfessionalService"
-            ],
-            "@id": "https://fizurpro.com/#organization",
-            "name": "FizurPro",
-            "url": "https://fizurpro.com/",
-            "email": "aipro@fizur.tech",
-            "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses.",
-            "founder": {
-              "@type": "Person",
-              "name": "Md Mostafizur Rahman"
-            },
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
-              "addressLocality": "Dhaka",
-              "postalCode": "1212",
-              "addressCountry": "BD"
-            },
-            "areaServed": [
-              "US",
-              "GB",
-              "AE",
-              "Europe"
-            ],
-            "knowsAbout": [
-              "n8n automation",
-              "AI agents",
-              "AI chatbots",
-              "API integrations",
-              "Business process automation",
-              "Primavera P6 project controls"
-            ],
-            "sameAs": [
-              "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech"
-            ],
-            "telephone": "+8801760470637"
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://fizurpro.com/#website",
-            "url": "https://fizurpro.com/",
-            "name": "FizurPro",
-            "publisher": {
-              "@id": "https://fizurpro.com/#organization"
-            }
-          }
-        ]
-      },
-      {
-        "@context": "https://schema.org",
         "@type": "WebPage",
         "@id": "https://fizurpro.com/#webpage",
         "url": "https://fizurpro.com/",
@@ -306,153 +253,12 @@
             }
           }
         ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": [
-              "Organization",
-              "ProfessionalService"
-            ],
-            "@id": "https://fizurpro.com/#fizurpro",
-            "name": "FizurPro",
-            "url": "https://fizurpro.com/",
-            "email": "aipro@fizur.tech",
-            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Dhaka",
-              "addressCountry": "BD"
-            },
-            "areaServed": "Worldwide",
-            "knowsAbout": [
-              "n8n",
-              "AI agents",
-              "AI chatbots",
-              "API integrations",
-              "Python",
-              "Primavera P6",
-              "Project controls",
-              "AWS"
-            ],
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
-            },
-            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
-            "founder": {
-              "@id": "https://fizurpro.com/#founder"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
-              "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/",
-              "https://www.fiverr.com/fizur_bd"
-            ],
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "FizurPro services",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "n8n Workflow Automation",
-                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "AI Agents and Chatbots",
-                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "API and CRM Integrations",
-                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Project Management and Project Controls",
-                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "IT Infrastructure and Systems Integration",
-                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Python, Excel and Data Solutions",
-                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Website Development and SEO",
-                    "description": "WordPress website development and technical SEO."
-                  }
-                }
-              ]
-            },
-            "telephone": "+8801760470637"
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://fizurpro.com/#website",
-            "name": "FizurPro",
-            "alternateName": [
-              "FizurPro AI Automation",
-              "fizurpro.com"
-            ],
-            "url": "https://fizurpro.com/",
-            "publisher": {
-              "@id": "https://fizurpro.com/#fizurpro"
-            }
-          },
-          {
-            "@type": "Person",
-            "@id": "https://fizurpro.com/#founder",
-            "name": "Md Mostafizur Rahman",
-            "jobTitle": "Founder",
-            "worksFor": {
-              "@id": "https://fizurpro.com/#fizurpro"
-            },
-            "url": "https://fizurpro.com/about/",
-            "description": "Founder of FizurPro. Brings 9+ years of experience delivering utility smart grid and data center projects to n8n workflow automation, AI agents and chatbots for growing businesses.",
-            "knowsAbout": [
-              "n8n",
-              "AI automation",
-              "AI agents",
-              "Project controls",
-              "Primavera P6",
-              "Smart grid projects",
-              "Data center projects"
-            ],
-            "sameAs": [
-              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/"
-            ]
-          }
-        ]
       }
     ]
+  },
+  "_analytics": {
+    "gt": "GT-PJ4N2925",
+    "pixel": "1732779001160778"
   },
   "_fonts": "https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap",
   "_icons": [
@@ -511,8 +317,10 @@
           "Windows Server"
         ],
         "sameAs": [
+          "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
           "https://www.facebook.com/fizurtech",
-          "https://www.instagram.com/fizurtech/"
+          "https://www.instagram.com/fizurtech/",
+          "https://www.fiverr.com/fizur_bd"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -637,8 +445,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -740,116 +550,12 @@
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": [
-              "Organization",
-              "ProfessionalService"
-            ],
-            "@id": "https://fizurpro.com/#fizurpro",
-            "name": "FizurPro",
-            "url": "https://fizurpro.com/",
-            "email": "aipro@fizur.tech",
-            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Dhaka",
-              "addressCountry": "BD"
-            },
-            "areaServed": "Worldwide",
-            "knowsAbout": [
-              "n8n",
-              "AI agents",
-              "AI chatbots",
-              "API integrations",
-              "Python",
-              "Primavera P6",
-              "Project controls",
-              "AWS"
-            ],
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
-            },
-            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
-            "founder": {
-              "@id": "https://fizurpro.com/#founder"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
-              "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/",
-              "https://www.fiverr.com/fizur_bd"
-            ],
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "FizurPro services",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "n8n Workflow Automation",
-                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "AI Agents and Chatbots",
-                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "API and CRM Integrations",
-                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Project Management and Project Controls",
-                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "IT Infrastructure and Systems Integration",
-                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Python, Excel and Data Solutions",
-                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Website Development and SEO",
-                    "description": "WordPress website development and technical SEO."
-                  }
-                }
-              ]
-            },
-            "telephone": "+8801760470637"
-          },
-          {
             "@type": "Person",
             "@id": "https://fizurpro.com/#founder",
             "name": "Md Mostafizur Rahman",
             "jobTitle": "Founder",
             "worksFor": {
-              "@id": "https://fizurpro.com/#fizurpro"
+              "@id": "https://fizurpro.com/#organization"
             },
             "url": "https://fizurpro.com/about/",
             "description": "Founder of FizurPro. Brings 9+ years of experience delivering utility smart grid and data center projects to n8n workflow automation, AI agents and chatbots for growing businesses.",
@@ -930,8 +636,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -1105,115 +813,6 @@
             "item": "https://fizurpro.com/services/"
           }
         ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": [
-              "Organization",
-              "ProfessionalService"
-            ],
-            "@id": "https://fizurpro.com/#fizurpro",
-            "name": "FizurPro",
-            "url": "https://fizurpro.com/",
-            "email": "aipro@fizur.tech",
-            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Dhaka",
-              "addressCountry": "BD"
-            },
-            "areaServed": "Worldwide",
-            "knowsAbout": [
-              "n8n",
-              "AI agents",
-              "AI chatbots",
-              "API integrations",
-              "Python",
-              "Primavera P6",
-              "Project controls",
-              "AWS"
-            ],
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
-            },
-            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
-            "founder": {
-              "@id": "https://fizurpro.com/#founder"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
-              "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/",
-              "https://www.fiverr.com/fizur_bd"
-            ],
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "FizurPro services",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "n8n Workflow Automation",
-                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "AI Agents and Chatbots",
-                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "API and CRM Integrations",
-                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Project Management and Project Controls",
-                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "IT Infrastructure and Systems Integration",
-                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Python, Excel and Data Solutions",
-                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Website Development and SEO",
-                    "description": "WordPress website development and technical SEO."
-                  }
-                }
-              ]
-            },
-            "telephone": "+8801760470637"
-          }
-        ]
       }
     ]
   },
@@ -1277,8 +876,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -1374,115 +975,6 @@
             "item": "https://fizurpro.com/contact/"
           }
         ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": [
-              "Organization",
-              "ProfessionalService"
-            ],
-            "@id": "https://fizurpro.com/#fizurpro",
-            "name": "FizurPro",
-            "url": "https://fizurpro.com/",
-            "email": "aipro@fizur.tech",
-            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Dhaka",
-              "addressCountry": "BD"
-            },
-            "areaServed": "Worldwide",
-            "knowsAbout": [
-              "n8n",
-              "AI agents",
-              "AI chatbots",
-              "API integrations",
-              "Python",
-              "Primavera P6",
-              "Project controls",
-              "AWS"
-            ],
-            "logo": {
-              "@type": "ImageObject",
-              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
-            },
-            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
-            "founder": {
-              "@id": "https://fizurpro.com/#founder"
-            },
-            "sameAs": [
-              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
-              "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/",
-              "https://www.fiverr.com/fizur_bd"
-            ],
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "FizurPro services",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "n8n Workflow Automation",
-                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "AI Agents and Chatbots",
-                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "API and CRM Integrations",
-                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Project Management and Project Controls",
-                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "IT Infrastructure and Systems Integration",
-                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Python, Excel and Data Solutions",
-                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Website Development and SEO",
-                    "description": "WordPress website development and technical SEO."
-                  }
-                }
-              ]
-            },
-            "telephone": "+8801760470637"
-          }
-        ]
       }
     ]
   },
@@ -1546,8 +1038,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -1661,8 +1155,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -1809,8 +1305,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -1957,8 +1455,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -2118,8 +1618,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -2338,8 +1840,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -2558,8 +2062,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -2778,8 +2284,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",
@@ -2998,8 +2506,10 @@
               "Windows Server"
             ],
             "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
               "https://www.facebook.com/fizurtech",
-              "https://www.instagram.com/fizurtech/"
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
             ],
             "contactPoint": {
               "@type": "ContactPoint",

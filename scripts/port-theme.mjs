@@ -48,6 +48,10 @@ for (const [key, file] of Object.entries(pages)) {
   };
   if (key === "home") {
     fs.writeFileSync(path.join(out, "nav.html"), fixLinks(between(h, '<nav class="nav"', '<div id="main-content">').trimEnd()) + "\n");
+    // Widgets after the footer: agent data (webmcp), cookie notice, website assistant, visitor stats.
+    fs.writeFileSync(path.join(out, "tail.html"), fixLinks(between(h, '<script id="fizurpro-webmcp">', "</body>")).trim() + "\n");
+    const hd0 = head(h);
+    meta._analytics = { gt: (hd0.match(/gtag\/js\?id=([A-Z0-9-]+)/) || [])[1] || "", pixel: (hd0.match(/initPixel\("(\d+)"/) || [])[1] || "" };
     fs.writeFileSync(path.join(out, "footer.html"), fixLinks(between(h, '<footer class="site-foot">', "</footer>") + "</footer>") + "\n");
     const fonts = (h.match(/href='(https:\/\/fonts\.googleapis\.com[^']+)'/) || [])[1] || "";
     meta._fonts = fonts.replace(/&#038;/g, "&");
@@ -62,7 +66,6 @@ fs.writeFileSync(path.join(out, "meta.json"), JSON.stringify(meta, null, 2) + "\
 const assets = path.join(snap, "wp-content/themes/fizurpro-v2/assets");
 for (const f of fs.readdirSync(assets)) {
   const name = f.replace(/\?ver=[^.]*(\.[0-9]+)*(\.css)?$/, "");
-  if (/^chat\./.test(name)) continue; // chat comes with the forms/CRM step
   let txt = fs.readFileSync(path.join(assets, f), "utf8");
   txt = txt.replace(/(['"])\/wp-json\//g, "$1https://fizurpro.com/wp-json/");
   fs.writeFileSync(path.join(pub, name), txt);
