@@ -17,7 +17,7 @@ export default function Account() {
 <div class="acc-row"><label><input type="checkbox" name="rememberme" value="forever"> Remember me</label><a href="${WP}/wp-login.php?action=lostpassword">Forgot password?</a></div>
 <input type="hidden" name="redirect_to" value="${WP}/wp-admin/">
 <button type="submit">Sign in</button>
-<p class="acc-note">No account yet? <a href="${BP}/contact/">Contact us</a> and we'll set one up.</p>
+<p class="acc-note">New here? <a href="${BP}/resources/">Get free access to our resource library</a>.</p>
 </form></section>`;
   return <Shell active="account" body={body} />;
 }

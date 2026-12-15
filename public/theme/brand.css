@@ -154,3 +154,29 @@ html[data-theme=light] .nav.scrolled .acct-btn{color:#222325;border-color:rgba(0
 .acc-note{margin:20px 0 0;text-align:center;font-size:13.5px;opacity:.8}
 html[data-theme=light] .acc-card{background:#fff;border-color:rgba(0,0,0,.08);box-shadow:0 20px 50px rgba(15,23,42,.08)}
 html[data-theme=light] .acc-card input[type=text],html[data-theme=light] .acc-card input[type=password]{background:#f7f8fa;border-color:rgba(0,0,0,.14)}
+/* Resource library */
+.lib-sec{padding:30px 20px 100px;max-width:1160px;margin:0 auto}
+.lib-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:44px}
+@media(max-width:900px){.lib-grid{grid-template-columns:1fr}}
+.lib-card{display:flex;flex-direction:column;padding:26px 24px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.lib-kind{font:600 11.5px Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5fe3a1}
+.lib-card h3{margin:12px 0 8px;font-size:19px;line-height:1.3}
+.lib-card p{margin:0 0 22px;font-size:14.5px;line-height:1.6;opacity:.8;flex:1}
+.lib-dl{align-self:flex-start;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-weight:600;font-size:14px}
+.lib-dl::before{content:"\1F512";margin-right:8px;font-size:12px}
+.unlocked .lib-dl{background:#1dbf73;border-color:#1dbf73;color:#fff}
+.unlocked .lib-dl::before{content:"\2193"}
+.lib-join h2,.lib-done h2{margin:0 0 6px;font-size:24px;text-align:center}
+.lib-sub{margin:0 0 22px;text-align:center;font-size:14.5px;opacity:.8}
+.lib-sub a{text-decoration:underline;text-underline-offset:3px}
+.acc-card label .opt{font-weight:400;opacity:.6}
+.lib-join .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lib-consent{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;font-size:13px!important;line-height:1.5;opacity:.85}
+.lib-consent input{margin-top:3px;flex:none}
+.lib-consent a{text-decoration:underline}
+.lib-msg{margin:14px 0 0;text-align:center;font-size:14px;color:#ff9b9b;min-height:1em}
+.lib-done{display:none}.unlocked .lib-join{display:none}.unlocked .lib-done{display:block}
+html[data-theme=light] .lib-card{background:#fff;border-color:rgba(0,0,0,.08)}
+html[data-theme=light] .lib-kind{color:#0a8a55}
+html[data-theme=light] .lib-dl{border-color:rgba(0,0,0,.2)}
+html[data-theme=light] .lib-msg{color:#c0392b}
