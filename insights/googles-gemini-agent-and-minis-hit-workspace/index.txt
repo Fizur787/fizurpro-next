@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","214","static/chunks/app/insights/page-89650aafcd38923b.js"],""]
+3:I[9766,[],""]
+4:I[8924,[],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+:HL["/preview/_next/static/css/4fd53b76c5466813.css","style"]
+0:{"P":null,"b":"sYVZpp3VTo2Vobo7ahMKh","p":"/preview","c":["","insights","googles-gemini-agent-and-minis-hit-workspace",""],"i":false,"f":[[["",{"children":["insights",{"children":[["slug","googles-gemini-agent-and-minis-hit-workspace","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/preview/_next/static/css/4fd53b76c5466813.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":["$","div",null,{"className":"wrap","children":[["$","header",null,{"className":"site","children":[["$","$L2",null,{"href":"/","className":"brand","children":"FizurPro"}],["$","nav",null,{"children":[["$","$L2",null,{"href":"/","children":"Home"}],["$","a",null,{"href":"#","children":"Services"}],["$","a",null,{"href":"#","children":"About"}],["$","$L2",null,{"href":"/insights/","children":"Insights"}],["$","a",null,{"href":"#","children":"Contact"}]]}]]}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"site","children":["© ",2026," FizurPro. Next.js staging preview."]}]]}]}]]}]]}],{"children":["insights",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","googles-gemini-agent-and-minis-hit-workspace","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+10:T2393,
+<p class="wp-block-paragraph">For two years, most &#8220;AI in the office&#8221; meant a chat box that answered questions and drafted paragraphs. You still did the clicking, copying and chasing. This week Google moved the line. On December 9, 2026, Google Workspace announced that its Gemini agent is rolling out to businesses, together with a new class of specialized helpers called <strong>minis</strong>. Instead of asking Gemini for a draft, you hand it an objective and it works across Gmail, Drive, Docs, Sheets and Slides to get the job done.</p>
+
+
+
+<p class="wp-block-paragraph">For companies in the USA, UK, UAE and Europe that already run on Google Workspace, this is one of the clearest signs yet that agentic AI is leaving the lab and landing inside everyday tools. Below we explain what was announced, why it matters, and how to combine it with your own automation stack.</p>
+
+
+
+<h2 class="wp-block-heading">What happened</h2>
+
+
+
+<p class="wp-block-paragraph">In a post on the <a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener">Google Workspace blog</a>, Google introduced the Gemini agent and minis for Workspace business customers. The main points:</p>
+
+
+
+<p class="wp-block-paragraph">1. <strong>Objective-driven work.</strong> You describe the outcome you want, and the agent plans and carries out the multi-step work across apps. Google&#8217;s examples include pulling a project timeline from Drive to draft an email reply, turning a set of vendor email threads into a budget tracker in Sheets, and producing an executive summary in Slides.<br>2. <strong>Hand-off from the inbox.</strong> Gmail&#8217;s AI Inbox surfaces priority items and lets you pass a task to Gemini in one click.<br>3. <strong>Long-running and scheduled work.</strong> Workflows can keep running after you close your laptop.<br>4. <strong>Third-party reach through MCP.</strong> Via the Model Context Protocol, the agent can coordinate with tools such as Jira, Microsoft 365, Salesforce, ServiceNow and Slack.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Minis</strong> are specialized agents that come in two types. <strong>Personal minis</strong> act under your identity and cannot send external communications without your explicit approval. <strong>Team minis</strong> get their own Workspace account, email address, Drive, Calendar and cloud computer. They start with no access to anyone&#8217;s private data, and a team grants access to specific folders, threads or spaces. In Chat you can @mention a team mini to draft a checklist or triage issues; in Docs, a mini can propose edits as tracked changes.</p>
+
+
+
+<p class="wp-block-paragraph">Governance is a big part of the launch. Google describes human approval gates for users, supervision tools for IT and security teams, sandboxed code execution and browsing, approval rules, audit trails and a unified admin console. Team mini creation is off by default for enterprise organizations.</p>
+
+
+
+<p class="wp-block-paragraph">On availability, Google says new self-service customers on Business Standard and Business Plus get the agent inside the apps, Business Starter gets standalone access, and existing eligible Business and Enterprise customers will be phased in over the coming weeks. Team minis start in preview, with personal minis following in waves. Additional data residency and compliance controls are planned for early 2027. Press coverage, including <a href="https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/" target="_blank" rel="noopener">SiliconANGLE</a>, framed it as Google&#8217;s push to make agents a standard part of how people work.</p>
+
+
+
+<h2 class="wp-block-heading">Why it matters for businesses</h2>
+
+
+
+<p class="wp-block-paragraph"><strong>The agent now lives where the work already is.</strong> Most small and mid-sized businesses keep their quotes, proposals, client emails and trackers in Gmail, Drive and Sheets. An agent that can read across those and produce finished outputs removes a large share of manual admin without a new tool to adopt.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>&#8220;Coworker agents&#8221; become a real role.</strong> A team mini with its own mailbox and calendar behaves more like a junior team member than a feature. That changes how you think about operations: some tasks can be assigned to an agent owner, with a human approving the sensitive steps.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>MCP turns Workspace into a hub.</strong> Because the agent can coordinate with outside systems through MCP, the boundary between &#8220;Google work&#8221; and the rest of your stack gets thinner. That is good news, and it also means you need clear rules on which systems an agent may touch.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Governance is no longer optional.</strong> Google built approvals, audit trails and default-off settings into the launch. Businesses should match that discipline: decide who owns each agent, what it can access, and which actions always need a human yes.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>It does not replace your back-office automation.</strong> A Workspace agent is excellent at judgment-heavy knowledge work inside documents and email. Reliable, high-volume processes such as lead routing, CRM updates, invoicing and follow-up sequences still run best as deterministic workflows. The winning setup combines both.</p>
+
+
+
+<h2 class="wp-block-heading">How to put it to work</h2>
+
+
+
+<p class="wp-block-paragraph">Here is a practical pattern we recommend to clients: let the Gemini agent handle the thinking inside Workspace, and let n8n, Make or GoHighLevel handle the repeatable plumbing around it.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Example: a sales-ops team mini plus an n8n backbone</strong></p>
+
+
+
+<p class="wp-block-paragraph">1. <strong>Capture.</strong> A new lead arrives from your website form or ads. An n8n (or Make) workflow enriches it, scores it and writes a row to a shared &#8220;Pipeline&#8221; Google Sheet, while creating or updating the contact in GoHighLevel or your CRM.<br>2. <strong>Prepare.</strong> Your team mini has access only to the Pipeline sheet and a &#8220;Proposals&#8221; Drive folder. Each morning a salesperson asks it in Chat to draft tailored proposal outlines in Docs for the top-scored leads, using your approved templates.<br>3. <strong>Approve.</strong> A human reviews the draft in Docs, where the mini&#8217;s suggestions appear as tracked changes. Nothing goes to a client without that sign-off.<br>4. <strong>Act.</strong> When the sheet status changes to &#8220;Approved&#8221;, n8n picks it up, sends the proposal through GoHighLevel&#8217;s email or WhatsApp channel, starts a follow-up sequence and books reminders in the calendar.<br>5. <strong>Report.</strong> A weekly n8n job compiles pipeline numbers into a Sheet, and the Gemini agent turns them into a short Slides summary for the management meeting.</p>
+
+
+
+<p class="wp-block-paragraph">This split keeps costs predictable and failures easy to trace: deterministic steps run in your workflow tool, and the agent is used where judgment and writing quality matter.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Quick wins to try this month</strong></p>
+
+
+
+<p class="wp-block-paragraph">– Audit which Workspace plan you are on and when the agent reaches your account.<br>– Pick one repetitive, document-heavy task (weekly reports, vendor comparisons, meeting prep) as your first agent pilot.<br>– Create a dedicated folder and shared space for any team mini, and grant only those.<br>– Write down your approval rules: what an agent may draft, and what a human must send.<br>– Connect your existing n8n, Make or GoHighLevel workflows to the same Sheets the agent uses, so the two work from one source of truth.</p>
+
+
+
+<h2 class="wp-block-heading">Conclusion</h2>
+
+
+
+<p class="wp-block-paragraph">Google&#8217;s Gemini agent and minis show where business software is heading: agents that work toward outcomes inside the tools your team already uses, with humans approving the moments that matter. The businesses that benefit most will be the ones that pair these agents with clean data, clear permissions and solid automation underneath.</p>
+
+
+
+<p class="wp-block-paragraph">Want help designing that setup for your team? <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a free consultation with FizurPro</a> and we will map the first agent and automation workflows for your business.</p>
+
+
+
+<p class="wp-block-paragraph"><em>Sources: <a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" target="_blank" rel="noopener">Google Workspace blog, December 9, 2026</a>; <a href="https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/" target="_blank" rel="noopener">SiliconANGLE</a>.</em></p>
+5:["$","article",null,{"className":"post","children":[["$","time",null,{"children":"Dec 12, 2026"}],["$","h1",null,{"children":"Google’s Gemini Agent and Minis Hit Workspace"}],["$","div",null,{"className":"content","dangerouslySetInnerHTML":{"__html":"$10"}}]]}]
+9:{"metadata":[["$","title","0",{"children":"Google’s Gemini Agent and Minis Hit Workspace | FizurPro"}],["$","meta","1",{"name":"description","content":"Google rolls out its Gemini agent and \"minis\" coworker agents in Workspace. What it means for your business and how to pair it with n8n or GoHighLevel."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"
