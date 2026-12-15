@@ -79,3 +79,5 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 
 /* Centre the main menu links in the header bar on wide screens. */
 @media(min-width:1100px){.nav-links{position:absolute;left:50%;transform:translateX(-50%);margin:0}.nav-actions{margin-left:auto}}
+/* Give the hero a little more space below the header bar. */
+@media(min-width:900px){.hero-in{margin-top:56px}.hero .rule{height:24px}}
