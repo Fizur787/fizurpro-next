@@ -35,7 +35,7 @@ for (const [key, file] of Object.entries(pages)) {
     description: decode((h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || ""),
   };
   if (key === "home") {
-    fs.writeFileSync(path.join(out, "nav.html"), fixLinks(between(h, '<nav class="nav"', "</nav>") + "</nav>") + "\n");
+    fs.writeFileSync(path.join(out, "nav.html"), fixLinks(between(h, '<nav class="nav"', '<div id="main-content">').trimEnd()) + "\n");
     fs.writeFileSync(path.join(out, "footer.html"), fixLinks(between(h, '<footer class="site-foot">', "</footer>") + "</footer>") + "\n");
     const fonts = (h.match(/href='(https:\/\/fonts\.googleapis\.com[^']+)'/) || [])[1] || "";
     meta._fonts = fonts.replace(/&#038;/g, "&");
