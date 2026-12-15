@@ -18,7 +18,7 @@ jobs:
       - name: Download pages and assets
         run: |
           mkdir site && cd site
-          for p in "" services about insights contact terms privacy-policy cookie-policy; do
+          for p in "" services about insights contact terms privacy-policy cookie-policy services/ai-workflow-automation services/project-management-project-controls services/website-development-seo services/python-excel-data-solutions services/it-infrastructure-systems-integration; do
             wget -q -p -E -H -D fizurpro.com -nH --tries=4 --timeout=30 \
               -R 'jpg,jpeg,png,gif,webp,svg,ico,mp4,webm,woff,woff2,ttf,eot,otf' \
               --user-agent="Mozilla/5.0 (snapshot)" "https://fizurpro.com/$p/" || true
