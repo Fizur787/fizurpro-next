@@ -1,0 +1,107 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","214","static/chunks/app/insights/page-89650aafcd38923b.js"],""]
+3:I[9766,[],""]
+4:I[8924,[],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+:HL["/next/_next/static/css/4fd53b76c5466813.css","style"]
+0:{"P":null,"b":"ZfhjnObe22axAVoQTrlx5","p":"/next","c":["","insights","automate-lead-follow-up-n8n",""],"i":false,"f":[[["",{"children":["insights",{"children":[["slug","automate-lead-follow-up-n8n","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/next/_next/static/css/4fd53b76c5466813.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":["$","div",null,{"className":"wrap","children":[["$","header",null,{"className":"site","children":[["$","$L2",null,{"href":"/","className":"brand","children":"FizurPro"}],["$","nav",null,{"children":[["$","$L2",null,{"href":"/","children":"Home"}],["$","a",null,{"href":"#","children":"Services"}],["$","a",null,{"href":"#","children":"About"}],["$","$L2",null,{"href":"/insights/","children":"Insights"}],["$","a",null,{"href":"#","children":"Contact"}]]}]]}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"site","children":["© ",2026," FizurPro. Next.js staging preview."]}]]}]}]]}]]}],{"children":["insights",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","automate-lead-follow-up-n8n","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+10:Tec4,
+<p class="wp-block-paragraph">Most small businesses do not lose leads because their service is poor. They lose them because the enquiry sat unanswered in an inbox for two days. Automating the first steps of follow-up fixes that, and you do not need a large team or an expensive CRM to do it. This guide shows how a tool called n8n can do it.</p>
+
+
+
+<h3 class="wp-block-heading">What n8n is</h3>
+
+
+
+<p class="wp-block-paragraph">n8n is a workflow automation tool. You connect apps you already use, such as your website form, email, Google Sheets, a CRM or Slack, and describe what should happen when something occurs. Each workflow is built from steps called nodes. n8n can run on its own server, which suits businesses that want control over where their data lives.</p>
+
+
+
+<h3 class="wp-block-heading">The problem with manual follow-up</h3>
+
+
+
+<p class="wp-block-paragraph">When an enquiry arrives, someone has to notice it, copy the details somewhere, reply and remember to check back. Each of those steps depends on a person being free at that moment. Enquiries that come in at night, on weekends or during a busy project are the ones that slip.</p>
+
+
+
+<h3 class="wp-block-heading">A simple lead follow-up workflow</h3>
+
+
+
+<p class="wp-block-paragraph">Here is a workflow that works for most service businesses. It has five steps.</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Capture.</strong> Your website form sends the enquiry to n8n through a webhook, a web address that n8n listens on.</li>
+
+
+
+<li><strong>Record.</strong> n8n adds the name, email, service and message to a Google Sheet or your CRM, so every lead is in one place.</li>
+
+
+
+<li><strong>Notify.</strong> n8n sends you a message by email or Slack with the details, so you know within a minute.</li>
+
+
+
+<li><strong>Reply.</strong> n8n sends the person a short, honest acknowledgement: you received their message and when they can expect a proper answer.</li>
+
+
+
+<li><strong>Remind.</strong> If the lead&#8217;s status is still &#8220;new&#8221; after two days, n8n reminds you to follow up.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">None of these steps replaces your own judgement. They only make sure nothing is missed and that the person hears from you quickly.</p>
+
+
+
+<h3 class="wp-block-heading">What to get right</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Write the automatic reply carefully.</strong> It should say plainly that it is an automatic acknowledgement and give a real timeframe you can keep.</li>
+
+
+
+<li><strong>Protect personal data.</strong> Collect only what you need, store it in a place with proper access control, and mention it in your privacy policy.</li>
+
+
+
+<li><strong>Test with your own enquiry first.</strong> Submit the form yourself and check each step, including what happens if an email address is mistyped.</li>
+
+
+
+<li><strong>Plan for failures.</strong> Set n8n to alert you if a step errors, so a broken connection does not silently drop leads.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Where to go from here</h3>
+
+
+
+<p class="wp-block-paragraph">Once the basic workflow runs reliably, businesses often extend it: routing leads by service type, adding enquiries to a calendar for a call, or sending a proposal template. Start small, confirm it works, then add one step at a time.</p>
+
+
+
+<h3 class="wp-block-heading">Talk to us</h3>
+
+
+
+<p class="wp-block-paragraph">FizurPro builds and maintains n8n automations for businesses worldwide, from a first lead-capture workflow to larger systems that connect several tools. If you would like help setting this up, send us a short description of your process at <a target="_blank" rel="noopener" href="mailto:aipro@fizur.tech">aipro@fizur.tech</a> or use the contact form, and we will reply with a practical next step.</p>
+5:["$","article",null,{"className":"post","children":[["$","time",null,{"children":"Nov 1, 2026"}],["$","h1",null,{"children":"How to Automate Lead Follow-Up with n8n: A Practical Guide for Small Businesses"}],["$","div",null,{"className":"content","dangerouslySetInnerHTML":{"__html":"$10"}}]]}]
+9:{"metadata":[["$","title","0",{"children":"How to Automate Lead Follow-Up with n8n: A Practical Guide for Small Businesses | FizurPro"}],["$","meta","1",{"name":"description","content":"Most small businesses do not lose leads because their service is poor. They lose them because the enquiry sat unanswered in an inbox for two days. Automati"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"
