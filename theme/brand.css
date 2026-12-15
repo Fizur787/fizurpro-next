@@ -97,3 +97,4 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 .mm-ar{flex:none;opacity:.85}
 .mm-foot{margin-top:auto;padding-top:34px}
 .mm-foot .btn-nav{display:flex;justify-content:center;width:100%}
+.mobile-menu{background:#05080d}html[data-theme=light] .mobile-menu{background:#fff}
