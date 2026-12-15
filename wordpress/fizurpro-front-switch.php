@@ -21,6 +21,8 @@ const FZS_TEST_COOKIE = '';
 /** Old addresses that moved: old path (no slashes) => new path. */
 const FZS_REDIRECTS = array(
 	'ai-automation' => '/services/ai-workflow-automation/',
+	'blog'          => '/insights/',
+	'category/blog' => '/insights/',
 );
 
 function fzs_rules() {
