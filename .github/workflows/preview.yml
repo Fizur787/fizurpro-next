@@ -36,6 +36,7 @@ jobs:
           git clone -q --depth 1 --branch preview-build "$REMOTE" pub || { mkdir pub && git -C pub init -q -b preview-build; }
           find pub -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp -a out/. pub/
+          echo "$GITHUB_SHA" > pub/build.txt
           cd pub
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
