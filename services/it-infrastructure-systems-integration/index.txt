@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[1402,["177","static/chunks/app/layout-97035e5906d17a31.js"],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+0:{"P":null,"b":"kGfJWpHBss8uCOZGFLVv3","p":"/preview","c":["","services","it-infrastructure-systems-integration",""],"i":false,"f":[[["",{"children":["services",{"children":[["slug","it-infrastructure-systems-integration","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap"}],[["$","link","style",{"rel":"stylesheet","href":"/preview/theme/style.css"}],["$","link","extra",{"rel":"stylesheet","href":"/preview/theme/extra.css"}],["$","link","extra2",{"rel":"stylesheet","href":"/preview/theme/extra2.css"}],["$","link","contact",{"rel":"stylesheet","href":"/preview/theme/contact.css"}],["$","link","pages",{"rel":"stylesheet","href":"/preview/theme/pages.css"}],["$","link","detail",{"rel":"stylesheet","href":"/preview/theme/detail.css"}],["$","link","brand",{"rel":"stylesheet","href":"/preview/theme/brand.css"}]]]}],["$","body",null,{"className":"fzv2","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L4",null,{"src":"https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/app.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/extra.js","strategy":"afterInteractive"}]]}]]}]]}],{"children":["services",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","it-infrastructure-systems-integration","d"],["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+10:T602,<nav class="nav" id="nav" aria-label="Primary navigation">
+  <a class="logo" href="/preview/" aria-label="FizurPro home"><img class="logo-img" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="30" height="30">FizurPro&trade;</a>
+  <div class="nav-links">
+    <a href="/preview/">Home</a>
+    <a href="/preview/services/" class="active" aria-current="page">Services</a>
+    <a href="/preview/about/">About</a>
+    <a href="/preview/insights/">Insights</a>
+    <a href="/preview/contact/">Contact</a>
+      </div>
+  <div class="nav-actions">
+    <a class="btn-nav btn-hair" href="mailto:aipro@fizur.tech">Email us</a>
+    <a class="btn-nav btn-green" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Call</a>
+  </div>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch day or night mode">
+    <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Open menu" onclick="document.getElementById('mm').classList.add('open')">
+    <svg width="20" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 1H21M1 7H21M1 13H21"/></svg>
+  </button>
+</nav>
+11:T1e0e,<header class="c-hero sm">
+  <video class="art" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/130837c4-0244-4f37-9c61-8d801d93fd29.jpg" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_104303_0c6d60b2-9353-408e-9449-585108a22fb5.mp4"></video>
+  <div class="veil"></div>
+  <div class="c-hero-in">
+    <span class="crumb" data-fade><a href="/preview/services/">Services</a> / IT Infrastructure &amp; Systems Integration</span>
+    <h1 data-fade>IT Infrastructure &amp; Systems Integration</h1>
+    <p data-fade>Infrastructure planning, cloud and server deployment support and systems integration, backed by hands-on experience deploying data center and disaster recovery systems for utility projects.</p>
+    <div class="c-hero-btns" data-fade>
+      <a class="c-btn" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation &#8599;</a>
+      <a class="c-ghost" href="/preview/services/">All Services</a>
+    </div>
+  </div>
+</header>
+
+<section class="pg-sec">
+  <div class="pg-in">
+    <div class="sec-head" data-fade><span class="eyebrow"><i></i>What we can help with</span><h2>Common IT Infrastructure &amp; Systems Integration projects</h2></div>
+    <div class="sd-grid">
+            <article class="sd-card" data-fade><span class="sd-n">01</span><h3>Cloud server deployment</h3><p>AWS virtual servers, including Windows Server 2022, set up and documented for your application.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">02</span><h3>Infrastructure planning</h3><p>Environment plans that cover servers, networking, access and backups before anything is deployed.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">03</span><h3>Application &amp; API integration</h3><p>Connections between business systems, databases and third-party APIs so data flows reliably.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">04</span><h3>Data center deployment coordination</h3><p>Coordination of server and system installation, testing and commissioning with vendors and site teams.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">05</span><h3>Documentation &amp; runbooks</h3><p>Operational checklists, configuration notes and runbooks so your team can manage the system.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">06</span><h3>Testing &amp; issue tracking</h3><p>Structured testing and issue logs that keep implementation problems visible until they are closed.</p></article>
+          </div>
+  </div>
+</section>
+
+<section class="pg-sec">
+  <div class="pg-in sd-split">
+    <div class="sd-box" data-fade><span class="eyebrow"><i></i>What you get</span><h2>Clear deliverables</h2>
+      <ul class="sd-check"><li>An environment and integration plan</li><li>Deployed and configured servers with configuration notes</li><li>A system and data-flow map</li><li>Runbooks and operational checklists</li><li>A handover session with your team</li></ul>
+    </div>
+    <div class="sd-box" data-fade>
+      <h3>Tools we use</h3><p>AWS, Windows Server, DNS, REST APIs, databases and project documentation tools.</p>
+      <h3>Who it is for</h3><p>Growing businesses and project teams that need infrastructure set up properly without a full-time systems engineer.</p>
+      <h3>Outcome to aim for</h3><p>Better visibility across your systems, clearer handovers and a more structured, lower-risk implementation.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pg-sec">
+  <div class="pg-in">
+    <div class="sec-head" data-fade><span class="eyebrow"><i></i>Our process</span><h2>A straightforward way to move forward</h2></div>
+    <div class="st-grid" style="--n:4">
+      <div class="st-card" data-fade><span class="st-n">01</span><h3>Understand</h3><p>Review your goal, current process, requirements and constraints.</p></div>
+      <div class="st-card" data-fade><span class="st-n">02</span><h3>Plan</h3><p>Agree on the scope, deliverables, milestones and communication.</p></div>
+      <div class="st-card" data-fade><span class="st-n">03</span><h3>Build &amp; test</h3><p>Develop or coordinate the solution, then validate it against real scenarios.</p></div>
+      <div class="st-card" data-fade><span class="st-n">04</span><h3>Handover</h3><p>Document what was delivered and outline practical next steps.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pg-sec">
+  <div class="pg-in">
+    <div class="sec-head" data-fade><span class="eyebrow"><i></i>Common questions</span><h2>IT Infrastructure &amp; Systems Integration FAQs</h2></div>
+    <div class="sd-faq">
+      <details data-fade><summary>Can you deploy on our own AWS account?</summary><p>Yes. We work in your account using access you grant, ideally with least-privilege permissions you can revoke afterwards.</p></details>
+      <details data-fade><summary>Do you work with on-premises systems?</summary><p>Yes, mainly through planning, coordination, testing and documentation, plus hands-on remote work where access allows.</p></details>
+      <details data-fade><summary>How do you handle passwords and access?</summary><p>We ask for the minimum access needed, use secure sharing methods and recommend removing access once the work is complete.</p></details>
+      <details data-fade><summary>Can this be combined with automation?</summary><p>Yes. Infrastructure and integration work is often the foundation for n8n workflows and AI assistants.</p></details>
+          </div>
+  </div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you deploy on our own AWS account?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work in your account using access you grant, ideally with least-privilege permissions you can revoke afterwards."}},{"@type":"Question","name":"Do you work with on-premises systems?","acceptedAnswer":{"@type":"Answer","text":"Yes, mainly through planning, coordination, testing and documentation, plus hands-on remote work where access allows."}},{"@type":"Question","name":"How do you handle passwords and access?","acceptedAnswer":{"@type":"Answer","text":"We ask for the minimum access needed, use secure sharing methods and recommend removing access once the work is complete."}},{"@type":"Question","name":"Can this be combined with automation?","acceptedAnswer":{"@type":"Answer","text":"Yes. Infrastructure and integration work is often the foundation for n8n workflows and AI assistants."}}]}</script>
+
+<section class="pg-sec" style="padding-top:20px">
+  <div class="band" data-fade>
+    <div><h2>Let&rsquo;s discuss your project.</h2><p>Book a consultation and tell us what you want to improve. We will suggest a sensible first step.</p></div>
+    <div class="band-btns"><a class="c-btn" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation &rarr;</a><a class="c-ghost" href="/preview/contact/">Send a Message</a></div>
+  </div>
+  <div class="sd-rel">
+        <a href="/preview/services/ai-workflow-automation/">AI &amp; Workflow Automation &rarr;</a>
+        <a href="/preview/services/project-management-project-controls/">Project Management &amp; Project Controls &rarr;</a>
+        <a href="/preview/services/website-development-seo/">Website Development &amp; SEO &rarr;</a>
+        <a href="/preview/services/python-excel-data-solutions/">Python, Excel &amp; Data Solutions &rarr;</a>
+      </div>
+</section>
+5:[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$10"},"style":{"display":"contents"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$11"},"style":{"display":"contents"}}],"$L12"]
+13:Tc7d,<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-grid">
+      <div>
+        <a class="sf-logo" href="/preview/"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="">FizurPro</a>
+        <p class="sf-desc">AI automation for growing businesses: n8n workflows, AI agents, chatbots and integrations that remove repetitive work.</p>
+        <div class="sf-soc">
+          <a href="https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 1 0 0 3.94A1.97 1.97 0 0 0 5.25 3zM20.44 13.4c0-3.06-1.63-4.48-3.8-4.48a3.3 3.3 0 0 0-2.98 1.64V8.5h-3.38V20h3.38v-6.1c0-1.6.3-3.16 2.29-3.16 1.96 0 1.99 1.84 1.99 3.26V20h3.38z"/></svg></a>
+          <a href="https://www.facebook.com/fizurtech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.5 0-4 1.6-4 4V11H7.5v3.5H10V21h3.6v-6.5h3L17 11h-3.4V8.9c0-.6.3-.9.9-.9z"/></svg></a>
+          <a href="https://www.instagram.com/fizurtech/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:aipro@fizur.tech" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a>
+        </div>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Services</h2>
+        <a href="/preview/services/ai-workflow-automation/">AI &amp; Workflow Automation</a>
+        <a href="/preview/services/project-management-project-controls/">Project Management</a>
+        <a href="/preview/services/python-excel-data-solutions/">Python, Excel &amp; Data</a>
+        <a href="/preview/services/it-infrastructure-systems-integration/">IT Infrastructure</a>
+        <a href="/preview/services/website-development-seo/">Website Development &amp; SEO</a>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Get in touch</h2>
+        <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation</a>
+        <a href="/preview/contact/">Send a Message</a>
+        <a href="/preview/insights/">Insights &amp; Guides</a>
+        <a href="mailto:aipro@fizur.tech">aipro@fizur.tech</a>
+      </div>
+    </div>
+    <div class="sf-bot">
+      <span>&copy; 2026 FizurPro. All rights reserved.</span>
+      <span><a href="/preview/privacy-policy/">Privacy Policy</a> &middot; <a href="/preview/cookie-policy/">Cookie Policy</a> · <a href="/preview/terms/">Terms of Service</a> &middot; <button type="button" class="fz-cookie-link" data-fz-cookie-settings style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer">Cookie settings</button></span>
+    </div>
+  </div>
+</footer>
+12:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$13"},"style":{"display":"contents"}}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+9:{"metadata":[["$","title","0",{"children":"IT Infrastructure & Systems Integration | FizurPro"}],["$","meta","1",{"name":"description","content":"Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"

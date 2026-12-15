@@ -1,0 +1,168 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[1402,["182","static/chunks/app/%5Bslug%5D/page-97035e5906d17a31.js"],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+0:{"P":null,"b":"kGfJWpHBss8uCOZGFLVv3","p":"/preview","c":["","automate-lead-follow-up-n8n",""],"i":false,"f":[[["",{"children":[["slug","automate-lead-follow-up-n8n","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap"}],[["$","link","style",{"rel":"stylesheet","href":"/preview/theme/style.css"}],["$","link","extra",{"rel":"stylesheet","href":"/preview/theme/extra.css"}],["$","link","extra2",{"rel":"stylesheet","href":"/preview/theme/extra2.css"}],["$","link","contact",{"rel":"stylesheet","href":"/preview/theme/contact.css"}],["$","link","pages",{"rel":"stylesheet","href":"/preview/theme/pages.css"}],["$","link","detail",{"rel":"stylesheet","href":"/preview/theme/detail.css"}],["$","link","brand",{"rel":"stylesheet","href":"/preview/theme/brand.css"}]]]}],["$","body",null,{"className":"fzv2","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L4",null,{"src":"https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/app.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/extra.js","strategy":"afterInteractive"}]]}]]}]]}],{"children":[["slug","automate-lead-follow-up-n8n","d"],["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+10:T602,<nav class="nav" id="nav" aria-label="Primary navigation">
+  <a class="logo" href="/preview/" aria-label="FizurPro home"><img class="logo-img" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="30" height="30">FizurPro&trade;</a>
+  <div class="nav-links">
+    <a href="/preview/">Home</a>
+    <a href="/preview/services/">Services</a>
+    <a href="/preview/about/">About</a>
+    <a href="/preview/insights/" class="active" aria-current="page">Insights</a>
+    <a href="/preview/contact/">Contact</a>
+      </div>
+  <div class="nav-actions">
+    <a class="btn-nav btn-hair" href="mailto:aipro@fizur.tech">Email us</a>
+    <a class="btn-nav btn-green" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Call</a>
+  </div>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch day or night mode">
+    <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Open menu" onclick="document.getElementById('mm').classList.add('open')">
+    <svg width="20" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 1H21M1 7H21M1 13H21"/></svg>
+  </button>
+</nav>
+11:T1113,<header class="c-hero sm"><div class="veil"></div><div class="c-hero-in">
+<span class="crumb" data-fade><a href="/preview/insights/">Insights</a> / Blog</span>
+<h1 data-fade>How to Automate Lead Follow-Up with n8n: A Practical Guide for Small Businesses</h1>
+<div class="post-meta" data-fade><span>Nov 1, 2026</span><span>2 min read</span></div></div></header>
+<section class="pg-sec"><div class="pg-in"><div class="post-cover"><img src="https://fizurpro.com/wp-content/uploads/2026/11/n8n-lead-follow-up-featured-1024x538.png" alt=""></div>
+<article class="prose">
+<p class="wp-block-paragraph">Most small businesses do not lose leads because their service is poor. They lose them because the enquiry sat unanswered in an inbox for two days. Automating the first steps of follow-up fixes that, and you do not need a large team or an expensive CRM to do it. This guide shows how a tool called n8n can do it.</p>
+
+
+
+<h3 class="wp-block-heading">What n8n is</h3>
+
+
+
+<p class="wp-block-paragraph">n8n is a workflow automation tool. You connect apps you already use, such as your website form, email, Google Sheets, a CRM or Slack, and describe what should happen when something occurs. Each workflow is built from steps called nodes. n8n can run on its own server, which suits businesses that want control over where their data lives.</p>
+
+
+
+<h3 class="wp-block-heading">The problem with manual follow-up</h3>
+
+
+
+<p class="wp-block-paragraph">When an enquiry arrives, someone has to notice it, copy the details somewhere, reply and remember to check back. Each of those steps depends on a person being free at that moment. Enquiries that come in at night, on weekends or during a busy project are the ones that slip.</p>
+
+
+
+<h3 class="wp-block-heading">A simple lead follow-up workflow</h3>
+
+
+
+<p class="wp-block-paragraph">Here is a workflow that works for most service businesses. It has five steps.</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Capture.</strong> Your website form sends the enquiry to n8n through a webhook, a web address that n8n listens on.</li>
+
+
+
+<li><strong>Record.</strong> n8n adds the name, email, service and message to a Google Sheet or your CRM, so every lead is in one place.</li>
+
+
+
+<li><strong>Notify.</strong> n8n sends you a message by email or Slack with the details, so you know within a minute.</li>
+
+
+
+<li><strong>Reply.</strong> n8n sends the person a short, honest acknowledgement: you received their message and when they can expect a proper answer.</li>
+
+
+
+<li><strong>Remind.</strong> If the lead&#8217;s status is still &#8220;new&#8221; after two days, n8n reminds you to follow up.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph">None of these steps replaces your own judgement. They only make sure nothing is missed and that the person hears from you quickly.</p>
+
+
+
+<h3 class="wp-block-heading">What to get right</h3>
+
+
+
+<ul class="wp-block-list">
+<li><strong>Write the automatic reply carefully.</strong> It should say plainly that it is an automatic acknowledgement and give a real timeframe you can keep.</li>
+
+
+
+<li><strong>Protect personal data.</strong> Collect only what you need, store it in a place with proper access control, and mention it in your privacy policy.</li>
+
+
+
+<li><strong>Test with your own enquiry first.</strong> Submit the form yourself and check each step, including what happens if an email address is mistyped.</li>
+
+
+
+<li><strong>Plan for failures.</strong> Set n8n to alert you if a step errors, so a broken connection does not silently drop leads.</li>
+</ul>
+
+
+
+<h3 class="wp-block-heading">Where to go from here</h3>
+
+
+
+<p class="wp-block-paragraph">Once the basic workflow runs reliably, businesses often extend it: routing leads by service type, adding enquiries to a calendar for a call, or sending a proposal template. Start small, confirm it works, then add one step at a time.</p>
+
+
+
+<h3 class="wp-block-heading">Talk to us</h3>
+
+
+
+<p class="wp-block-paragraph">FizurPro builds and maintains n8n automations for businesses worldwide, from a first lead-capture workflow to larger systems that connect several tools. If you would like help setting this up, send us a short description of your process at <a target="_blank" rel="noopener" href="mailto:aipro@fizur.tech">aipro@fizur.tech</a> or use the contact form, and we will reply with a practical next step.</p>
+</article></div></section>5:[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$10"},"style":{"display":"contents"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$11"},"style":{"display":"contents"}}],"$L12"]
+13:Tc7d,<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-grid">
+      <div>
+        <a class="sf-logo" href="/preview/"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="">FizurPro</a>
+        <p class="sf-desc">AI automation for growing businesses: n8n workflows, AI agents, chatbots and integrations that remove repetitive work.</p>
+        <div class="sf-soc">
+          <a href="https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 1 0 0 3.94A1.97 1.97 0 0 0 5.25 3zM20.44 13.4c0-3.06-1.63-4.48-3.8-4.48a3.3 3.3 0 0 0-2.98 1.64V8.5h-3.38V20h3.38v-6.1c0-1.6.3-3.16 2.29-3.16 1.96 0 1.99 1.84 1.99 3.26V20h3.38z"/></svg></a>
+          <a href="https://www.facebook.com/fizurtech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.5 0-4 1.6-4 4V11H7.5v3.5H10V21h3.6v-6.5h3L17 11h-3.4V8.9c0-.6.3-.9.9-.9z"/></svg></a>
+          <a href="https://www.instagram.com/fizurtech/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:aipro@fizur.tech" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a>
+        </div>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Services</h2>
+        <a href="/preview/services/ai-workflow-automation/">AI &amp; Workflow Automation</a>
+        <a href="/preview/services/project-management-project-controls/">Project Management</a>
+        <a href="/preview/services/python-excel-data-solutions/">Python, Excel &amp; Data</a>
+        <a href="/preview/services/it-infrastructure-systems-integration/">IT Infrastructure</a>
+        <a href="/preview/services/website-development-seo/">Website Development &amp; SEO</a>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Get in touch</h2>
+        <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation</a>
+        <a href="/preview/contact/">Send a Message</a>
+        <a href="/preview/insights/">Insights &amp; Guides</a>
+        <a href="mailto:aipro@fizur.tech">aipro@fizur.tech</a>
+      </div>
+    </div>
+    <div class="sf-bot">
+      <span>&copy; 2026 FizurPro. All rights reserved.</span>
+      <span><a href="/preview/privacy-policy/">Privacy Policy</a> &middot; <a href="/preview/cookie-policy/">Cookie Policy</a> · <a href="/preview/terms/">Terms of Service</a> &middot; <button type="button" class="fz-cookie-link" data-fz-cookie-settings style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer">Cookie settings</button></span>
+    </div>
+  </div>
+</footer>
+12:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$13"},"style":{"display":"contents"}}]
+9:{"metadata":[["$","title","0",{"children":"How to Automate Lead Follow-Up with n8n: A Practical Guide for Small Businesses | FizurPro"}],["$","meta","1",{"name":"description","content":"Most small businesses do not lose leads because their service is poor. They lose them because the enquiry sat unanswered in an inbox for two days. Automati"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"

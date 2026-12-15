@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[1402,["177","static/chunks/app/layout-97035e5906d17a31.js"],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+0:{"P":null,"b":"kGfJWpHBss8uCOZGFLVv3","p":"/preview","c":["","services","website-development-seo",""],"i":false,"f":[[["",{"children":["services",{"children":[["slug","website-development-seo","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap"}],[["$","link","style",{"rel":"stylesheet","href":"/preview/theme/style.css"}],["$","link","extra",{"rel":"stylesheet","href":"/preview/theme/extra.css"}],["$","link","extra2",{"rel":"stylesheet","href":"/preview/theme/extra2.css"}],["$","link","contact",{"rel":"stylesheet","href":"/preview/theme/contact.css"}],["$","link","pages",{"rel":"stylesheet","href":"/preview/theme/pages.css"}],["$","link","detail",{"rel":"stylesheet","href":"/preview/theme/detail.css"}],["$","link","brand",{"rel":"stylesheet","href":"/preview/theme/brand.css"}]]]}],["$","body",null,{"className":"fzv2","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L4",null,{"src":"https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/app.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/extra.js","strategy":"afterInteractive"}]]}]]}]]}],{"children":["services",["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","website-development-seo","d"],["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+10:T602,<nav class="nav" id="nav" aria-label="Primary navigation">
+  <a class="logo" href="/preview/" aria-label="FizurPro home"><img class="logo-img" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="30" height="30">FizurPro&trade;</a>
+  <div class="nav-links">
+    <a href="/preview/">Home</a>
+    <a href="/preview/services/" class="active" aria-current="page">Services</a>
+    <a href="/preview/about/">About</a>
+    <a href="/preview/insights/">Insights</a>
+    <a href="/preview/contact/">Contact</a>
+      </div>
+  <div class="nav-actions">
+    <a class="btn-nav btn-hair" href="mailto:aipro@fizur.tech">Email us</a>
+    <a class="btn-nav btn-green" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Call</a>
+  </div>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch day or night mode">
+    <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Open menu" onclick="document.getElementById('mm').classList.add('open')">
+    <svg width="20" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 1H21M1 7H21M1 13H21"/></svg>
+  </button>
+</nav>
+11:T1dcc,<header class="c-hero sm">
+  <video class="art" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/130837c4-0244-4f37-9c61-8d801d93fd29.jpg" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260912_104303_0c6d60b2-9353-408e-9449-585108a22fb5.mp4"></video>
+  <div class="veil"></div>
+  <div class="c-hero-in">
+    <span class="crumb" data-fade><a href="/preview/services/">Services</a> / Website Development &amp; SEO</span>
+    <h1 data-fade>Website Development &amp; SEO</h1>
+    <p data-fade>WordPress websites and technical SEO for service businesses that need a credible, fast site that explains what they do and turns visitors into enquiries.</p>
+    <div class="c-hero-btns" data-fade>
+      <a class="c-btn" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation &#8599;</a>
+      <a class="c-ghost" href="/preview/services/">All Services</a>
+    </div>
+  </div>
+</header>
+
+<section class="pg-sec">
+  <div class="pg-in">
+    <div class="sec-head" data-fade><span class="eyebrow"><i></i>What we can help with</span><h2>Common Website Development &amp; SEO projects</h2></div>
+    <div class="sd-grid">
+            <article class="sd-card" data-fade><span class="sd-n">01</span><h3>WordPress website builds</h3><p>New sites with clear page structure, responsive layouts and content you can edit yourself.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">02</span><h3>Redesign &amp; restructuring</h3><p>Reorganise an existing site so visitors understand your services and know what to do next.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">03</span><h3>Technical SEO audit</h3><p>Checks of indexability, sitemaps, canonical tags, redirects, broken links and page speed.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">04</span><h3>On-page SEO</h3><p>Page titles, meta descriptions, headings and internal links written around how clients search.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">05</span><h3>Speed &amp; performance</h3><p>Image, caching and script improvements that make pages load faster on mobile and desktop.</p></article>
+            <article class="sd-card" data-fade><span class="sd-n">06</span><h3>Analytics &amp; conversion tracking</h3><p>Google Analytics 4 and Search Console set up with consent-aware tracking of enquiries and bookings.</p></article>
+          </div>
+  </div>
+</section>
+
+<section class="pg-sec">
+  <div class="pg-in sd-split">
+    <div class="sd-box" data-fade><span class="eyebrow"><i></i>What you get</span><h2>Clear deliverables</h2>
+      <ul class="sd-check"><li>A sitemap and page structure agreed before design starts</li><li>Responsive, accessible pages built in WordPress</li><li>Unique SEO titles and descriptions for every key page</li><li>Google Analytics 4 and Google Search Console configured</li><li>A cookie consent banner and policy links in place</li><li>A short handover guide for editing your content</li></ul>
+    </div>
+    <div class="sd-box" data-fade>
+      <h3>Tools we use</h3><p>WordPress, HTML, CSS, JavaScript, Google Analytics 4, Google Search Console and LiteSpeed Cache.</p>
+      <h3>Who it is for</h3><p>Consultants, agencies and small businesses that want a professional site without hiring a full in-house web team.</p>
+      <h3>Outcome to aim for</h3><p>A professional website with clear journeys for visitors and solid technical foundations for search engines.</p>
+    </div>
+  </div>
+</section>
+
+<section class="pg-sec">
+  <div class="pg-in">
+    <div class="sec-head" data-fade><span class="eyebrow"><i></i>Our process</span><h2>A straightforward way to move forward</h2></div>
+    <div class="st-grid" style="--n:4">
+      <div class="st-card" data-fade><span class="st-n">01</span><h3>Understand</h3><p>Review your goal, current process, requirements and constraints.</p></div>
+      <div class="st-card" data-fade><span class="st-n">02</span><h3>Plan</h3><p>Agree on the scope, deliverables, milestones and communication.</p></div>
+      <div class="st-card" data-fade><span class="st-n">03</span><h3>Build &amp; test</h3><p>Develop or coordinate the solution, then validate it against real scenarios.</p></div>
+      <div class="st-card" data-fade><span class="st-n">04</span><h3>Handover</h3><p>Document what was delivered and outline practical next steps.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pg-sec">
+  <div class="pg-in">
+    <div class="sec-head" data-fade><span class="eyebrow"><i></i>Common questions</span><h2>Website Development &amp; SEO FAQs</h2></div>
+    <div class="sd-faq">
+      <details data-fade><summary>Can you guarantee search rankings?</summary><p>No one can honestly guarantee rankings. We fix the technical and on-page foundations that give your pages the best chance to be found.</p></details>
+      <details data-fade><summary>Can you work on my existing website?</summary><p>Yes. We can audit and improve an existing WordPress site instead of rebuilding it.</p></details>
+      <details data-fade><summary>Will I be able to edit the site myself?</summary><p>Yes. Content is managed in the WordPress editor, and we provide a short guide for common changes.</p></details>
+      <details data-fade><summary>Do you set up analytics?</summary><p>Yes. We configure Google Analytics 4 and Search Console, with tracking that respects your visitors’ cookie choices.</p></details>
+          </div>
+  </div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you guarantee search rankings?","acceptedAnswer":{"@type":"Answer","text":"No one can honestly guarantee rankings. We fix the technical and on-page foundations that give your pages the best chance to be found."}},{"@type":"Question","name":"Can you work on my existing website?","acceptedAnswer":{"@type":"Answer","text":"Yes. We can audit and improve an existing WordPress site instead of rebuilding it."}},{"@type":"Question","name":"Will I be able to edit the site myself?","acceptedAnswer":{"@type":"Answer","text":"Yes. Content is managed in the WordPress editor, and we provide a short guide for common changes."}},{"@type":"Question","name":"Do you set up analytics?","acceptedAnswer":{"@type":"Answer","text":"Yes. We configure Google Analytics 4 and Search Console, with tracking that respects your visitors’ cookie choices."}}]}</script>
+
+<section class="pg-sec" style="padding-top:20px">
+  <div class="band" data-fade>
+    <div><h2>Let&rsquo;s discuss your project.</h2><p>Book a consultation and tell us what you want to improve. We will suggest a sensible first step.</p></div>
+    <div class="band-btns"><a class="c-btn" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation &rarr;</a><a class="c-ghost" href="/preview/contact/">Send a Message</a></div>
+  </div>
+  <div class="sd-rel">
+        <a href="/preview/services/ai-workflow-automation/">AI &amp; Workflow Automation &rarr;</a>
+        <a href="/preview/services/project-management-project-controls/">Project Management &amp; Project Controls &rarr;</a>
+        <a href="/preview/services/python-excel-data-solutions/">Python, Excel &amp; Data Solutions &rarr;</a>
+        <a href="/preview/services/it-infrastructure-systems-integration/">IT Infrastructure &amp; Systems Integration &rarr;</a>
+      </div>
+</section>
+5:[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$10"},"style":{"display":"contents"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$11"},"style":{"display":"contents"}}],"$L12"]
+13:Tc7d,<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-grid">
+      <div>
+        <a class="sf-logo" href="/preview/"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="">FizurPro</a>
+        <p class="sf-desc">AI automation for growing businesses: n8n workflows, AI agents, chatbots and integrations that remove repetitive work.</p>
+        <div class="sf-soc">
+          <a href="https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 1 0 0 3.94A1.97 1.97 0 0 0 5.25 3zM20.44 13.4c0-3.06-1.63-4.48-3.8-4.48a3.3 3.3 0 0 0-2.98 1.64V8.5h-3.38V20h3.38v-6.1c0-1.6.3-3.16 2.29-3.16 1.96 0 1.99 1.84 1.99 3.26V20h3.38z"/></svg></a>
+          <a href="https://www.facebook.com/fizurtech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.5 0-4 1.6-4 4V11H7.5v3.5H10V21h3.6v-6.5h3L17 11h-3.4V8.9c0-.6.3-.9.9-.9z"/></svg></a>
+          <a href="https://www.instagram.com/fizurtech/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:aipro@fizur.tech" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a>
+        </div>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Services</h2>
+        <a href="/preview/services/ai-workflow-automation/">AI &amp; Workflow Automation</a>
+        <a href="/preview/services/project-management-project-controls/">Project Management</a>
+        <a href="/preview/services/python-excel-data-solutions/">Python, Excel &amp; Data</a>
+        <a href="/preview/services/it-infrastructure-systems-integration/">IT Infrastructure</a>
+        <a href="/preview/services/website-development-seo/">Website Development &amp; SEO</a>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Get in touch</h2>
+        <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation</a>
+        <a href="/preview/contact/">Send a Message</a>
+        <a href="/preview/insights/">Insights &amp; Guides</a>
+        <a href="mailto:aipro@fizur.tech">aipro@fizur.tech</a>
+      </div>
+    </div>
+    <div class="sf-bot">
+      <span>&copy; 2026 FizurPro. All rights reserved.</span>
+      <span><a href="/preview/privacy-policy/">Privacy Policy</a> &middot; <a href="/preview/cookie-policy/">Cookie Policy</a> · <a href="/preview/terms/">Terms of Service</a> &middot; <button type="button" class="fz-cookie-link" data-fz-cookie-settings style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer">Cookie settings</button></span>
+    </div>
+  </div>
+</footer>
+12:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$13"},"style":{"display":"contents"}}]
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+9:{"metadata":[["$","title","0",{"children":"WordPress Website Development & Technical SEO | FizurPro"}],["$","meta","1",{"name":"description","content":"WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"

@@ -1,0 +1,106 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[1402,["182","static/chunks/app/%5Bslug%5D/page-97035e5906d17a31.js"],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+0:{"P":null,"b":"kGfJWpHBss8uCOZGFLVv3","p":"/preview","c":["","salesforce-gives-ai-agents-identity-and-shared-memory",""],"i":false,"f":[[["",{"children":[["slug","salesforce-gives-ai-agents-identity-and-shared-memory","d"],{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap"}],[["$","link","style",{"rel":"stylesheet","href":"/preview/theme/style.css"}],["$","link","extra",{"rel":"stylesheet","href":"/preview/theme/extra.css"}],["$","link","extra2",{"rel":"stylesheet","href":"/preview/theme/extra2.css"}],["$","link","contact",{"rel":"stylesheet","href":"/preview/theme/contact.css"}],["$","link","pages",{"rel":"stylesheet","href":"/preview/theme/pages.css"}],["$","link","detail",{"rel":"stylesheet","href":"/preview/theme/detail.css"}],["$","link","brand",{"rel":"stylesheet","href":"/preview/theme/brand.css"}]]]}],["$","body",null,{"className":"fzv2","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L4",null,{"src":"https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/app.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview/theme/extra.js","strategy":"afterInteractive"}]]}]]}]]}],{"children":[["slug","salesforce-gives-ai-agents-identity-and-shared-memory","d"],["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+10:T602,<nav class="nav" id="nav" aria-label="Primary navigation">
+  <a class="logo" href="/preview/" aria-label="FizurPro home"><img class="logo-img" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="30" height="30">FizurPro&trade;</a>
+  <div class="nav-links">
+    <a href="/preview/">Home</a>
+    <a href="/preview/services/">Services</a>
+    <a href="/preview/about/">About</a>
+    <a href="/preview/insights/" class="active" aria-current="page">Insights</a>
+    <a href="/preview/contact/">Contact</a>
+      </div>
+  <div class="nav-actions">
+    <a class="btn-nav btn-hair" href="mailto:aipro@fizur.tech">Email us</a>
+    <a class="btn-nav btn-green" href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Call</a>
+  </div>
+  <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch day or night mode">
+    <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <button class="menu-btn" type="button" aria-label="Open menu" onclick="document.getElementById('mm').classList.add('open')">
+    <svg width="20" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M1 1H21M1 7H21M1 13H21"/></svg>
+  </button>
+</nav>
+11:T261d,<header class="c-hero sm"><div class="veil"></div><div class="c-hero-in">
+<span class="crumb" data-fade><a href="/preview/insights/">Insights</a> / Blog</span>
+<h1 data-fade>Salesforce Gives AI Agents Identity and Shared Memory</h1>
+<div class="post-meta" data-fade><span>Dec 11, 2026</span><span>5 min read</span></div></div></header>
+<section class="pg-sec"><div class="pg-in"><div class="post-cover"><img src="https://fizurpro.com/wp-content/uploads/2026/12/fizurpro-salesforce-agents-819x1024.jpg" alt=""></div>
+<article class="prose"><p class="wp-block-paragraph">For the past two years, most conversations about AI agents have focused on what a single agent can do: answer a customer, qualify a lead, draft a reply. As companies move from one agent to many, two less glamorous questions become the real blockers. Who exactly did this action, the employee or the agent? And why does every agent start each task knowing nothing about the customer that another agent already learned? On December 3, Salesforce announced two capabilities aimed squarely at those questions: <strong>Agent Identity</strong> and <strong>Agent Memory</strong>.</p>
+<p class="wp-block-paragraph">Here is what was announced, why it matters even if you do not use Salesforce, and how to apply the same design ideas in your own automation stack today.</p>
+<h2 class="wp-block-heading">What happened</h2>
+<p class="wp-block-paragraph">According to <a href="https://www.salesforce.com/news/stories/agent-identity-business-context/" target="_blank" rel="noopener">Salesforce&#8217;s announcement</a>, the release has two main parts.</p>
+<p class="wp-block-paragraph"><strong>Agent Identity</strong> gives each AI agent its own distinct identity instead of letting it act invisibly under a human account. Administrators use a feature called Scoped Access to define what each agent may see and do on behalf of an employee. Salesforce says agents never exceed the permissions of the person they represent, and their actions can be told apart from that person&#8217;s own actions. It is delivered through Salesforce&#8217;s Headless Toolkit and works with a company&#8217;s existing objects, fields, validation rules and security controls. Agent Identity and Scoped Access for third-party agents acting on behalf of an individual employee became generally available on December 8, with organisation-level support for third-party agents expected in early 2027.</p>
+<p class="wp-block-paragraph"><strong>Agent Memory</strong> gives agents a shared, governed understanding of the business. It combines a knowledge graph of how data relates with a shared memory that records new facts, preferences and learnings as agents work. It is built on Salesforce Data 360 and can reach data held in Snowflake, Databricks, AWS and Microsoft without copying it. Importantly, it is not limited to Salesforce&#8217;s own Agentforce: the company says it is available to custom agents and third-party assistants such as Claude, ChatGPT, Copilot and Gemini through APIs, SDKs and the Model Context Protocol (MCP).</p>
+<p class="wp-block-paragraph">A component called <strong>Context Assembly</strong> feeds each agent only the data and memory relevant to its task and permissions. Salesforce reports that in its internal benchmarks this raised task success by 32% and cost savings by 22%, largely by cutting unnecessary tokens. These are vendor-reported figures, so treat them as a direction rather than a guarantee. Agent Memory and Context Assembly are generally available now, and Salesforce says more than 100 early adopter customers are using the capabilities. <a href="https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/" target="_blank" rel="noopener">SiliconANGLE&#8217;s coverage</a> adds independent context on the launch.</p>
+<h2 class="wp-block-heading">Why it matters for businesses</h2>
+<p class="wp-block-paragraph">Even if your company never touches Salesforce, this release is a useful signal of where agent automation is heading. Three lessons stand out.</p>
+<p class="wp-block-paragraph"><strong>1. Agents need their own accounts and audit trails.</strong> Many early agent projects simply reuse an employee&#8217;s login or an admin API key. That works in a demo, but it becomes a problem the first time an agent updates the wrong record, sends an email nobody approved, or a compliance team asks who changed a customer&#8217;s details. Giving each agent a named identity with narrow permissions makes mistakes containable and actions traceable. For businesses serving clients in the UK and Europe, where data protection rules expect clear accountability, this is not optional for long.</p>
+<p class="wp-block-paragraph"><strong>2. Shared memory is what turns several agents into a team.</strong> A sales agent that learns a prospect prefers WhatsApp over email is only useful if the support agent and the follow-up agent also know it. Without shared memory, each agent asks the same questions again, contradicts the others, and frustrates customers. Centralised, governed memory is what lets a multi-agent setup feel like one coherent company.</p>
+<p class="wp-block-paragraph"><strong>3. Less context can mean better and cheaper results.</strong> It is tempting to give an agent everything &#8220;just in case&#8221;. The Context Assembly idea points the other way: send only what the task needs. That usually improves accuracy and lowers model costs, which matters a great deal once agents handle thousands of conversations a month.</p>
+<p class="wp-block-paragraph">The support for MCP is also worth noting. It confirms that MCP is becoming a common way for agents from different vendors to reach business systems, which means investments you make in MCP-friendly tools today are less likely to be locked to one platform.</p>
+<h2 class="wp-block-heading">How to put it to work</h2>
+<p class="wp-block-paragraph">You do not need an enterprise Salesforce licence to apply these principles. Here is a practical pattern we use for small and mid-sized businesses running a lead-handling workflow with two agents: an AI receptionist that answers website chat and WhatsApp, and a follow-up agent that nurtures leads by email.</p>
+<h3 class="wp-block-heading">Step 1: Give each agent its own identity</h3>
+<p class="wp-block-paragraph">Create a separate service user or API key in your CRM (HubSpot, GoHighLevel, Zoho or Salesforce) for each agent, named clearly, for example &#8220;AI Receptionist&#8221; and &#8220;AI Follow-up&#8221;. Grant the receptionist permission to create contacts and log notes, but not to change deal values. Grant the follow-up agent permission to send templated emails and update lead stage, but not to delete records. Every change in the CRM now shows which agent made it.</p>
+<h3 class="wp-block-heading">Step 2: Build one shared memory store</h3>
+<p class="wp-block-paragraph">In n8n or Make, add a simple &#8220;customer memory&#8221; table, for example in Postgres, Airtable or a CRM custom object, keyed by contact. Whenever either agent learns a durable fact (preferred channel, budget range, timezone, the service they asked about), a workflow step writes it to this table with the agent&#8217;s name and a timestamp.</p>
+<h3 class="wp-block-heading">Step 3: Assemble context per task</h3>
+<p class="wp-block-paragraph">Before each agent call, a small workflow step fetches only the fields that task needs. The follow-up agent drafting an email gets the contact&#8217;s name, service interest, last conversation summary and preferred tone, not the full CRM history. This keeps prompts short, costs predictable and answers focused.</p>
+<h3 class="wp-block-heading">Step 4: Add a human checkpoint and a log</h3>
+<p class="wp-block-paragraph">Route anything unusual, such as a refund request, a complaint or a large quote, to a person through Slack or email for approval. Keep a log of every agent action with its identity, input and output. This is your audit trail and the fastest way to improve the agents week by week.</p>
+<p class="wp-block-paragraph">The result is a small &#8220;digital team&#8221; where each agent has a clear role, limited permissions and access to the same up-to-date knowledge about each customer, which is the same architecture Salesforce is now productising for large enterprises.</p>
+<h2 class="wp-block-heading">Conclusion</h2>
+<p class="wp-block-paragraph">Salesforce&#8217;s Agent Identity and Agent Memory are a sign that the agent market is maturing from impressive demos to dependable operations. Identity, permissions, shared memory and lean context are becoming the foundations of any serious agent deployment. Whether you run Salesforce, GoHighLevel or a custom n8n stack, building those foundations now will make every future agent safer, cheaper and more useful.</p>
+<h2 class="wp-block-heading">Ready to build agents your team can trust?</h2>
+<p class="wp-block-paragraph">FizurPro designs and builds AI agents and automation workflows for businesses in the USA, UK, UAE and Europe, with clear permissions, shared memory and human oversight built in from day one. <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener"><strong>Book a free consultation</strong></a> and we will map out the first agent workflow that fits your business.</p>
+<p class="wp-block-paragraph"><em>Sources: <a href="https://www.salesforce.com/news/stories/agent-identity-business-context/" target="_blank" rel="noopener">Salesforce News</a>; <a href="https://siliconangle.com/2026/12/03/salesforce-gives-ai-agents-identities-of-their-own-and-a-collective-memory/" target="_blank" rel="noopener">SiliconANGLE</a>.</em></p></article></div></section>5:[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$10"},"style":{"display":"contents"}}],["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$11"},"style":{"display":"contents"}}],"$L12"]
+13:Tc7d,<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-grid">
+      <div>
+        <a class="sf-logo" href="/preview/"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="">FizurPro</a>
+        <p class="sf-desc">AI automation for growing businesses: n8n workflows, AI agents, chatbots and integrations that remove repetitive work.</p>
+        <div class="sf-soc">
+          <a href="https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 1 0 0 3.94A1.97 1.97 0 0 0 5.25 3zM20.44 13.4c0-3.06-1.63-4.48-3.8-4.48a3.3 3.3 0 0 0-2.98 1.64V8.5h-3.38V20h3.38v-6.1c0-1.6.3-3.16 2.29-3.16 1.96 0 1.99 1.84 1.99 3.26V20h3.38z"/></svg></a>
+          <a href="https://www.facebook.com/fizurtech" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.5 0-4 1.6-4 4V11H7.5v3.5H10V21h3.6v-6.5h3L17 11h-3.4V8.9c0-.6.3-.9.9-.9z"/></svg></a>
+          <a href="https://www.instagram.com/fizurtech/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></a>
+          <a href="mailto:aipro@fizur.tech" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a>
+        </div>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Services</h2>
+        <a href="/preview/services/ai-workflow-automation/">AI &amp; Workflow Automation</a>
+        <a href="/preview/services/project-management-project-controls/">Project Management</a>
+        <a href="/preview/services/python-excel-data-solutions/">Python, Excel &amp; Data</a>
+        <a href="/preview/services/it-infrastructure-systems-integration/">IT Infrastructure</a>
+        <a href="/preview/services/website-development-seo/">Website Development &amp; SEO</a>
+      </div>
+      <div class="sf-col">
+        <h2 class="sf-h">Get in touch</h2>
+        <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener">Book a Consultation</a>
+        <a href="/preview/contact/">Send a Message</a>
+        <a href="/preview/insights/">Insights &amp; Guides</a>
+        <a href="mailto:aipro@fizur.tech">aipro@fizur.tech</a>
+      </div>
+    </div>
+    <div class="sf-bot">
+      <span>&copy; 2026 FizurPro. All rights reserved.</span>
+      <span><a href="/preview/privacy-policy/">Privacy Policy</a> &middot; <a href="/preview/cookie-policy/">Cookie Policy</a> · <a href="/preview/terms/">Terms of Service</a> &middot; <button type="button" class="fz-cookie-link" data-fz-cookie-settings style="background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer">Cookie settings</button></span>
+    </div>
+  </div>
+</footer>
+12:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$13"},"style":{"display":"contents"}}]
+9:{"metadata":[["$","title","0",{"children":"Salesforce Gives AI Agents Identity and Shared Memory | FizurPro"}],["$","meta","1",{"name":"description","content":"Salesforce launched Agent Identity and Agent Memory for AI agents. What it means for businesses, plus a practical multi-agent setup you can copy."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"
