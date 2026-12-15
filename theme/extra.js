@@ -53,7 +53,7 @@ fpTilt();
 (function(){
   var g=document.getElementById('posts-x');if(!g)return;
   function txt(h){var d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()}
-  fetch('https://fizurpro.com/wp-json/wp/v2/posts?per_page=3&_embed').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(ps){
+  fetch((window.FP_WP||'https://fizurpro.com')+'/wp-json/wp/v2/posts?per_page=3&_embed').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(ps){
     if(!ps.length)throw 0;
     g.innerHTML=ps.map(function(p,i){
       var em=p._embedded||{},m=em['wp:featuredmedia']&&em['wp:featuredmedia'][0],
@@ -64,7 +64,7 @@ fpTilt();
           dt=new Date(p.date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
       if(ex.length>(i?110:180))ex=ex.slice(0,i?107:177)+'...';
       var media=img?'<img src="'+img+'" alt="" loading="lazy">':'<div class="pv-art">'+title.charAt(0)+'</div>';
-      return '<a class="pv '+(i?'sm':'feat')+'" href="'+p.link+'" style="transition-delay:'+(i*140)+'ms"><div class="pv-media">'+media+'<span class="pv-cat">'+cat+'</span><span class="pv-time">'+mins+' min read</span></div><div class="pv-b"><span class="pv-d">'+dt+'</span><h3>'+title+'</h3><p>'+ex+'</p><span class="more">Read article <i>&rarr;</i></span></div></a>';
+      return '<a class="pv '+(i?'sm':'feat')+'" href="'+(window.fpLink?fpLink(p.link):p.link)+'" style="transition-delay:'+(i*140)+'ms"><div class="pv-media">'+media+'<span class="pv-cat">'+cat+'</span><span class="pv-time">'+mins+' min read</span></div><div class="pv-b"><span class="pv-d">'+dt+'</span><h3>'+title+'</h3><p>'+ex+'</p><span class="more">Read article <i>&rarr;</i></span></div></a>';
     }).join('');
     fpTilt(g);
   }).catch(function(){g.innerHTML='<p class="in-empty">See our latest articles on the <a href="/insights/" style="text-decoration:underline">Insights page</a>.</p>'});
