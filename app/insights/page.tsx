@@ -11,7 +11,7 @@ export default async function Insights() {
   const posts = await getPosts();
   const body = html("insights").replace(
     /(<div class="in-grid2" id="insGrid"[^>]*>)[\s\S]*?(<\/div>\s*(?:<div class="ins-more|<\/div>\s*<\/section>))/,
-    (_m, a, b) => `${a}${posts.slice(0, 9).map(cardHtml).join("")}${b}`,
+    (_m, a, b) => `${a.replace('class="in-grid2"', 'class="in-grid2 inview"')}${posts.slice(0, 9).map(cardHtml).join("")}${b}`,
   );
   return (
     <>
