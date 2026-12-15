@@ -24,14 +24,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return post ? postMeta(post) : {};
 }
 
+/** WordPress site that handles the contact form (theme handler + FizurPro CRM). */
+const WP_FORMS = process.env.NEXT_PUBLIC_WP_FORMS || "https://staging.fizurpro.com";
+
+/** Point the theme form at WordPress, drop the build-time token (fetched fresh on send), return here afterwards. */
+function contactForm(h: string) {
+  return h
+    .replace(/<form class="fz-form" id="fzForm" action="[^"]*"/, `<form class="fz-form" id="fzForm" data-wp="${WP_FORMS}" action="${WP_FORMS}/wp-admin/admin-post.php"`)
+    .replace(/(name="fizurpro_contact_nonce" value=")[^"]*"/, '$1"')
+    .replace(/(name="_wp_http_referer" value=")[^"]*"/, `$1${WP_FORMS.includes("staging") ? "https://staging.fizurpro.com" : "https://fizurpro.com"}${BP}/contact/"`);
+}
+
 export default async function Page({ params }: Props) {
   const { slug } = await params;
   if (STATIC_PAGES.includes(slug)) {
     const active = ["about", "services", "contact"].includes(slug) ? slug : "";
     return (
       <>
-        <Shell active={active} body={html(slug)} ld={pageLd(slug)} />
+        <Shell active={active} body={slug === "contact" ? contactForm(html(slug)) : html(slug)} ld={pageLd(slug)} />
         {slug === "contact" && <Script src={`${BP}/theme/contact.js`} strategy="afterInteractive" />}
+        {slug === "contact" && <Script src={`${BP}/theme/form-bridge.js`} strategy="afterInteractive" />}
       </>
     );
   }
