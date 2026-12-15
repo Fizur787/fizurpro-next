@@ -1,0 +1,78 @@
+/* ===== v10: FizurPro logo palette (indigo #4f46e5 + cyan #06b6d4) ===== */
+:root{--green:#4f46e5;--green-dark:#4338ca;--green-light:#818cf8;--green-soft:rgba(79,70,229,.18);--chev:rgba(165,180,252,.92)}
+html[data-theme=light] body,html[data-theme=light] .benefits,html[data-theme=light] .features,html[data-theme=light] .reviews,html[data-theme=light] .pricing,html[data-theme=light] .insights,html[data-theme=light] .c-wrap,html[data-theme=light] .pg-sec{background:#f7f9fc}
+html[data-theme=light] .cta .fade-t{background:linear-gradient(to bottom,#f7f9fc,transparent)}
+.progress{background:linear-gradient(90deg,#4f46e5,#06b6d4)}
+.nav::before{background:linear-gradient(180deg,rgba(255,255,255,.65),rgba(255,255,255,.12) 40%,rgba(255,255,255,.04) 60%,rgba(6,182,212,.55))}
+.nav-links a.active{color:#c7d2fe;background:rgba(79,70,229,.28)}
+.nav-links a:hover{color:#fff}
+html[data-theme=light] .nav.scrolled::before{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(0,0,0,.06) 50%,rgba(6,182,212,.5))}
+html[data-theme=light] .nav.scrolled .nav-links a.active{color:#4338ca;background:rgba(79,70,229,.1)}
+.btn-hair:hover{border-color:#818cf8}
+a:focus-visible{outline-color:#818cf8}
+/* Neural hero */
+.title em,.c-hero h1 em{background:linear-gradient(90deg,#a5b4fc,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rule{background:linear-gradient(180deg,rgba(129,140,248,.7),rgba(165,180,252,.92) 52%,rgba(6,182,212,.25))}
+.hcta{background:linear-gradient(180deg,rgba(6,12,22,0) 45%,rgba(6,12,22,.12) 78%,rgba(6,12,22,.28) 100%),linear-gradient(90deg,rgba(129,140,248,.22) 0%,rgba(165,180,252,.08) 22%,rgba(176,206,238,.03) 55%,rgba(34,211,238,.1) 100%),linear-gradient(90deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.17) 12%,rgba(255,255,255,.11) 26%,rgba(255,255,255,.07) 42%,rgba(255,255,255,.05) 60%,rgba(255,255,255,.04) 100%);box-shadow:0 -2px 20px rgba(129,140,248,.25),0 0 34px rgba(34,211,238,.16),inset 0 1.6px 0 0 rgba(240,242,255,.45)}
+.hcta:hover{box-shadow:0 -2px 26px rgba(129,140,248,.45),0 0 44px rgba(79,70,229,.35),inset 0 1.6px 0 0 rgba(240,242,255,.55)}
+.hcta::before{background:linear-gradient(180deg,rgba(246,248,255,.95) 0%,rgba(246,248,255,.2) 45%,rgba(246,248,255,0) 78%),linear-gradient(90deg,rgba(165,180,252,.95) 0%,rgba(199,210,254,.7) 12%,rgba(226,230,234,.03) 32%,rgba(214,226,240,.02) 62%,rgba(165,243,252,.7) 90%,rgba(103,232,249,.95) 100%)}
+.eyebrow i::after{border-color:#818cf8}
+/* Benefits / features */
+.blob{background:#3730a3}
+.f-card,.rv-card,.pv{background:#0c0c14}
+.f-card{border-color:rgba(129,140,248,.22)}.f-card:hover{border-color:rgba(129,140,248,.55)}
+.f-panel{background:radial-gradient(circle at 50% 78%,rgba(79,70,229,.24),transparent 55%),linear-gradient(180deg,#12121c,#0e0e17)}
+.timeline{color:#a5b4fc}.timeline i{border-top-color:rgba(165,180,252,.55)}
+.bar{background:rgba(129,140,248,.25)}.bar.on{box-shadow:0 0 8px rgba(79,70,229,.7)}
+.automate{background:linear-gradient(100deg,#818cf8,#6366f1 40%,#4f46e5);box-shadow:0 6px 20px rgba(79,70,229,.5)}
+.metric span{color:#67e8f9}
+.flow{filter:hue-rotate(92deg)}
+.tilt::after{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(129,140,248,.16),transparent 42%)}
+@media (prefers-reduced-motion:no-preference){@keyframes pulse{50%{box-shadow:0 6px 34px rgba(99,102,241,.9)}}@keyframes glow{50%{box-shadow:0 0 0 6px rgba(79,70,229,.24)}}}
+html[data-theme=light] .f-panel{background:radial-gradient(circle at 50% 78%,rgba(79,70,229,.12),transparent 55%),linear-gradient(180deg,#f6f7ff,#eef0ff)}
+html[data-theme=light] .timeline{color:#4338ca}html[data-theme=light] .timeline i{border-top-color:rgba(67,56,202,.35)}
+html[data-theme=light] .bar{background:rgba(79,70,229,.2)}html[data-theme=light] .bar.on{background:#4f46e5}html[data-theme=light] .metric span{color:#0891b2}
+/* Reviews */
+.rv-card{border-color:rgba(129,140,248,.2)}.rv-card:hover{border-color:rgba(129,140,248,.55)}
+/* Process */
+.process{background:radial-gradient(circle at 15% 20%,#dfe3ff,transparent 45%),radial-gradient(circle at 85% 85%,#d4f4fa,transparent 45%),#f6f7ff;color:#102033}
+.process h2 .g{background-image:linear-gradient(90deg,#4f46e5,#06b6d4 50%,#4f46e5)}
+.p-line{background:linear-gradient(#4f46e5,#06b6d4 50%,rgba(6,182,212,0))}
+.p-dot{background:linear-gradient(135deg,#4f46e5,#06b6d4)}
+.p-chip:hover{box-shadow:0 10px 24px rgba(79,70,229,.25)}
+.process .lead,.pm-items div{color:#5c6b7a}
+/* Pricing */
+.spot::before{background:radial-gradient(circle 460px at var(--x) var(--y),rgba(129,140,248,.85),transparent 60%)}
+.pbadge{background:linear-gradient(110deg,#4f46e5 40%,#a5b4fc 50%,#4f46e5 60%);background-size:250% 100%}
+.ck{border-color:rgba(129,140,248,.5);background:rgba(79,70,229,.16);color:#a5b4fc}
+html[data-theme=light] .ck{color:#4f46e5}
+/* Insights cards */
+.in-all{border-color:rgba(129,140,248,.55);color:#a5b4fc}.in-all:hover{background:#4f46e5;color:#fff}
+.pv{border-color:rgba(129,140,248,.2)}.pv:hover{border-color:rgba(129,140,248,.6);box-shadow:0 22px 50px rgba(79,70,229,.2)}
+.pv-cat{background:#4f46e5}.pv-d,.pv .more{color:#a5b4fc}
+html[data-theme=light] .pv-d,html[data-theme=light] .pv .more,html[data-theme=light] .in-all{color:#4f46e5}
+.pv-art{background:radial-gradient(circle at 20% 30%,rgba(129,140,248,.6),transparent 45%),radial-gradient(circle at 80% 70%,rgba(6,182,212,.5),transparent 50%),linear-gradient(135deg,#1e1b4b,#0b1220);background-size:160% 160%}
+/* CTA + footer */
+.cta video{filter:none}
+.cb.solid{background:#4f46e5}.cb.solid:hover{background:#4338ca}
+.sf-soc a:hover{border-color:#818cf8;color:#a5b4fc;background:rgba(79,70,229,.12)}
+.sf-col a:hover,.sf-bot a:hover{color:#a5b4fc}
+html[data-theme=light] .sf-soc a:hover{color:#4f46e5;border-color:#4f46e5}
+html[data-theme=light] .sf-col a:hover,html[data-theme=light] .sf-bot a:hover{color:#4f46e5}
+/* Contact + pages */
+.c-card{border-color:rgba(129,140,248,.22)}
+.c-card,.st-card,.sv-card{background:#0c0c14}
+.c-btn,.fz-submit{background:#4f46e5}
+.c-btn:hover,.fz-submit:hover{background:#4338ca;box-shadow:0 12px 26px rgba(79,70,229,.4)}
+.chk li::before{color:#a5b4fc;background:rgba(79,70,229,.16);border-color:rgba(129,140,248,.5)}
+.c-mail a{color:#a5b4fc}
+html[data-theme=light] .chk li::before,html[data-theme=light] .c-mail a{color:#4f46e5}
+.fz-chip:hover span{border-color:rgba(129,140,248,.65)}
+.fz-chip input:checked+span,html[data-theme=light] .fz-chip input:checked+span{background:#4f46e5;border-color:#4f46e5;color:#fff;box-shadow:0 6px 18px rgba(79,70,229,.4)}
+.fz-chip input:focus-visible+span{outline-color:#818cf8}
+.fz-form input:focus,.fz-form textarea:focus{border-color:#6366f1;box-shadow:0 0 0 4px rgba(99,102,241,.2)}
+.notice{background:rgba(79,70,229,.12);border-color:rgba(129,140,248,.5);color:#e0e7ff}
+html[data-theme=light] .notice{color:#3730a3}
+html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=light] .sv-card{background:#fff}
+/* WordPress admin bar offset */
+.admin-bar .nav{top:44px}@media(max-width:782px){.admin-bar .nav{top:58px}}
