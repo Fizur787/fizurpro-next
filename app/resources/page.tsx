@@ -31,7 +31,7 @@ export default function Resources() {
 <label>Email<input type="text" name="email" autocomplete="email" inputmode="email" required></label>
 <label>Business <span class="opt">(optional)</span><input type="text" name="business" autocomplete="organization" maxlength="190"></label>
 <label class="hp" aria-hidden="true">Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-<label class="lib-consent"><input type="checkbox" name="consent" value="1" required> I agree FizurPro may email me about these resources and its services. I can unsubscribe any time. See the <a href="${BP}/privacy-policy/">Privacy Policy</a>.</label>
+<label class="lib-consent"><input type="checkbox" name="consent" value="1" required><span>I agree FizurPro may email me about these resources and its services. I can unsubscribe any time. See the <a href="${BP}/privacy-policy/">Privacy Policy</a>.</span></label>
 <button type="submit">Unlock the library</button>
 <p class="lib-msg" role="status" aria-live="polite"></p>
 </form>
