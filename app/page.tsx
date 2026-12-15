@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Shell from "./Shell";
-import { html, pageMeta } from "@/lib/theme";
+import { html, pageLd, pageMeta } from "@/lib/theme";
 import { getPosts } from "@/lib/wp";
 import { cardHtml } from "@/lib/cards";
 
@@ -12,5 +12,5 @@ export default async function Home() {
     /(<div class="in-grid2" id="posts-x">)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/,
     (_m, a, b) => `${a}${posts.map(cardHtml).join("")}${b}`,
   );
-  return <Shell active="" body={body} />;
+  return <Shell active="" body={body} ld={pageLd("home")} />;
 }

@@ -26,6 +26,17 @@ for (const d of fs.readdirSync(path.join(snap, "services"))) {
   if (fs.existsSync(path.join(snap, "services", d, "index.html"))) pages[`services__${d}`] = `services/${d}/index.html`;
 }
 const meta = {};
+// SEO tags the live theme prints in <head>: canonical, Open Graph, Twitter and JSON-LD.
+const head = (h) => h.slice(0, h.indexOf("</head>"));
+function seoOf(h) {
+  const hd = head(h);
+  const og = {}, tw = {};
+  for (const [, k, v] of hd.matchAll(/<meta property="og:([^"]+)" content="([^"]*)"/g)) og[k] = decode(v);
+  for (const [, k, v] of hd.matchAll(/<meta name="twitter:([^"]+)" content="([^"]*)"/g)) tw[k] = decode(v);
+  const ld = [...hd.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const canonical = (hd.match(/<link rel="canonical" href="([^"]*)"/) || [])[1] || "";
+  return { canonical, og, twitter: tw, ld };
+}
 for (const [key, file] of Object.entries(pages)) {
   const h = fs.readFileSync(path.join(snap, file), "utf8");
   let body = between(h, '<div id="main-content"></div>', '<footer class="site-foot">').replace('<div id="main-content"></div>', "");
@@ -33,12 +44,17 @@ for (const [key, file] of Object.entries(pages)) {
   meta[key] = {
     title: decode((h.match(/<title>([^<]*)<\/title>/) || [])[1] || ""),
     description: decode((h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || ""),
+    ...seoOf(h),
   };
   if (key === "home") {
     fs.writeFileSync(path.join(out, "nav.html"), fixLinks(between(h, '<nav class="nav"', '<div id="main-content">').trimEnd()) + "\n");
     fs.writeFileSync(path.join(out, "footer.html"), fixLinks(between(h, '<footer class="site-foot">', "</footer>") + "</footer>") + "\n");
     const fonts = (h.match(/href='(https:\/\/fonts\.googleapis\.com[^']+)'/) || [])[1] || "";
     meta._fonts = fonts.replace(/&#038;/g, "&");
+    meta._icons = [...head(h).matchAll(/<link rel="(icon|apple-touch-icon)" href="([^"]*)"(?: sizes="([^"]*)")?/g)].map(([, rel, url, sizes]) => ({ rel, url, sizes }));
+    // Site-wide organisation graph used on blog posts (same as other pages' first JSON-LD block).
+    const post = fs.readdirSync(snap).find((d) => !["services", "wp-content", "wp-includes", ...Object.values(pages).map((f) => f.split("/")[0])].includes(d) && fs.existsSync(path.join(snap, d, "index.html")));
+    if (post) meta._postLd = seoOf(fs.readFileSync(path.join(snap, post, "index.html"), "utf8")).ld[0];
   }
 }
 fs.writeFileSync(path.join(out, "meta.json"), JSON.stringify(meta, null, 2) + "\n");

@@ -1,55 +1,3161 @@
 {
   "home": {
     "title": "n8n & AI Automation Agency | AI Agents & Chatbots | FizurPro",
-    "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses. Book a consultation."
+    "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses. Book a consultation.",
+    "canonical": "https://fizurpro.com/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "n8n & AI Automation Agency | AI Agents & Chatbots | FizurPro",
+      "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses. Book a consultation.",
+      "url": "https://fizurpro.com/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fizurpro.com/#website",
+            "url": "https://fizurpro.com/",
+            "name": "FizurPro",
+            "publisher": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://fizurpro.com/#founder",
+            "name": "Md Mostafizur Rahman",
+            "jobTitle": "Founder",
+            "worksFor": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "description": "Engineer with 9+ years delivering smart grid, AMI and data center projects, now building n8n and AI automation for businesses.",
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "American International University-Bangladesh (AIUB)"
+            },
+            "knowsAbout": [
+              "n8n",
+              "AI automation",
+              "Primavera P6",
+              "Project management",
+              "IT infrastructure"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Organization",
+              "ProfessionalService"
+            ],
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "email": "aipro@fizur.tech",
+            "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses.",
+            "founder": {
+              "@type": "Person",
+              "name": "Md Mostafizur Rahman"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "US",
+              "GB",
+              "AE",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n automation",
+              "AI agents",
+              "AI chatbots",
+              "API integrations",
+              "Business process automation",
+              "Primavera P6 project controls"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech"
+            ],
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fizurpro.com/#website",
+            "url": "https://fizurpro.com/",
+            "name": "FizurPro",
+            "publisher": {
+              "@id": "https://fizurpro.com/#organization"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/#webpage",
+        "url": "https://fizurpro.com/",
+        "name": "n8n & AI Automation Agency | AI Agents & Chatbots | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en",
+        "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses. Book a consultation."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": "https://fizurpro.com/#services",
+        "name": "FizurPro services",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "AI & Workflow Automation",
+              "url": "https://fizurpro.com/services/ai-workflow-automation/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "n8n workflow design, AI agents, chatbots, lead follow-up and API/CRM integrations that connect your tools and remove repetitive manual work.",
+              "serviceType": "n8n workflow automation, AI agents and chatbots"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Service",
+              "name": "Project Management & Project Controls",
+              "url": "https://fizurpro.com/services/project-management-project-controls/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects.",
+              "serviceType": "Primavera P6 scheduling and project controls"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Service",
+              "name": "Website Development & SEO",
+              "url": "https://fizurpro.com/services/website-development-seo/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+              "serviceType": "WordPress website development and technical SEO"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Service",
+              "name": "Python, Excel & Data Solutions",
+              "url": "https://fizurpro.com/services/python-excel-data-solutions/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows.",
+              "serviceType": "Python, Excel and VBA automation"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Service",
+              "name": "IT Infrastructure & Systems Integration",
+              "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.",
+              "serviceType": "AWS, Windows Server and systems integration"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Organization",
+              "ProfessionalService"
+            ],
+            "@id": "https://fizurpro.com/#fizurpro",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "email": "aipro@fizur.tech",
+            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dhaka",
+              "addressCountry": "BD"
+            },
+            "areaServed": "Worldwide",
+            "knowsAbout": [
+              "n8n",
+              "AI agents",
+              "AI chatbots",
+              "API integrations",
+              "Python",
+              "Primavera P6",
+              "Project controls",
+              "AWS"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
+            },
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "n8n Workflow Automation",
+                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "API and CRM Integrations",
+                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management and Project Controls",
+                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure and Systems Integration",
+                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel and Data Solutions",
+                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development and SEO",
+                    "description": "WordPress website development and technical SEO."
+                  }
+                }
+              ]
+            },
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fizurpro.com/#website",
+            "name": "FizurPro",
+            "alternateName": [
+              "FizurPro AI Automation",
+              "fizurpro.com"
+            ],
+            "url": "https://fizurpro.com/",
+            "publisher": {
+              "@id": "https://fizurpro.com/#fizurpro"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://fizurpro.com/#founder",
+            "name": "Md Mostafizur Rahman",
+            "jobTitle": "Founder",
+            "worksFor": {
+              "@id": "https://fizurpro.com/#fizurpro"
+            },
+            "url": "https://fizurpro.com/about/",
+            "description": "Founder of FizurPro. Brings 9+ years of experience delivering utility smart grid and data center projects to n8n workflow automation, AI agents and chatbots for growing businesses.",
+            "knowsAbout": [
+              "n8n",
+              "AI automation",
+              "AI agents",
+              "Project controls",
+              "Primavera P6",
+              "Smart grid projects",
+              "Data center projects"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "_fonts": "https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap",
+  "_icons": [
+    {
+      "rel": "icon",
+      "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026-150x150.png",
+      "sizes": "32x32"
+    },
+    {
+      "rel": "icon",
+      "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026-300x300.png",
+      "sizes": "192x192"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026-300x300.png"
+    }
+  ],
+  "_postLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://fizurpro.com/#organization",
+        "name": "FizurPro",
+        "url": "https://fizurpro.com/",
+        "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+        "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+        "email": "aipro@fizur.tech",
+        "founder": {
+          "@id": "https://fizurpro.com/#founder"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+          "addressLocality": "Dhaka",
+          "postalCode": "1212",
+          "addressCountry": "BD"
+        },
+        "areaServed": [
+          "United States",
+          "United Kingdom",
+          "United Arab Emirates",
+          "Europe"
+        ],
+        "knowsAbout": [
+          "n8n",
+          "Workflow automation",
+          "AI agents",
+          "Chatbots",
+          "API integration",
+          "CRM integration",
+          "Primavera P6",
+          "Project controls",
+          "AWS",
+          "Windows Server"
+        ],
+        "sameAs": [
+          "https://www.facebook.com/fizurtech",
+          "https://www.instagram.com/fizurtech/"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "email": "aipro@fizur.tech",
+          "url": "https://calendly.com/aiprofizur/consultation",
+          "availableLanguage": [
+            "English",
+            "Bengali"
+          ],
+          "telephone": "+8801760470637"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "FizurPro Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI & Workflow Automation",
+                "url": "https://fizurpro.com/services/ai-workflow-automation/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Project Management & Project Controls",
+                "url": "https://fizurpro.com/services/project-management-project-controls/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Website Development & SEO",
+                "url": "https://fizurpro.com/services/website-development-seo/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Python, Excel & Data Solutions",
+                "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "IT Infrastructure & Systems Integration",
+                "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+              }
+            }
+          ]
+        },
+        "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+        "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+        "telephone": "+8801760470637"
+      }
+    ]
+  },
   "about": {
     "title": "About FizurPro | Founder-Led AI Automation Studio",
-    "description": "FizurPro is led by Md Mostafizur Rahman: 9+ years delivering smart grid and data center projects, now building n8n and AI automation for businesses."
+    "description": "FizurPro is led by Md Mostafizur Rahman: 9+ years delivering smart grid and data center projects, now building n8n and AI automation for businesses.",
+    "canonical": "https://fizurpro.com/about/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "About FizurPro | Founder-Led AI Automation Studio",
+      "description": "FizurPro is led by Md Mostafizur Rahman: 9+ years delivering smart grid and data center projects, now building n8n and AI automation for businesses.",
+      "url": "https://fizurpro.com/about/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "@id": "https://fizurpro.com/about/#webpage",
+        "url": "https://fizurpro.com/about/",
+        "name": "About FizurPro | Founder-Led AI Automation Studio",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en",
+        "description": "A founder-led AI automation studio with engineering roots in utility and data center projects."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fizurpro.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About FizurPro",
+            "item": "https://fizurpro.com/about/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Organization",
+              "ProfessionalService"
+            ],
+            "@id": "https://fizurpro.com/#fizurpro",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "email": "aipro@fizur.tech",
+            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dhaka",
+              "addressCountry": "BD"
+            },
+            "areaServed": "Worldwide",
+            "knowsAbout": [
+              "n8n",
+              "AI agents",
+              "AI chatbots",
+              "API integrations",
+              "Python",
+              "Primavera P6",
+              "Project controls",
+              "AWS"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
+            },
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "n8n Workflow Automation",
+                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "API and CRM Integrations",
+                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management and Project Controls",
+                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure and Systems Integration",
+                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel and Data Solutions",
+                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development and SEO",
+                    "description": "WordPress website development and technical SEO."
+                  }
+                }
+              ]
+            },
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://fizurpro.com/#founder",
+            "name": "Md Mostafizur Rahman",
+            "jobTitle": "Founder",
+            "worksFor": {
+              "@id": "https://fizurpro.com/#fizurpro"
+            },
+            "url": "https://fizurpro.com/about/",
+            "description": "Founder of FizurPro. Brings 9+ years of experience delivering utility smart grid and data center projects to n8n workflow automation, AI agents and chatbots for growing businesses.",
+            "knowsAbout": [
+              "n8n",
+              "AI automation",
+              "AI agents",
+              "Project controls",
+              "Primavera P6",
+              "Smart grid projects",
+              "Data center projects"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "services": {
     "title": "Services: AI Automation, Integrations, PM & IT | FizurPro",
-    "description": "n8n workflow automation, AI agents and chatbots, API and CRM integrations, plus project controls, IT infrastructure, data and website services."
+    "description": "n8n workflow automation, AI agents and chatbots, API and CRM integrations, plus project controls, IT infrastructure, data and website services.",
+    "canonical": "https://fizurpro.com/services/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Services: AI Automation, Integrations, PM & IT | FizurPro",
+      "description": "n8n workflow automation, AI agents and chatbots, API and CRM integrations, plus project controls, IT infrastructure, data and website services.",
+      "url": "https://fizurpro.com/services/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://fizurpro.com/services/#webpage",
+        "url": "https://fizurpro.com/services/",
+        "name": "Services: AI Automation, Integrations, PM & IT | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "@id": "https://fizurpro.com/services/#services",
+        "name": "FizurPro services",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "AI & Workflow Automation",
+              "url": "https://fizurpro.com/services/ai-workflow-automation/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "n8n workflow design, AI agents, chatbots, lead follow-up and API/CRM integrations that connect your tools and remove repetitive manual work.",
+              "serviceType": "n8n workflow automation, AI agents and chatbots"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Service",
+              "name": "Project Management & Project Controls",
+              "url": "https://fizurpro.com/services/project-management-project-controls/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects.",
+              "serviceType": "Primavera P6 scheduling and project controls"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Service",
+              "name": "Website Development & SEO",
+              "url": "https://fizurpro.com/services/website-development-seo/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+              "serviceType": "WordPress website development and technical SEO"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Service",
+              "name": "Python, Excel & Data Solutions",
+              "url": "https://fizurpro.com/services/python-excel-data-solutions/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows.",
+              "serviceType": "Python, Excel and VBA automation"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "Service",
+              "name": "IT Infrastructure & Systems Integration",
+              "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/",
+              "provider": {
+                "@id": "https://fizurpro.com/#organization"
+              },
+              "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.",
+              "serviceType": "AWS, Windows Server and systems integration"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fizurpro.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://fizurpro.com/services/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Organization",
+              "ProfessionalService"
+            ],
+            "@id": "https://fizurpro.com/#fizurpro",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "email": "aipro@fizur.tech",
+            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dhaka",
+              "addressCountry": "BD"
+            },
+            "areaServed": "Worldwide",
+            "knowsAbout": [
+              "n8n",
+              "AI agents",
+              "AI chatbots",
+              "API integrations",
+              "Python",
+              "Primavera P6",
+              "Project controls",
+              "AWS"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
+            },
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "n8n Workflow Automation",
+                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "API and CRM Integrations",
+                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management and Project Controls",
+                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure and Systems Integration",
+                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel and Data Solutions",
+                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development and SEO",
+                    "description": "WordPress website development and technical SEO."
+                  }
+                }
+              ]
+            },
+            "telephone": "+8801760470637"
+          }
+        ]
+      }
+    ]
   },
   "contact": {
     "title": "Contact FizurPro | Book an AI Automation Consultation",
-    "description": "Book a consultation or email aipro@fizur.tech. Tell us what you want to automate and we will suggest a practical next step."
+    "description": "Book a consultation or email aipro@fizur.tech. Tell us what you want to automate and we will suggest a practical next step.",
+    "canonical": "https://fizurpro.com/contact/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Contact FizurPro | Book an AI Automation Consultation",
+      "description": "Book a consultation or email aipro@fizur.tech. Tell us what you want to automate and we will suggest a practical next step.",
+      "url": "https://fizurpro.com/contact/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "@id": "https://fizurpro.com/contact/#webpage",
+        "url": "https://fizurpro.com/contact/",
+        "name": "Contact FizurPro | Book an AI Automation Consultation",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fizurpro.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://fizurpro.com/contact/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": [
+              "Organization",
+              "ProfessionalService"
+            ],
+            "@id": "https://fizurpro.com/#fizurpro",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "email": "aipro@fizur.tech",
+            "description": "AI automation agency building n8n workflows, AI agents, chatbots and API integrations, with supporting project controls, IT infrastructure and data services.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Dhaka",
+              "addressCountry": "BD"
+            },
+            "areaServed": "Worldwide",
+            "knowsAbout": [
+              "n8n",
+              "AI agents",
+              "AI chatbots",
+              "API integrations",
+              "Python",
+              "Primavera P6",
+              "Project controls",
+              "AWS"
+            ],
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png"
+            },
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "n8n Workflow Automation",
+                    "description": "Design, build and maintenance of n8n workflows that connect business tools and remove repetitive tasks."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "description": "Custom AI assistants and chatbots for websites and internal business processes."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "API and CRM Integrations",
+                    "description": "Integrations between CRMs, e-commerce platforms and third-party applications."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management and Project Controls",
+                    "description": "Primavera P6 and MS Project scheduling, WBS, resource planning and progress reporting."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure and Systems Integration",
+                    "description": "Infrastructure planning, cloud and Windows Server deployment support and systems integration."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel and Data Solutions",
+                    "description": "Python scripts, Excel automation, data processing and reporting dashboards."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development and SEO",
+                    "description": "WordPress website development and technical SEO."
+                  }
+                }
+              ]
+            },
+            "telephone": "+8801760470637"
+          }
+        ]
+      }
+    ]
   },
   "insights": {
     "title": "Insights: n8n, AI Automation & Project Controls | FizurPro",
-    "description": "Practical guides on n8n automation, AI workflows, project controls and business data from the FizurPro team."
+    "description": "Practical guides on n8n automation, AI workflows, project controls and business data from the FizurPro team.",
+    "canonical": "https://fizurpro.com/insights/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Insights: n8n, AI Automation & Project Controls | FizurPro",
+      "description": "Practical guides on n8n automation, AI workflows, project controls and business data from the FizurPro team.",
+      "url": "https://fizurpro.com/insights/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      }
+    ]
   },
   "terms": {
     "title": "Terms of Service – FizurPro",
-    "description": "The terms that apply when you use fizurpro.com and work with FizurPro on AI automation, n8n and consulting projects."
+    "description": "The terms that apply when you use fizurpro.com and work with FizurPro on AI automation, n8n and consulting projects.",
+    "canonical": "https://fizurpro.com/terms/",
+    "og": {},
+    "twitter": {},
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/terms/#webpage",
+        "url": "https://fizurpro.com/terms/",
+        "name": "Terms of Service &#8211; FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en",
+        "description": "The terms that apply when you use fizurpro.com or hire FizurPro for a project."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fizurpro.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of Service",
+            "item": "https://fizurpro.com/terms/"
+          }
+        ]
+      }
+    ]
   },
   "privacy-policy": {
     "title": "Privacy Policy – FizurPro",
-    "description": "How FizurPro collects, uses and protects the personal information you share through fizurpro.com, and the choices you have."
+    "description": "How FizurPro collects, uses and protects the personal information you share through fizurpro.com, and the choices you have.",
+    "canonical": "https://fizurpro.com/privacy-policy/",
+    "og": {},
+    "twitter": {},
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/privacy-policy/#webpage",
+        "url": "https://fizurpro.com/privacy-policy/",
+        "name": "Privacy Policy &#8211; FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en",
+        "description": "How FizurPro collects, uses and protects your personal information."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fizurpro.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy Policy",
+            "item": "https://fizurpro.com/privacy-policy/"
+          }
+        ]
+      }
+    ]
   },
   "cookie-policy": {
     "title": "Cookie Policy – FizurPro",
-    "description": "Which cookies fizurpro.com uses, what each one is for, and how you can change your cookie settings at any time."
+    "description": "Which cookies fizurpro.com uses, what each one is for, and how you can change your cookie settings at any time.",
+    "canonical": "https://fizurpro.com/cookie-policy/",
+    "og": {},
+    "twitter": {},
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/cookie-policy/#webpage",
+        "url": "https://fizurpro.com/cookie-policy/",
+        "name": "Cookie Policy &#8211; FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en",
+        "description": "How FizurPro uses cookies and how you can control them."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://fizurpro.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cookie Policy",
+            "item": "https://fizurpro.com/cookie-policy/"
+          }
+        ]
+      }
+    ]
   },
   "services__ai-workflow-automation": {
     "title": "AI Workflow Automation Services with n8n | FizurPro",
-    "description": "AI workflow automation services built on n8n: AI agents, chatbots, lead follow-up and CRM integrations that remove repetitive manual work. Book a call."
+    "description": "AI workflow automation services built on n8n: AI agents, chatbots, lead follow-up and CRM integrations that remove repetitive manual work. Book a call.",
+    "canonical": "https://fizurpro.com/services/ai-workflow-automation/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "AI Workflow Automation Services with n8n | FizurPro",
+      "description": "AI workflow automation services built on n8n: AI agents, chatbots, lead follow-up and CRM integrations that remove repetitive manual work. Book a call.",
+      "url": "https://fizurpro.com/services/ai-workflow-automation/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/ai-workflow-automation/#service",
+            "name": "AI & Workflow Automation",
+            "serviceType": "n8n workflow automation, AI agents and chatbots",
+            "description": "AI workflow automation services built on n8n: AI agents, chatbots, lead follow-up and CRM integrations that remove repetitive manual work. Book a call.",
+            "url": "https://fizurpro.com/services/ai-workflow-automation/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/ai-workflow-automation/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Do I need to self-host n8n?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. We can build on n8n Cloud or set up a self-hosted instance on your own server. We recommend the option that fits your data, volume and budget."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you work with the tools we already use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Usually, yes. n8n connects to hundreds of apps, and anything with an API or webhook can be integrated. We confirm feasibility during the consultation."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do you keep AI steps accurate and safe?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AI steps are grounded in your own content, limited to the actions they need and tested against real examples. Sensitive actions can require human approval before they run."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens after launch?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You receive documentation and a walkthrough. Ongoing support, monitoring and improvements are available if you want them."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "AI & Workflow Automation",
+                "item": "https://fizurpro.com/services/ai-workflow-automation/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/ai-workflow-automation/#webpage",
+        "url": "https://fizurpro.com/services/ai-workflow-automation/",
+        "name": "AI Workflow Automation Services with n8n | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   },
   "services__it-infrastructure-systems-integration": {
     "title": "IT Infrastructure & Systems Integration | FizurPro",
-    "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations."
+    "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.",
+    "canonical": "https://fizurpro.com/services/it-infrastructure-systems-integration/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "IT Infrastructure & Systems Integration | FizurPro",
+      "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.",
+      "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/it-infrastructure-systems-integration/#service",
+            "name": "IT Infrastructure & Systems Integration",
+            "serviceType": "AWS, Windows Server and systems integration",
+            "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.",
+            "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/it-infrastructure-systems-integration/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can you deploy on our own AWS account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We work in your account using access you grant, ideally with least-privilege permissions you can revoke afterwards."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you work with on-premises systems?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, mainly through planning, coordination, testing and documentation, plus hands-on remote work where access allows."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do you handle passwords and access?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We ask for the minimum access needed, use secure sharing methods and recommend removing access once the work is complete."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can this be combined with automation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Infrastructure and integration work is often the foundation for n8n workflows and AI assistants."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "IT Infrastructure & Systems Integration",
+                "item": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/it-infrastructure-systems-integration/#webpage",
+        "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/",
+        "name": "IT Infrastructure & Systems Integration | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   },
   "services__project-management-project-controls": {
     "title": "Primavera P6 Scheduling & Project Controls | FizurPro",
-    "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects."
+    "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects.",
+    "canonical": "https://fizurpro.com/services/project-management-project-controls/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Primavera P6 Scheduling & Project Controls | FizurPro",
+      "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects.",
+      "url": "https://fizurpro.com/services/project-management-project-controls/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/project-management-project-controls/#service",
+            "name": "Project Management & Project Controls",
+            "serviceType": "Primavera P6 scheduling and project controls",
+            "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects.",
+            "url": "https://fizurpro.com/services/project-management-project-controls/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/project-management-project-controls/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can you work with an existing schedule?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We can review, clean up and update an existing schedule rather than starting again."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which file formats do you deliver?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Primavera P6 XER or XML, Microsoft Project MPP, plus PDF and Excel exports for reporting."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you work remotely?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Schedules are exchanged as files or updated directly in your environment where you grant access."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you help our team use the schedule?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We can walk your team through the schedule structure and the update process so they can maintain it."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Project Management & Project Controls",
+                "item": "https://fizurpro.com/services/project-management-project-controls/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/project-management-project-controls/#webpage",
+        "url": "https://fizurpro.com/services/project-management-project-controls/",
+        "name": "Primavera P6 Scheduling & Project Controls | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   },
   "services__python-excel-data-solutions": {
     "title": "Python, Excel & Data Automation Services | FizurPro",
-    "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows."
+    "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows.",
+    "canonical": "https://fizurpro.com/services/python-excel-data-solutions/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Python, Excel & Data Automation Services | FizurPro",
+      "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows.",
+      "url": "https://fizurpro.com/services/python-excel-data-solutions/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/python-excel-data-solutions/#service",
+            "name": "Python, Excel & Data Solutions",
+            "serviceType": "Python, Excel and VBA automation",
+            "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows.",
+            "url": "https://fizurpro.com/services/python-excel-data-solutions/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/python-excel-data-solutions/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can you fix an existing spreadsheet?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We can repair formulas, remove manual steps and add validation to a workbook you already use."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is web data extraction legal?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We only collect publicly available data and respect each website's terms and applicable law. We decline requests that do not meet that standard."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to install Python?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Not necessarily. Scripts can run as scheduled cloud jobs or inside n8n workflows, or we provide simple setup instructions."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is my data handled?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Your data is used only for your project and is shared through the secure method you prefer."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Python, Excel & Data Solutions",
+                "item": "https://fizurpro.com/services/python-excel-data-solutions/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/python-excel-data-solutions/#webpage",
+        "url": "https://fizurpro.com/services/python-excel-data-solutions/",
+        "name": "Python, Excel & Data Automation Services | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   },
   "services__website-development-seo": {
     "title": "WordPress Website Development & Technical SEO | FizurPro",
-    "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website."
+    "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+    "canonical": "https://fizurpro.com/services/website-development-seo/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "WordPress Website Development & Technical SEO | FizurPro",
+      "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+      "url": "https://fizurpro.com/services/website-development-seo/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/website-development-seo/#service",
+            "name": "Website Development & SEO",
+            "serviceType": "WordPress website development and technical SEO",
+            "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+            "url": "https://fizurpro.com/services/website-development-seo/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/website-development-seo/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Can you guarantee search rankings?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No one can honestly guarantee rankings. We fix the technical and on-page foundations that give your pages the best chance to be found."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you work on my existing website?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We can audit and improve an existing WordPress site instead of rebuilding it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will I be able to edit the site myself?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Content is managed in the WordPress editor, and we provide a short guide for common changes."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you set up analytics?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We configure Google Analytics 4 and Search Console, with tracking that respects your visitors' cookie choices."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Website Development & SEO",
+                "item": "https://fizurpro.com/services/website-development-seo/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/website-development-seo/#webpage",
+        "url": "https://fizurpro.com/services/website-development-seo/",
+        "name": "WordPress Website Development & Technical SEO | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }

@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { notFound } from "next/navigation";
 import Shell from "../Shell";
-import { BP, STATIC_PAGES, html, pageMeta } from "@/lib/theme";
-import { getPost, getPosts, plain, fmtDate } from "@/lib/wp";
+import { BP, STATIC_PAGES, html, pageLd, pageMeta } from "@/lib/theme";
+import { postLd, postMeta } from "@/lib/seo";
+import { getPost, getPosts, fmtDate } from "@/lib/wp";
 import { category, cover, readMins } from "@/lib/cards";
 
 // One route for the theme's pages (/about/, /contact/, ...) and blog posts (/<post-slug>/),
@@ -20,8 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   if (STATIC_PAGES.includes(slug)) return pageMeta(slug);
   const post = await getPost(slug);
-  if (!post) return {};
-  return { title: `${plain(post.title.rendered)} | FizurPro`, description: plain(post.excerpt.rendered).slice(0, 155) };
+  return post ? postMeta(post) : {};
 }
 
 export default async function Page({ params }: Props) {
@@ -30,7 +30,7 @@ export default async function Page({ params }: Props) {
     const active = ["about", "services", "contact"].includes(slug) ? slug : "";
     return (
       <>
-        <Shell active={active} body={html(slug)} />
+        <Shell active={active} body={html(slug)} ld={pageLd(slug)} />
         {slug === "contact" && <Script src={`${BP}/theme/contact.js`} strategy="afterInteractive" />}
       </>
     );
@@ -44,5 +44,5 @@ export default async function Page({ params }: Props) {
 <div class="post-meta" data-fade><span>${fmtDate(post.date)}</span><span>${readMins(post)} min read</span></div></div></header>
 <section class="pg-sec"><div class="pg-in">${img ? `<div class="post-cover"><img src="${img}" alt=""></div>` : ""}
 <article class="prose">${post.content.rendered}</article></div></section>`;
-  return <Shell active="insights" body={body} />;
+  return <Shell active="insights" body={body} ld={postLd(post)} />;
 }

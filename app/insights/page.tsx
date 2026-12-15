@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import Shell from "../Shell";
-import { BP, html, pageMeta } from "@/lib/theme";
+import { BP, html, pageLd, pageMeta } from "@/lib/theme";
 import { getPosts } from "@/lib/wp";
 import { cardHtml } from "@/lib/cards";
 
@@ -15,7 +15,7 @@ export default async function Insights() {
   );
   return (
     <>
-      <Shell active="insights" body={body} />
+      <Shell active="insights" body={body} ld={pageLd("insights")} />
       <Script src={`${BP}/theme/insights.js`} strategy="afterInteractive" />
     </>
   );

@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { BP, fontsHref } from "@/lib/theme";
+import { BP, fontsHref, meta } from "@/lib/theme";
+import { SITE, robotsMeta } from "@/lib/seo";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE),
   title: "FizurPro | AI Automation Agency",
-  robots: { index: false, follow: false }, // staging preview only
+  robots: robotsMeta, // noindex on the staging preview (FP_INDEX unset)
+  icons: {
+    icon: (meta._icons || []).filter((i) => i.rel === "icon").map((i) => ({ url: i.url, sizes: i.sizes })),
+    apple: (meta._icons || []).filter((i) => i.rel === "apple-touch-icon").map((i) => i.url),
+  },
 };
 
 const CSS = ["style", "extra", "extra2", "contact", "pages", "detail", "brand"];

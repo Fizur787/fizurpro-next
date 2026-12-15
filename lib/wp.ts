@@ -6,6 +6,7 @@ export type WPPost = {
   id: number;
   slug: string;
   date: string;
+  modified?: string;
   link: string;
   title: { rendered: string };
   excerpt: { rendered: string };
@@ -36,7 +37,7 @@ async function wp<T>(path: string, fallback: T): Promise<T> {
   throw lastErr;
 }
 
-const FIELDS = "id,slug,date,link,title,excerpt,content,_links,_embedded&_embed=wp:featuredmedia,wp:term";
+const FIELDS = "id,slug,date,modified,link,title,excerpt,content,_links,_embedded&_embed=wp:featuredmedia,wp:term";
 
 /** All published posts, newest first (pages through the API). */
 export async function getPosts(): Promise<WPPost[]> {
