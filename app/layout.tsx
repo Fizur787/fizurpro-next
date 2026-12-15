@@ -13,6 +13,8 @@ export const metadata: Metadata = {
   },
 };
 
+/** Changes with every build, so browsers fetch fresh theme files. */
+const V = `?v=${(process.env.GITHUB_SHA || "dev").slice(0, 7)}`;
 const CSS = ["style", "extra", "extra2", "contact", "pages", "detail", "brand"];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -21,8 +23,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         {fontsHref && <link rel="stylesheet" href={fontsHref} />}
-        {CSS.map((c) => <link key={c} rel="stylesheet" href={`${BP}/theme/${c}.css`} />)}
-        <link rel="stylesheet" href={`${BP}/theme/chat.css`} />
+        {CSS.map((c) => <link key={c} rel="stylesheet" href={`${BP}/theme/${c}.css${V}`} />)}
+        <link rel="stylesheet" href={`${BP}/theme/chat.css${V}`} />
         <script dangerouslySetInnerHTML={{ __html: fpVars() }} />
         <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('fp-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}" }} />
         {analyticsHead().map((a, i) => a.src ? <script key={i} async src={a.src} /> : <script key={i} dangerouslySetInnerHTML={{ __html: a.code! }} />)}
@@ -30,10 +32,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="fzv2">
         {children}
         <Script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js" strategy="afterInteractive" />
-        <Script src={`${BP}/theme/app.js`} strategy="afterInteractive" />
-        <Script src={`${BP}/theme/extra.js`} strategy="afterInteractive" />
+        <Script src={`${BP}/theme/app.js${V}`} strategy="afterInteractive" />
+        <Script src={`${BP}/theme/extra.js${V}`} strategy="afterInteractive" />
         <script dangerouslySetInnerHTML={{ __html: chatConfig() }} />
-        <Script src={`${BP}/theme/chat.js`} strategy="afterInteractive" />
+        <Script src={`${BP}/theme/chat.js${V}`} strategy="afterInteractive" />
         <div dangerouslySetInnerHTML={{ __html: tailHtml() }} style={{ display: "contents" }} />
       </body>
     </html>
