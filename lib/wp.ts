@@ -66,7 +66,9 @@ export function plain(html: string): string {
     .replace(/<[^>]+>/g, "")
     .replace(/&#8217;|&rsquo;/g, "’").replace(/&#8216;/g, "‘")
     .replace(/&#8220;|&#8221;/g, '"').replace(/&#8211;/g, "–").replace(/&#8212;/g, "—")
-    .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/&#038;/g, "&").replace(/\[&hellip;\]|&hellip;/g, "…")
+    .replace(/&quot;|&#0?34;/g, '"').replace(/&#0?39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_m, n) => String.fromCodePoint(Number(n)))
+    .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/\[&hellip;\]|&hellip;/g, "…")
     .trim();
 }
 

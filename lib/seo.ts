@@ -19,7 +19,7 @@ export async function postMeta(p: WPPost): Promise<Metadata> {
   const title = plain(p.title.rendered);
   const seo = await getPostSeo(p.link);
   const description = seo.description || short(plain(p.excerpt.rendered));
-  const img = cover(p, "large");
+  const img = cover(p, "large") || meta.home?.og?.image; // live theme falls back to the site share image
   return {
     title: { absolute: seo.title || `${title} | FizurPro` },
     description,
