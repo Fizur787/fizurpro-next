@@ -1,0 +1,55 @@
+{
+  "home": {
+    "title": "n8n & AI Automation Agency | AI Agents & Chatbots | FizurPro",
+    "description": "FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses. Book a consultation."
+  },
+  "_fonts": "https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap",
+  "about": {
+    "title": "About FizurPro | Founder-Led AI Automation Studio",
+    "description": "FizurPro is led by Md Mostafizur Rahman: 9+ years delivering smart grid and data center projects, now building n8n and AI automation for businesses."
+  },
+  "services": {
+    "title": "Services: AI Automation, Integrations, PM & IT | FizurPro",
+    "description": "n8n workflow automation, AI agents and chatbots, API and CRM integrations, plus project controls, IT infrastructure, data and website services."
+  },
+  "contact": {
+    "title": "Contact FizurPro | Book an AI Automation Consultation",
+    "description": "Book a consultation or email aipro@fizur.tech. Tell us what you want to automate and we will suggest a practical next step."
+  },
+  "insights": {
+    "title": "Insights: n8n, AI Automation & Project Controls | FizurPro",
+    "description": "Practical guides on n8n automation, AI workflows, project controls and business data from the FizurPro team."
+  },
+  "terms": {
+    "title": "Terms of Service – FizurPro",
+    "description": "The terms that apply when you use fizurpro.com and work with FizurPro on AI automation, n8n and consulting projects."
+  },
+  "privacy-policy": {
+    "title": "Privacy Policy – FizurPro",
+    "description": "How FizurPro collects, uses and protects the personal information you share through fizurpro.com, and the choices you have."
+  },
+  "cookie-policy": {
+    "title": "Cookie Policy – FizurPro",
+    "description": "Which cookies fizurpro.com uses, what each one is for, and how you can change your cookie settings at any time."
+  },
+  "services__ai-workflow-automation": {
+    "title": "AI Workflow Automation Services with n8n | FizurPro",
+    "description": "AI workflow automation services built on n8n: AI agents, chatbots, lead follow-up and CRM integrations that remove repetitive manual work. Book a call."
+  },
+  "services__it-infrastructure-systems-integration": {
+    "title": "IT Infrastructure & Systems Integration | FizurPro",
+    "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations."
+  },
+  "services__project-management-project-controls": {
+    "title": "Primavera P6 Scheduling & Project Controls | FizurPro",
+    "description": "Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects."
+  },
+  "services__python-excel-data-solutions": {
+    "title": "Python, Excel & Data Automation Services | FizurPro",
+    "description": "Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows."
+  },
+  "services__website-development-seo": {
+    "title": "WordPress Website Development & Technical SEO | FizurPro",
+    "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website."
+  }
+}

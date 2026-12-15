@@ -1,15 +1,22 @@
 import type { Metadata } from "next";
+import Script from "next/script";
+import Shell from "../Shell";
+import { BP, html, pageMeta } from "@/lib/theme";
 import { getPosts } from "@/lib/wp";
-import { PostCard } from "../components";
+import { cardHtml } from "@/lib/cards";
 
-export const metadata: Metadata = { title: "Insights | FizurPro" };
+export const metadata: Metadata = pageMeta("insights");
 
 export default async function Insights() {
   const posts = await getPosts();
+  const body = html("insights").replace(
+    /(<div class="in-grid2" id="insGrid"[^>]*>)[\s\S]*?(<\/div>\s*(?:<div class="ins-more|<\/div>\s*<\/section>))/,
+    (_m, a, b) => `${a}${posts.slice(0, 9).map(cardHtml).join("")}${b}`,
+  );
   return (
-    <section>
-      <h1 className="sec">Insights</h1>
-      <div className="grid">{posts.map((p) => <PostCard key={p.id} post={p} />)}</div>
-    </section>
+    <>
+      <Shell active="insights" body={body} />
+      <Script src={`${BP}/theme/insights.js`} strategy="afterInteractive" />
+    </>
   );
 }
