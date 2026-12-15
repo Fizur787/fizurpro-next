@@ -1,0 +1,77 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","214","static/chunks/app/insights/page-89650aafcd38923b.js"],""]
+3:I[9766,[],""]
+4:I[8924,[],""]
+6:I[4431,[],"OutletBoundary"]
+8:I[5278,[],"AsyncMetadataOutlet"]
+a:I[4431,[],"ViewportBoundary"]
+c:I[4431,[],"MetadataBoundary"]
+d:"$Sreact.suspense"
+f:I[7150,[],""]
+:HL["/preview/_next/static/css/4fd53b76c5466813.css","style"]
+0:{"P":null,"b":"4zLh_wWnvJver5g2zbKn3","p":"/preview","c":["","insights","claude-duet-goes-global-proactive-ai-agents-arrive",""],"i":false,"f":[[["",{"children":["insights",{"children":[["slug","claude-duet-goes-global-proactive-ai-agents-arrive","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/preview/_next/static/css/4fd53b76c5466813.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap","rel":"stylesheet"}]]}],["$","body",null,{"children":["$","div",null,{"className":"wrap","children":[["$","header",null,{"className":"site","children":[["$","$L2",null,{"href":"/","className":"brand","children":"FizurPro"}],["$","nav",null,{"children":[["$","$L2",null,{"href":"/","children":"Home"}],["$","a",null,{"href":"#","children":"Services"}],["$","a",null,{"href":"#","children":"About"}],["$","$L2",null,{"href":"/insights/","children":"Insights"}],["$","a",null,{"href":"#","children":"Contact"}]]}]]}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","footer",null,{"className":"site","children":["© ",2026," FizurPro. Next.js staging preview."]}]]}]}]]}]]}],{"children":["insights",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["slug","claude-duet-goes-global-proactive-ai-agents-arrive","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L5",null,["$","$L6",null,{"children":["$L7",["$","$L8",null,{"promise":"$@9"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$La",null,{"children":"$Lb"}],null],["$","$Lc",null,{"children":["$","div",null,{"hidden":true,"children":["$","$d",null,{"fallback":null,"children":"$Le"}]}]}]]}],false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+7:null
+10:T1e7d,
+<p class="wp-block-paragraph">For most of the past two years, AI at work has meant a chat window: you ask, it answers, and nothing happens until you ask again. That model is changing quickly. On December 10, 2026, Anthropic took Claude Duet, its proactive work agent, out of research preview, removed the waitlist and opened it to paid subscribers in more than 150 countries. It is one of the clearest signals yet that AI agents are moving from demos into everyday business operations.</p>
+
+
+<p class="wp-block-paragraph">In this post we look at what was announced, why it matters for small and mid-sized businesses in the USA, UK, UAE and Europe, and how you can apply the same proactive-agent pattern to your own operations today with tools such as n8n, Make and GoHighLevel.</p>
+
+
+<h2 class="wp-block-heading">What happened</h2>
+
+
+<p class="wp-block-paragraph">Claude Duet first appeared in October 2026 as a limited research preview. According to reporting by <a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries" target="_blank" rel="noopener">9to5Mac</a> and <a href="https://digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries" target="_blank" rel="noopener">Digital Trends</a>, the December release brings several changes:</p>
+
+
+<ol class="wp-block-list"><li><strong>Wider access.</strong> No more waitlist. Duet is now available on Pro, Max, Ultra and Team plans in 150+ countries, on iOS, Android, Mac and the web. Enterprise customers can request a private beta.</li><li><strong>Proactive by design.</strong> Duet watches connected tools such as email and calendar, picks up tasks without being prompted and keeps working after you step away. Digital Trends reports that it also sends a daily brief with priorities and meeting prep.</li><li><strong>Its own cloud computer.</strong> The agent runs on a cloud machine with its own browser, so your phone or laptop does not need to stay on. You can watch the browser, take over at any time and follow progress in a Tasks tab.</li><li><strong>Fewer interruptions.</strong> Anthropic says Duet now asks for approval about a third less often on email, calendar and document work, and completes more steps before handing work back for review.</li><li><strong>Standing permissions with guardrails.</strong> Users can pre-approve routine actions, for example posting in a specific Slack channel, while higher-risk actions such as payments and deletions still require explicit approval. A separate classifier checks important actions against what the user actually asked for.</li></ol>
+
+
+<p class="wp-block-paragraph">There are limits worth noting. The EEA, the UK and Switzerland are not yet included; reports describe them as coming next. Email access and more messaging platforms are also on the roadmap. Usage allowances on lower plans appear to vary by account, so check your own limits before relying on it for heavy workloads.</p>
+
+
+<h2 class="wp-block-heading">Why it matters for businesses</h2>
+
+
+<p class="wp-block-paragraph">The headline is not simply that another AI product launched. It is the shift in the working model. Chat assistants are reactive. Proactive agents are closer to a junior operations hire: they monitor inboxes and calendars, notice what needs doing and move work forward inside rules you define.</p>
+
+
+<p class="wp-block-paragraph">That has three practical consequences for business owners and operations leaders:</p>
+
+
+<ol class="wp-block-list"><li><strong>Time-to-response becomes a competitive edge.</strong> When an agent can triage an inquiry, draft a reply and book a call while your team sleeps, prospects in other time zones get a same-hour response. For agencies, clinics, real estate teams and B2B service firms, that is often the difference between winning and losing a lead.</li><li><strong>Governance moves to the front.</strong> Duet&#8217;s approach, with standing permissions for routine actions and mandatory approval for money and deletions, is a good template. Any automation you deploy should have the same tiers: what runs automatically, what needs a human click and what is never allowed.</li><li><strong>Personal agents do not replace business systems.</strong> A personal agent working in one person&#8217;s inbox is useful, but your revenue processes live in your CRM, booking system, forms and support channels. Those need shared, auditable workflows that the whole team can see, monitor and improve.</li></ol>
+
+
+<p class="wp-block-paragraph">For teams in the UK and EU, the regional gap is another reason to build your own agentic workflows now rather than wait for every consumer tool to arrive locally.</p>
+
+
+<h2 class="wp-block-heading">How to put it to work</h2>
+
+
+<p class="wp-block-paragraph">You can apply the same proactive pattern to a core business process today. Here is a practical lead-handling agent that we build regularly for clients:</p>
+
+
+<ol class="wp-block-list"><li><strong>Trigger.</strong> A new form submission, WhatsApp message or email arrives. In n8n this is a Webhook or IMAP trigger; in Make, a Watch module; in GoHighLevel, a Form Submitted or Inbound Message workflow trigger.</li><li><strong>Understand.</strong> An AI node (OpenAI or Claude) classifies the message by intent, urgency and service line, and extracts name, company, budget and timeline into structured fields.</li><li><strong>Act within rules.</strong> Qualified leads get a personalised reply with a booking link, are created or updated in the CRM and are tagged by source. Low-risk steps run automatically, mirroring Duet&#8217;s standing permissions.</li><li><strong>Escalate what is sensitive.</strong> Refund requests, pricing exceptions or anything involving payments are routed to a human in Slack or email with a one-click approve or reject, instead of being handled by the agent.</li><li><strong>Brief the team.</strong> Every morning a scheduled workflow summarises new leads, booked calls and stalled deals, the business version of Duet&#8217;s daily brief.</li></ol>
+
+
+<p class="wp-block-paragraph">In GoHighLevel, the same flow combines Conversation AI for first replies, workflows for tagging and pipeline moves, and an internal notification for anything needing approval. In n8n, the AI Agent node with tool access to your CRM, calendar and messaging gives you a self-hosted version with full logs and data control, which matters for clients with GDPR or data residency requirements.</p>
+
+
+<p class="wp-block-paragraph">Start with one process, measure response time and conversion before and after, and only then widen the agent&#8217;s permissions.</p>
+
+
+<h2 class="wp-block-heading">Conclusion</h2>
+
+
+<p class="wp-block-paragraph">Claude Duet&#8217;s wider release shows where workplace AI is heading: agents that act first, ask when it matters and keep humans in control of high-risk decisions. Businesses that design their workflows around that pattern now will respond faster, waste less staff time and scale without adding headcount at the same pace.</p>
+
+
+<p class="wp-block-paragraph">Want a proactive AI agent for your leads, bookings or support, built on n8n, Make or GoHighLevel? <a href="https://calendly.com/aiprofizur/consultation" target="_blank" rel="noopener"><strong>Book a free consultation with FizurPro</strong></a> and we will map the first workflow with you.</p>
+
+
+<p class="wp-block-paragraph">Sources: <a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries" target="_blank" rel="noopener">9to5Mac</a>, <a href="https://digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries" target="_blank" rel="noopener">Digital Trends</a>.</p>
+
+5:["$","article",null,{"className":"post","children":[["$","time",null,{"children":"Dec 13, 2026"}],["$","h1",null,{"children":"Claude Duet Goes Global: Proactive AI Agents Arrive"}],["$","div",null,{"className":"content","dangerouslySetInnerHTML":{"__html":"$10"}}]]}]
+9:{"metadata":[["$","title","0",{"children":"Claude Duet Goes Global: Proactive AI Agents Arrive | FizurPro"}],["$","meta","1",{"name":"description","content":"Anthropic opened its proactive Claude Duet work agent to 150+ countries. What it means for business and how to build it with n8n or GoHighLevel."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}]],"error":null,"digest":"$undefined"}
+e:"$9:metadata"
