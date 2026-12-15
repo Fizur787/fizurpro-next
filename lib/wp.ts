@@ -15,12 +15,22 @@ export type WPPost = {
 
 async function wp<T>(path: string, fallback: T): Promise<T> {
   if (OFFLINE) return fallback;
-  const res = await fetch(`${WP_URL}/wp-json/wp/v2/${path}`, {
-    headers: { Accept: "application/json" },
-    cache: "force-cache",
-  });
-  if (!res.ok) throw new Error(`WordPress API ${res.status} for ${path}`);
-  return res.json() as Promise<T>;
+  let lastErr: unknown;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const res = await fetch(`${WP_URL}/wp-json/wp/v2/${path}`, {
+        headers: { Accept: "application/json" },
+        cache: "force-cache",
+        signal: AbortSignal.timeout(30000),
+      });
+      if (!res.ok) throw new Error(`WordPress API ${res.status} for ${path}`);
+      return (await res.json()) as T;
+    } catch (e) {
+      lastErr = e;
+      await new Promise((r) => setTimeout(r, attempt * 3000)); // network blips: retry
+    }
+  }
+  throw lastErr;
 }
 
 const FIELDS = "id,slug,date,link,title,excerpt,content";
