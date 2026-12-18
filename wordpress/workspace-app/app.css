@@ -239,11 +239,11 @@ input,select,textarea{font-size:16px}
 .hb a:hover span{color:#0176d3;text-decoration:underline}
 .hb i{display:block;height:14px;background:#f3f3f3;border-radius:7px;overflow:hidden}.hb em{display:block;height:100%;border-radius:7px}
 .hb b{text-align:right;font-weight:600}
-.dn{display:flex;align-items:center;gap:16px}.dn svg{flex:none}
+.dnt{display:flex;align-items:center;gap:16px}.dnt svg{flex:none}
 .dn1{font-size:26px;font-weight:600;fill:#032d60}.dn2{font-size:11px;fill:#444}
-.dn ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;font-size:13px}
-.dn li{display:flex;align-items:center;gap:8px;padding:3px 0}.dn li i{width:10px;height:10px;border-radius:2px;flex:none}
-.dn li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dn li b{font-weight:600}
+.dnt ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;font-size:13px}
+.dnt li{display:flex;align-items:center;gap:8px;padding:3px 0}.dnt li i{width:10px;height:10px;border-radius:2px;flex:none}
+.dnt li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dnt li b{font-weight:600}
 .cols{width:100%;height:auto;max-height:180px}.cols .cv{font-size:11px;font-weight:600;fill:#181818}.cols .cx{font-size:9px;fill:#444}
 @media(max-width:1100px){.grid3{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}}
