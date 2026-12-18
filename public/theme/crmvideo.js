@@ -10,8 +10,17 @@
   var STEP = 7000, cur = 0, timer = null, stopped = false, seen = false;
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  var dets = [].slice.call(root.querySelectorAll('.fcrm-det'));
+  function closeDet() {
+    dets.forEach(function (d) {
+      d.setAttribute('aria-expanded', 'false');
+      var c = document.getElementById(d.getAttribute('aria-controls'));
+      if (c) c.hidden = true;
+    });
+  }
   function show(i, focus) {
     cur = (i + tabs.length) % tabs.length;
+    closeDet();
     tabs.forEach(function (t, j) {
       var on = j === cur, p = document.getElementById(t.getAttribute('aria-controls'));
       t.classList.toggle('is-on', on);
@@ -26,6 +35,18 @@
     bar.scrollTo && bar.scrollTo({ left: t.offsetLeft - bar.offsetWidth / 2 + t.offsetWidth / 2, behavior: still ? 'auto' : 'smooth' });
     run();
   }
+  dets.forEach(function (d) {
+    d.addEventListener('click', function () {
+      var open = d.getAttribute('aria-expanded') !== 'true';
+      closeDet();
+      if (open) {
+        stop();
+        d.setAttribute('aria-expanded', 'true');
+        var c = document.getElementById(d.getAttribute('aria-controls'));
+        if (c) c.hidden = false;
+      }
+    });
+  });
   function run() {
     clearTimeout(timer);
     if (stopped || still || !seen) return;
