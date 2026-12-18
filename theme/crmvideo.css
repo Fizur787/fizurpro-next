@@ -166,3 +166,16 @@
 @media (max-width:980px){.fcrm-steps{grid-template-columns:repeat(2,1fr)}.fcrm-nav{flex-wrap:wrap}.fcrm-tabs{flex-basis:100%}.fcrm-ctl{width:100%}.fcrm-ctl .fcrm-btn{margin-left:auto}.fcrm-float.f1{left:8px;bottom:auto;top:14px;width:48px;height:48px;border-radius:14px}.fcrm-float.f1 svg{width:22px;height:22px}}
 @media (max-width:640px){.fcrm{padding:60px 12px}.fcrm-stage{padding:8px;border-radius:22px}.fcrm-pane{padding:22px 12px 66px}#fcrm-p-video{padding:14px}.fcrm-steps{grid-template-columns:1fr}.fx-shell{grid-template-columns:1fr;height:auto;min-height:330px}.fx-side,.fx-search,.fcrm-float,.fcrm-orb{display:none}.fx-tools{margin-left:auto}.fx-kpis b{font-size:15px}.fx-kpis{gap:6px}.fx-kpis div{padding:8px}.fx-tbl th:nth-child(4),.fx-tbl td:nth-child(4),.fx-tbl th:nth-child(2),.fx-tbl td:nth-child(2){display:none}.fx-two{grid-template-columns:1fr}.fx-board{gap:5px}.fx-board>div{padding:5px}.fx-board .fx-av{display:none}.fcrm-tabs button{font-size:13px;padding:6px 14px 6px 6px}.fcrm-tabs button i{width:28px;height:28px}.fcrm-play span{width:64px;height:64px;margin:-32px 0 0 -32px}.fcrm-play svg{width:26px;height:26px}.fcrm-soon{font-size:12px}}
 @media (prefers-reduced-motion:reduce){.fcrm *{animation:none!important}}
+
+/* Small corner player while scrolled past, and the sound button */
+.fcrm-stage.dock-on{backdrop-filter:none;-webkit-backdrop-filter:none}
+.fcrm-pane.has-dock{animation:none}
+.fcrm-pane.has-dock:before{content:"";display:block;aspect-ratio:16/9}
+.fcrm-frame.is-dock{position:fixed;right:20px;bottom:96px;width:360px;max-width:calc(100vw - 32px);z-index:9990;border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.55);animation:fcrmDock .35s ease}
+@keyframes fcrmDock{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.fcrm-x{display:none;position:absolute;top:6px;right:6px;z-index:3;width:30px;height:30px;border-radius:50%;border:0;background:rgba(15,23,42,.85);color:#fff;font-size:20px;line-height:30px;cursor:pointer}
+.fcrm-frame.is-dock .fcrm-x{display:block}
+.fcrm-snd{position:absolute;left:12px;bottom:12px;z-index:3;display:flex;align-items:center;gap:6px;padding:8px 14px;border:0;border-radius:999px;background:linear-gradient(135deg,#22d3ee,#6366f1);color:#fff;font:600 13px/1 inherit;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.fcrm-snd svg{width:16px;height:16px}
+@media (max-width:640px){.fcrm-frame.is-dock{width:220px;right:12px;bottom:84px}.fcrm-snd{padding:6px 10px;font-size:12px}}
+@media (prefers-reduced-motion:reduce){.fcrm-frame.is-dock{animation:none}}
