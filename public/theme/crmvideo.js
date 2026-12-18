@@ -3,7 +3,7 @@
 (function () {
   var box = document.getElementById('fcrm-v');
   if (!box) return;
-  var api = box.getAttribute('data-api');
+  var api = box.getAttribute('data-api') + '?t=' + Math.floor(Date.now() / 60000);
   fetch(api, { headers: { Accept: 'application/json' } })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) {
