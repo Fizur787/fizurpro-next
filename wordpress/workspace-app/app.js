@@ -19,7 +19,7 @@ function toast(m,bad){var t=document.getElementById('toast');t.innerHTML='<div c
 function fail(x){app.innerHTML='<div class="card"><div class="empty"><b>We couldn\'t load this page.</b>'+e(x.message)+'</div></div>'}
 var TI={home:'hm',leads:'lead',contacts:'con',accounts:'acc',opps:'opp',tasks:'task',cases:'cas',campaigns:'cmp',orders:'ord',products:'prd',rules:'flw'};
 var APPS={sales:['Sales',[['home','Home'],['leads','Leads'],['contacts','Contacts'],['accounts','Accounts'],['opps','Opportunities'],['tasks','Tasks']]],service:['Service',[['home','Home'],['cases','Cases'],['contacts','Contacts'],['accounts','Accounts'],['tasks','Tasks']]],marketing:['Marketing',[['home','Home'],['campaigns','Campaigns'],['leads','Leads'],['contacts','Contacts'],['tasks','Tasks']]],commerce:['Commerce',[['home','Home'],['orders','Orders'],['products','Products'],['accounts','Accounts']]],automation:['Automation',[['home','Home'],['rules','Flows'],['tasks','Tasks']]]};
-function setTab(t){curKind=t;var O=C.objs||{},ap=t==='cases'?'service':O[t]?O[t].app:(t==='opps')?'sales':t==='leads'&&localStorage.fpwApp==='marketing'?'marketing':t==='leads'?'sales':(localStorage.fpwApp||'sales');localStorage.fpwApp=ap;
+function setTab(t){curKind=t;var O=C.objs||{},ap=t==='cases'?'service':O[t]?O[t].app:(t==='opps')?'sales':t==='leads'&&localStorage.fpwApp==='marketing'?'marketing':t==='leads'?'sales':(APPS[localStorage.fpwApp]&&APPS[localStorage.fpwApp][1].some(function(x){return x[0]===t})?localStorage.fpwApp:'sales');localStorage.fpwApp=ap;
  var A=APPS[ap];sh('appn').textContent=A[0];sh('tabs').innerHTML=A[1].map(function(x){return '<a class="t'+(x[0]===t?' on':'')+'" href="#'+x[0]+'">'+(TI[x[0]]?ico(TI[x[0]],'tni'):'')+x[1]+(x[0]==='home'?'':'<i></i>')+'</a>'}).join('');
  var r=t==='home'||t==='contacts'||t==='accounts'?t:ap;[].forEach.call(document.querySelectorAll('.rail a'),function(a){a.classList.toggle('on',a.getAttribute('data-r')===r)})}
 function ill(k,h,p,b){return '<div class="empty big"><div class="ill">'+ico(k,'lg')+'</div><h3>'+h+'</h3><p>'+p+'</p>'+(b?'<button class="btn brand" data-act="'+b[0]+'">'+b[1]+'</button>':'')+'</div>'}
@@ -238,7 +238,7 @@ document.addEventListener('click',function(ev){var t=ev.target.closest('[data-ce
 function route(){closeMenus();var h=location.hash.replace(/^#/,'')||'home',m,p;
  if((m=h.match(/^r\/(\d+)/)))p=pRecord(+m[1]);else if(h.indexOf('search')===0)p=pList('search',decodeURIComponent(h.split('?q=')[1]||''));
  else if(h==='leads'||h==='opps')p=pList(h);else if(h==='accounts')p=pAccounts();else if(h==='contacts')p=pContacts();else if(h==='cases')p=pCases();else if((C.objs||{})[h])p=pObj(h);else if(h==='tasks')p=pTasks();else p=pHome();
- p.catch(fail);window.scrollTo(0,0)}
+ app.classList.add('busy');p.catch(fail).then(function(){app.classList.remove('busy')});window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 api('/home').then(function(h){ws=h.workspace;route()}).catch(function(){app.innerHTML='<div class="card"><div class="empty"><b>No workspace on this account</b>This log-in doesn\'t have a CRM workspace. <a href="'+e(C.home)+'get-started/">Get started free</a> to create one.'+(C.testws?'<p><button class="btn brand" id="fpwTest">Create a test workspace for this log-in</button> (staging only)</p>':'')+'</div></div>';var b=document.getElementById('fpwTest');if(b)b.onclick=function(){b.disabled=true;api('/test-workspace',{method:'POST',body:{}}).then(function(){location.reload()}).catch(function(){b.disabled=false;b.textContent='Could not create it. Try again'})}});
 
