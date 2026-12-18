@@ -24,6 +24,7 @@
     });
   }
   document.querySelectorAll('.nl-form').forEach(bind);
+  if(get().done)document.querySelectorAll('.nl-band .nl-card').forEach(function(c){c.classList.add('done');c.querySelector('.nl-msg').textContent="You're subscribed to FizurPro News & Insights."});
 
   if(!window.FP_NL_POPUP)return;
   var st=get();
