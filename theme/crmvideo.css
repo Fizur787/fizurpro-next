@@ -179,3 +179,4 @@
 .fcrm-snd svg{width:16px;height:16px}
 @media (max-width:640px){.fcrm-frame.is-dock{width:220px;right:12px;bottom:84px}.fcrm-snd{padding:6px 10px;font-size:12px}}
 @media (prefers-reduced-motion:reduce){.fcrm-frame.is-dock{animation:none}}
+.fcrm-snd[hidden]{display:none}
