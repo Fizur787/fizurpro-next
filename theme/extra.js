@@ -51,7 +51,7 @@ fpTilt();
 
 // Visual Insights (home page): latest 3 posts with image, category and read time
 (function(){
-  var g=document.getElementById('posts-x');if(!g)return;
+  var g=document.getElementById('posts-x');if(!g||g.getAttribute('data-ssr'))return;
   function txt(h){var d=document.createElement('div');d.innerHTML=h||'';return (d.textContent||'').trim()}
   fetch((window.FP_WP||'https://fizurpro.com')+'/wp-json/wp/v2/posts?per_page=3&_embed').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(ps){
     if(!ps.length)throw 0;
