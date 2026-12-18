@@ -147,6 +147,14 @@
 .dm-toast{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;gap:7px;padding:9px 14px;border-radius:12px;background:#14142b;color:#fff;font-weight:600;box-shadow:0 14px 28px -10px rgba(0,0,0,.5)}
 .dm-toast svg{width:16px;height:16px;color:#22d3ee}
 /* phones and tablets */
+/* scroll mode: the player pins while you scroll and each step stacks in (Salesforce style) */
+.dp-scroll{position:relative;width:100%}
+.dp.sc{position:sticky}
+.dp.sc .dp-rail{position:static;margin-top:60px}
+.dp.sc .dp-play{display:none}
+.dp.sc .dp-strip.on .dp-prog{animation:none;transition:width .12s linear}
+.dp.sc .dp-strip:not(.on):not(.past){filter:saturate(.7) brightness(.8)}
+.dp-card{transform:perspective(1400px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s ease-out}
 @media(max-width:900px){
   .dp-pane{grid-template-columns:1fr}.dp-stage{min-height:0}
   .dp{grid-template-columns:1fr;gap:16px}
@@ -170,6 +178,8 @@
   .dm-kpis b{font-size:13px}
   .dp-apps span{width:38px;height:38px;border-radius:12px}.dp-apps svg{width:18px;height:18px}
   .dp-star.a{width:34px;height:34px}.dp-star.b,.dp-star.c{display:none}
+  .dp.sc .dp-rail,.dp.sc .dp-copy p,.dp.sc .dp-copy ul{display:none}
+  .dp.sc .dp-copy h3{font-size:19px;margin:0}.dp.sc .dp-pane{gap:12px}.dp.sc .dp-stage{padding-top:14px}
 }
 @media(prefers-reduced-motion:reduce){
   .dp *,.sd-head *{animation:none!important}
