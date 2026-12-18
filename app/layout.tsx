@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 /** Changes with every build, so browsers fetch fresh theme files. */
 const V = `?v=${(process.env.GITHUB_SHA || "dev").slice(0, 7)}`;
-const CSS = ["style", "extra", "extra2", "contact", "pages", "detail", "brand", "blog", "stack"];
+const CSS = ["style", "extra", "extra2", "contact", "pages", "detail", "brand", "blog", "stack", "process"];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -35,6 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script src={`${BP}/theme/app.js${V}`} strategy="afterInteractive" />
         <Script src={`${BP}/theme/extra.js${V}`} strategy="afterInteractive" />
         <Script src={`${BP}/theme/stack.js${V}`} strategy="afterInteractive" />
+        <Script src={`${BP}/theme/process.js${V}`} strategy="afterInteractive" />
         <script dangerouslySetInnerHTML={{ __html: chatConfig() }} />
         <Script src={`${BP}/theme/chat.js${V}`} strategy="afterInteractive" />
         <div dangerouslySetInnerHTML={{ __html: tailHtml() }} style={{ display: "contents" }} />
