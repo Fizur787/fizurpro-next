@@ -146,7 +146,7 @@ add_filter( 'wp_new_user_notification_email', function ( $mail, $user ) {
 	if ( ! preg_match( '#https?://\S*action=rp\S*#', $mail['message'], $m ) ) { return $mail; }
 	$url  = esc_url( rtrim( $m[0], '>' ) );
 	$name = esc_html( '' !== $user->first_name ? $user->first_name : $user->display_name );
-	$sign = esc_url( home_url( '/account/' ) );
+	$sign = esc_url( fpw_login_page() );
 	$mail['subject'] = 'Your FizurPro CRM workspace is ready';
 	$mail['headers'] = array( 'Content-Type: text/html; charset=UTF-8' );
 	$mail['message'] = '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#111;max-width:560px">'
@@ -174,7 +174,7 @@ add_action( 'template_redirect', function () {
 	$path = trim( (string) parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' );
 	if ( 'client' === $path && fpw_is_owner() ) { wp_safe_redirect( fpw_url() ); exit; }
 	if ( 'workspace' !== $path ) { return; }
-	if ( ! is_user_logged_in() ) { wp_safe_redirect( home_url( '/account/' ) ); exit; }
+	if ( ! is_user_logged_in() ) { wp_safe_redirect( fpw_login_page() ); exit; }
 	if ( ! defined( 'DONOTCACHEPAGE' ) ) { define( 'DONOTCACHEPAGE', true ); }
 	nocache_headers();
 	status_header( 200 );
@@ -569,6 +569,11 @@ add_action( 'rest_api_init', function () {
 	) );
 } );
 
+/* FizurPro log-in page (Salesforce-style). Staging keeps it under /preview-crm/ because /account/ there is the shop's. */
+function fpw_login_page() {
+	return 0 === strpos( (string) wp_parse_url( home_url(), PHP_URL_HOST ), 'staging.' ) ? home_url( '/preview-crm/account/' ) : home_url( '/account/' );
+}
+
 /* ---------- The /workspace/ app ---------- */
 function fpw_render() {
 	$u   = wp_get_current_user();
@@ -578,8 +583,8 @@ function fpw_render() {
 		'stages' => FPW_STAGES,
 		'name'   => $u->first_name ? $u->first_name : $u->display_name,
 		'email'  => $u->user_email,
-		'logout' => wp_logout_url( home_url( '/' ) ),
-		'pass'   => wp_lostpassword_url(),
+		'logout' => html_entity_decode( wp_logout_url( fpw_login_page() ) ), // raw & for JS; one click, no confirm page
+		'pass'   => site_url( 'wp-login.php?action=lostpassword', 'login' ), // not the shop's lost-password page
 		'home'   => home_url( '/' ),
 		'objs'   => fpw_objs(),
 		'testws' => fpw_test_ok(),
@@ -611,3 +616,6 @@ function fpw_render() {
 
 /* ---------- Admin: CRM customers page ---------- */
 if ( is_admin() && is_readable( __DIR__ . '/fizurpro-crm-customers.php' ) ) { require_once __DIR__ . '/fizurpro-crm-customers.php'; }
+
+/* ---------- User activity monitor (tracking + admin page) ---------- */
+if ( is_readable( __DIR__ . '/fizurpro-crm-monitor.php' ) ) { require_once __DIR__ . '/fizurpro-crm-monitor.php'; }
