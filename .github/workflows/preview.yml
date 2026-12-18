@@ -4,7 +4,7 @@ name: Build staging preview
 # `preview-build` branch, which Hostinger serves at staging.fizurpro.com/preview/.
 on:
   push:
-    branches: [main, blog-redesign, home-stack]
+    branches: [main, blog-redesign, home-stack, crm-signup]
   schedule:
     - cron: "0 */6 * * *" # pick up new WordPress posts
   workflow_dispatch:
@@ -24,9 +24,9 @@ jobs:
       matrix:
         include:
           # Staging preview at staging.fizurpro.com/preview/ (noindex, forms to staging WordPress)
-          # Branch home-stack publishes its own preview (staging.fizurpro.com/preview-home/) so it doesn't replace /preview/
-          - branch: ${{ github.ref == 'refs/heads/home-stack' && 'preview-home-build' || 'preview-build' }}
-            base: ${{ github.ref == 'refs/heads/home-stack' && '/preview-home' || '/preview' }}
+          # Feature branches publish their own preview so they don't replace /preview/ (home-stack: /preview-home/, crm-signup: /preview-crm/)
+          - branch: ${{ github.ref == 'refs/heads/home-stack' && 'preview-home-build' || github.ref == 'refs/heads/crm-signup' && 'preview-crm-build' || 'preview-build' }}
+            base: ${{ github.ref == 'refs/heads/home-stack' && '/preview-home' || github.ref == 'refs/heads/crm-signup' && '/preview-crm' || '/preview' }}
             forms: https://staging.fizurpro.com
             index: ""
             analytics: ""
