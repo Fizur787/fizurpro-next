@@ -27,7 +27,9 @@ add_action( 'rest_api_init', function () {
 				'id'    => isset( $v['id'] ) ? (string) $v['id'] : '',
 				'title' => isset( $v['title'] ) ? (string) $v['title'] : '',
 			) );
-			$r->header( 'Cache-Control', 'public, max-age=300' );
+			// Never let page or CDN caches hold an old link: a new one shows at once.
+			do_action( 'litespeed_control_set_nocache', 'fizurpro home video' );
+			$r->header( 'Cache-Control', 'no-cache, max-age=0' );
 			return $r;
 		},
 	) );
