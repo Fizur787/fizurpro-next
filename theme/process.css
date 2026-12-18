@@ -20,7 +20,7 @@
 .dp-ctl button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#1e1b4b;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .dp-ctl button:hover{transform:translateY(-2px);box-shadow:0 8px 18px -6px rgba(0,0,0,.4)}
 .dp-ctl svg{width:18px;height:18px}.dp-play .pl{display:none}.dp.paused .dp-play .pz{display:none}.dp.paused .dp-play .pl{display:block}
-.dp.paused *,.dp.idle *{animation-play-state:paused!important}
+.dp.paused .dp-prog,.dp.idle *{animation-play-state:paused!important}
 .dp-stage{position:relative;border-radius:22px;background:linear-gradient(180deg,#f5f6ff,#e9ecff);color:#14142b;padding:clamp(20px,3vw,40px) clamp(18px,3vw,40px) 76px;overflow:hidden;min-height:440px}
 .dp-pane{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,3vw,44px);align-items:center}
 .dp-pane[hidden]{display:none}
@@ -111,7 +111,7 @@
   .dm-map{height:230px}.dm-node{font-size:12px;padding:7px 9px}
   .dm-kpis b{font-size:13px}
   .dp-apps span{width:38px;height:38px;border-radius:12px}.dp-apps svg{width:18px;height:18px}
-  .dp-star.a{width:34px;height:34px}.dp-star.c{display:none}
+  .dp-star.a{width:34px;height:34px}.dp-star.b,.dp-star.c{display:none}
 }
 @media(prefers-reduced-motion:reduce){
   .dp *{animation:none!important}
