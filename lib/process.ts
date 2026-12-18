@@ -1,6 +1,6 @@
-// Salesforce-style "demo player" for the Structured Delivery section.
-// Pill tabs auto-play each delivery step with a progress fill; each step shows an
-// animated app-window demo. Behaviour: public/theme/process.js, styles: public/theme/process.css
+// Structured Delivery: animated heading + Salesforce-style stacked strips over an
+// auto-playing demo card, with a left icon rail. Behaviour: public/theme/process.js,
+// styles: public/theme/process.css
 const I: Record<string, string> = {
   disc: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
   des: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/>',
@@ -65,17 +65,42 @@ const STEPS: Step[] = [
     </div>` },
 ];
 
+const btn = (cls: string, label: string, path: string, extra = "") =>
+  `<button class="${cls}" aria-label="${label}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>${extra}</button>`;
+
+// Heading for the section: word-by-word rise, shimmering gradient line, drawn underline,
+// a pointer-following glow and a "Now playing" line kept in step with the player.
+function headHtml(): string {
+  const words = "One integrated automation system.".split(" ").map((w, i) => `<span class="w" style="--i:${i}">${w}</span>`).join(" ");
+  return `<div class="sd-head" id="sdh">
+  <span class="sd-glow" aria-hidden="true"></span>
+  <div class="sd-badge"><span class="sd-orb" aria-hidden="true"><i></i></span>Structured Delivery<span class="sd-live"><b aria-hidden="true"></b>4 steps</span></div>
+  <h2 class="sd-h"><span class="sd-l1">${words}</span><span class="sd-l2"><span class="sd-g">Compounding operational value.</span><svg class="sd-ul" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11C110 3 290 3 396 9"/></svg></span></h2>
+  <p class="sd-lead">FizurPro audits, designs, builds and hands over the workflows that keep your business running on time.</p>
+  <div class="sd-now" aria-live="polite"><span class="sd-pulse" aria-hidden="true"></span>Now playing: <b id="sd-now">01 Discover</b></div>
+</div>`;
+}
+
 export function processHtml(): string {
-  const tabs = STEPS.map((s, n) => `<button class="dp-tab" role="tab" id="dp-t${n}" aria-controls="dp-p${n}" aria-selected="${n ? "false" : "true"}" data-k="${n}"><span class="dp-ic">${svg(s.k)}</span><span class="dp-tl"><small>0${n + 1}</small>${s.l}</span><i class="dp-prog"></i></button>`).join("");
-  const panes = STEPS.map((s, n) => `<div class="dp-pane${n ? "" : " on"}" role="tabpanel" id="dp-p${n}" aria-labelledby="dp-t${n}" data-k="${n}"${n ? " hidden" : ""}>
+  // Left rail: one icon tab per step (like the Salesforce product rail), plus controls
+  const tabs = STEPS.map((s, n) => `<button class="dp-tab" role="tab" id="dp-t${n}" aria-controls="dp-p${n}" aria-selected="${n ? "false" : "true"}" aria-label="0${n + 1} ${s.l}" title="${s.l}" data-k="${n}"><span class="dp-ic">${svg(s.k)}</span><span class="dp-tn">${s.l}</span></button>`).join("");
+  // Stacked strips: one per step, narrowest at the top, the active one lights up and fills
+  const strips = STEPS.map((s, n) => `<button class="dp-strip${n ? "" : " on"}" data-k="${n}" style="--n:${n}" tabindex="-1" aria-hidden="true"><span class="dp-st">${s.t}</span><span class="dp-sl"><small>0${n + 1}</small>${s.l}<span class="dp-sic">${svg(s.k)}</span></span><i class="dp-prog"></i></button>`).join("");
+  const panes = STEPS.map((s, n) => `<div class="dp-pane${n ? "" : " on"}" role="tabpanel" id="dp-p${n}" aria-labelledby="dp-t${n}"${n ? " hidden" : ""}>
     <div class="dp-copy"><span class="dp-step">Step ${n + 1} of 4</span><h3>${s.t}</h3><p>${s.p}</p><ul>${s.chips.map((c, i) => `<li style="--d:${0.3 + i * 0.15}s">${c}</li>`).join("")}</ul></div>
     <div class="dp-win"><div class="dp-chrome"><i></i><i></i><i></i><span>FizurPro &middot; ${s.win}</span></div><div class="dp-body">${s.body}</div></div>
   </div>`).join("");
   const apps = ["mail", "sheet", "chat", "cal", "bolt", "user", "chart"].map((k, n) => `<span style="--n:${n}">${svg(k)}</span>`).join("");
-  return `<div class="dp" id="dp">
-  <span class="dp-star a" aria-hidden="true"></span><span class="dp-star b" aria-hidden="true"></span><span class="dp-star c" aria-hidden="true"></span>
-  <div class="dp-bar"><div class="dp-tabs" role="tablist" aria-label="How FizurPro delivers">${tabs}</div>
-    <div class="dp-ctl"><button class="dp-prev" aria-label="Previous step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 6-6 6 6 6"/></svg></button><button class="dp-next" aria-label="Next step"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></button><button class="dp-play" aria-label="Pause demo"><svg class="pz" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="pl" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l12-7z"/></svg></button></div></div>
-  <div class="dp-stage">${panes}<div class="dp-apps" aria-hidden="true">${apps}</div></div>
+  return `${headHtml()}
+<div class="dp" id="dp">
+  <div class="dp-rail"><div class="dp-tabs" role="tablist" aria-orientation="vertical" aria-label="How FizurPro delivers">${tabs}</div>
+    <div class="dp-ctl">${btn("dp-prev", "Previous step", '<path d="m15 6-6 6 6 6"/>')}${btn("dp-next", "Next step", '<path d="m9 6 6 6-6 6"/>')}${btn("dp-play", "Pause demo", '<path class="pz" d="M9 6v12M15 6v12"/><path class="pl" d="M8 5l11 7-11 7z"/>')}</div></div>
+  <div class="dp-main">
+    <div class="dp-strips">${strips}</div>
+    <div class="dp-card">
+      <span class="dp-star a" aria-hidden="true"></span><span class="dp-star b" aria-hidden="true"></span><span class="dp-star c" aria-hidden="true"></span>
+      <div class="dp-stage">${panes}<div class="dp-apps" aria-hidden="true">${apps}</div></div>
+    </div>
+  </div>
 </div>`;
 }

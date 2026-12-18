@@ -15,6 +15,12 @@ export default async function Home() {
     (_m, a, b) => `${a}${posts.map(cardHtml).join("")}${b}`,
   );
   const withStack = body.replace('<section class="benefits wrap" id="why">', `${stackHtml()}\n<section class="benefits wrap" id="why">`);
-  const withProcess = withStack.replace('<div class="pillars"><div class="p-desk" id="pdesk"></div><div class="p-mob" id="pmob"></div></div>', processHtml());
+  // Swap the old Structured Delivery heading and pillars for the animated heading + player
+  const PILLARS = '<div class="pillars"><div class="p-desk" id="pdesk"></div><div class="p-mob" id="pmob"></div></div>';
+  const ha = withStack.indexOf('<div class="p-head" data-fade>');
+  const pa = withStack.indexOf(PILLARS);
+  const withProcess = ha > -1 && pa > ha
+    ? withStack.slice(0, ha) + processHtml() + withStack.slice(pa + PILLARS.length)
+    : withStack.replace(PILLARS, processHtml());
   return <Shell active="" body={withProcess} ld={pageLd("home")} />;
 }
