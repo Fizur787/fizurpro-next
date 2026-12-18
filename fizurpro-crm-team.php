@@ -43,9 +43,32 @@ function fct_map( $l, $deals ) {
 	return array(
 		'id' => (int) $l['id'], 'name' => $l['name'], 'company' => $l['business'], 'email' => $l['email'], 'phone' => $l['phone'],
 		'stage' => $l['status'], 'source' => $l['source'], 'service' => $l['service'] ?? '',
+		'message' => $l['message'] ?? '', 'follow_up_at' => $l['follow_up_at'] ?? null,
+		'owner' => (int) ( $l['assigned_user'] ?? 0 ), 'owner_name' => fct_uname( (int) ( $l['assigned_user'] ?? 0 ) ),
+		'handed_at' => fct_handover()[ (int) $l['id'] ] ?? null,
 		'amount' => (float) ( $d['amount'] ?? 0 ), 'close_date' => $d['close_date'] ?? null,
 		'created_at' => $l['created_at'], 'updated_at' => $l['updated_at'],
 	);
+}
+function fct_uname( $id ) {
+	static $c = array();
+	if ( ! $id ) { return ''; }
+	if ( ! isset( $c[ $id ] ) ) { $u = get_userdata( $id ); $c[ $id ] = $u ? $u->display_name : ''; }
+	return $c[ $id ];
+}
+/* lead_id => first "handed over" date, as the old portal marks it. */
+function fct_handover( $reset = false ) {
+	static $m = null;
+	global $wpdb;
+	if ( null === $m || $reset ) {
+		$m = array();
+		foreach ( (array) $wpdb->get_results( 'SELECT lead_id, MIN(created_at) d FROM ' . FPC_DB::table( 'activities' ) . " WHERE activity_type='handover' GROUP BY lead_id" ) as $r ) { $m[ (int) $r->lead_id ] = $r->d; }
+	}
+	return $m;
+}
+function fct_users() {
+	if ( ! current_user_can( FPC_Core::CAP_MANAGE ) ) { return array(); }
+	return array_map( function ( $u ) { return array( 'id' => (int) $u->ID, 'name' => $u->display_name ); }, get_users( array( 'capability' => FPC_Core::CAP_ACCESS, 'fields' => array( 'ID', 'display_name' ), 'orderby' => 'display_name' ) ) );
 }
 function fct_settings() {
 	return wp_parse_args( (array) get_option( 'fct_ws', array() ), array( 'id' => 0, 'name' => 'FizurPro CRM', 'currency' => 'USD', 'goal' => 0 ) );
@@ -104,6 +127,7 @@ add_action( 'rest_api_init', function () {
 			'workspace' => fct_settings(), 'user' => wp_get_current_user()->first_name, 'today' => $today, 'qs' => $qs, 'qe' => $qe,
 			'closed' => $closed, 'hot' => $hot, 'wonlist' => $won, 'tasks' => array_slice( $tasks, 0, 20 ),
 			'deals' => array_slice( $open, 0, 5 ), 'recent' => array_slice( $rows, 0, 6 ), 'alerts' => array_slice( $alerts, 0, 15 ),
+			'meetings' => $wpdb->get_results( $wpdb->prepare( 'SELECT a.id, a.lead_id, a.title, a.appointment_at, l.name FROM ' . FPC_DB::table( 'appointments' ) . " a JOIN $L l ON l.id=a.lead_id WHERE " . str_replace( 'assigned_user', 'l.assigned_user', $mw ) . " AND a.status='scheduled' AND a.appointment_at >= %s ORDER BY a.appointment_at LIMIT 5", current_time( 'mysql' ) ), ARRAY_A ),
 		);
 	} );
 	$r( '/workspace', 'POST', function ( WP_REST_Request $q ) {
@@ -134,7 +158,8 @@ add_action( 'rest_api_init', function () {
 		if ( '' === trim( (string) ( $p['name'] ?? '' ) ) ) { return new WP_Error( 'fct', 'Please enter a name.', array( 'status' => 400 ) ); }
 		$id = FPC_Core::insert_lead( array(
 			'name' => $p['name'], 'email' => $p['email'] ?? '', 'phone' => $p['phone'] ?? '', 'business' => $p['company'] ?? '',
-			'source' => ( $p['source'] ?? '' ) ?: 'Manual', 'status' => $p['stage'] ?? 'new', 'assigned_user' => get_current_user_id(), '_user' => get_current_user_id(),
+			'source' => ( $p['source'] ?? '' ) ?: 'Manual', 'status' => $p['stage'] ?? 'new', 'assigned_user' => ( isset( $p['owner'] ) && current_user_can( FPC_Core::CAP_MANAGE ) ) ? (int) $p['owner'] : get_current_user_id(), '_user' => get_current_user_id(),
+			'service' => sanitize_text_field( (string) ( $p['service'] ?? '' ) ), 'message' => sanitize_textarea_field( (string) ( $p['message'] ?? '' ) ),
 		) );
 		if ( ! $id ) { return new WP_Error( 'fct', 'The lead could not be saved.', array( 'status' => 400 ) ); }
 		$d = fpw_clean_lead( $p, true );
@@ -148,7 +173,7 @@ add_action( 'rest_api_init', function () {
 		$l = fct_lead( $q['id'] );
 		if ( ! $l ) { return new WP_Error( 'fct', 'Not found.', array( 'status' => 404 ) ); }
 		$x = fct_map( $l, fct_deals() );
-		$types = array( 'note' => '', 'call' => 'Call: ', 'email' => 'Email: ', 'status' => '', 'created' => '', 'assigned' => 'Owner: ', 'appointment' => 'Appointment: ' );
+		$types = array( 'note' => '', 'call' => 'Call: ', 'email' => 'Email: ', 'status' => '', 'created' => '', 'assigned' => 'Owner: ', 'appointment' => 'Appointment: ', 'handover' => '', 'update' => '' );
 		$x['notes'] = array_map( function ( $a ) use ( $types ) {
 			$p = $types[ $a['activity_type'] ] ?? ( ucfirst( str_replace( '_', ' ', $a['activity_type'] ) ) . ': ' );
 			return array( 'id' => (int) $a['id'], 'body' => $p . $a['description'], 'created_at' => $a['created_at'] );
@@ -171,6 +196,30 @@ add_action( 'rest_api_init', function () {
 			$up['updated_at'] = current_time( 'mysql' );
 			$wpdb->update( fct_L(), $up, array( 'id' => (int) $l->id ) );
 			if ( isset( $up['status'] ) ) { FPC_Core::log( $l->id, 'status', sprintf( 'Status changed from %s to %s.', FPC_Core::status_label( $l->status ), FPC_Core::status_label( $up['status'] ) ) ); }
+		}
+		$p  = $q->get_params();
+		$up = array();
+		if ( isset( $p['service'] ) ) { $up['service'] = mb_substr( sanitize_text_field( (string) $p['service'] ), 0, 190 ); }
+		if ( isset( $p['message'] ) ) { $up['message'] = sanitize_textarea_field( (string) $p['message'] ); }
+		if ( array_key_exists( 'follow_up_at', $p ) ) {
+			$f = str_replace( 'T', ' ', (string) $p['follow_up_at'] );
+			$up['follow_up_at'] = preg_match( '/^\d{4}-\d{2}-\d{2}( \d{2}:\d{2})?/', $f, $mm ) ? $mm[0] . ( strlen( $mm[0] ) > 10 ? ':00' : ' 09:00:00' ) : null;
+		}
+		if ( isset( $p['owner'] ) && current_user_can( FPC_Core::CAP_MANAGE ) && (int) $p['owner'] !== (int) $l->assigned_user ) {
+			$up['assigned_user'] = (int) $p['owner'];
+			FPC_Core::log( $l->id, 'assigned', $up['assigned_user'] ? 'Assigned to ' . fct_uname( $up['assigned_user'] ) . '.' : 'Unassigned.' );
+		}
+		foreach ( $up as $k => $v ) { if ( (string) $v === (string) $l->$k ) { unset( $up[ $k ] ); } }
+		if ( $up ) { $up['updated_at'] = current_time( 'mysql' ); $wpdb->update( fct_L(), $up, array( 'id' => (int) $l->id ) ); }
+		if ( isset( $p['handover'] ) ) {
+			$done = isset( fct_handover()[ (int) $l->id ] );
+			$st   = $d['stage'] ?? $l->status;
+			if ( $p['handover'] && ! $done && 'won' === $st ) { FPC_Core::log( $l->id, 'handover', 'Project successfully handed over to the client.' ); FPC_Core::touch_lead( $l->id ); }
+			elseif ( ! $p['handover'] && $done ) {
+				if ( ! current_user_can( FPC_Core::CAP_MANAGE ) ) { return new WP_Error( 'fct', 'Only a CRM manager can undo a handover.', array( 'status' => 403 ) ); }
+				$wpdb->delete( FPC_DB::table( 'activities' ), array( 'lead_id' => (int) $l->id, 'activity_type' => 'handover' ) );
+				FPC_Core::log( $l->id, 'update', 'Handover mark removed.' );
+			}
 		}
 		$deal = array_intersect_key( $d, array( 'amount' => 1, 'close_date' => 1 ) );
 		if ( isset( $d['stage'] ) && 'won' === $d['stage'] && 'won' !== $l->status && empty( $deal['close_date'] ) ) { $deal['close_date'] = current_time( 'Y-m-d' ); }
@@ -248,6 +297,9 @@ function fct_render() {
 		'api'    => esc_url_raw( rest_url( FCT_NS ) ),
 		'testws' => false,
 		'objs'   => array(),
+		'team'   => true,
+		'uid'    => get_current_user_id(),
+		'users'  => fct_users(),
 		'logout' => html_entity_decode( wp_logout_url( fcu_login_page() ) ),
 	) );
 	$html  = ob_get_clean();
