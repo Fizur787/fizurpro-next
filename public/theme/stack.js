@@ -1,5 +1,5 @@
 /* Homepage stacked service cards: shrink and fade covered cards as the next one
-   slides over (cards stick via CSS), move the rail highlight, and reveal cards on phones. */
+   slides over (cards stick via CSS), move the rail highlight, and fall back to plain fade-in cards when a card is too tall for the screen. */
 (function () {
   function init() {
     var s = document.querySelector(".fstack");
@@ -10,16 +10,21 @@
     var rail = s.querySelector(".fs-rail");
     var links = rail ? [].slice.call(rail.querySelectorAll("a")) : [];
     var deck = s.querySelector(".fs-deck");
-    var small = window.matchMedia("(max-width:760px),(max-height:640px)");
-    var n = cards.length, busy = false;
+        var n = cards.length, busy = false;
     function num(c, v) { return parseFloat(getComputedStyle(c).getPropertyValue(v)) || 0; }
     function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
+    function fit() {
+        // A card taller than the room under its sticky spot sticks higher instead,
+        // so its whole body is seen before the next card slides over it.
+        var vh = window.innerHeight;
+        for (var q = 0; q < n; q++) {
+          var c = cards[q]; c.style.top = "";
+          var st = parseFloat(getComputedStyle(c).top) || 0;
+          if (c.offsetHeight > vh - st - 8) c.style.top = (vh - c.offsetHeight - 8) + "px";
+      }
+    }
     function update() {
       busy = false;
-      if (small.matches) {
-        cards.forEach(function (c) { c.style.removeProperty("--s"); c.style.removeProperty("--m"); });
-        return;
-      }
       var step = num(cards[0], "--step") || 48, p = [], tops = cards.map(function (c) { return c.getBoundingClientRect().top; });
       for (var k = 0; k < n; k++) {
         if (k === n - 1) { p[k] = 0; break; }
@@ -40,7 +45,8 @@
     }
     function ask() { if (!busy) { busy = true; requestAnimationFrame(update); } }
     window.addEventListener("scroll", ask, { passive: true });
-    window.addEventListener("resize", ask);
+    window.addEventListener("resize", function () { fit(); ask(); });
+    window.addEventListener("load", function () { fit(); ask(); });
     links.forEach(function (a, i) {
       a.addEventListener("click", function (e) {
         e.preventDefault();
@@ -56,7 +62,7 @@
       }, { rootMargin: "0px 0px -10% 0px" });
       cards.forEach(function (c) { io.observe(c); });
     } else cards.forEach(function (c) { c.classList.add("in"); });
-    update();
+    fit(); update();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
   var t = 0, iv = setInterval(function () { init(); if (++t > 20) clearInterval(iv); }, 500);
