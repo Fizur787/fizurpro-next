@@ -2,7 +2,7 @@
 /**
  * Plugin Name: FizurPro CRM: one log-in and the new look
  * Description: Joins the team CRM at /crm/ with the FizurPro log-in page (/account/) and gives it the same Salesforce-style look as the customer CRM app (/workspace/). /crm/ no longer shows its own sign-in form: signed-out visitors go to the log-in page and come straight back to the CRM page they asked for. Team members who log in at /account/ land in /crm/. No data, table or handler is changed.
- * Version: 1.1.0
+ * Version: 1.2.0
  * Author: FizurPro
  *
  * Install as a must-use plugin: wp-content/mu-plugins/fizurpro-crm-unify.php
@@ -10,6 +10,8 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 const FCU_COOKIE = 'fcu_back';
+
+if ( is_readable( __DIR__ . '/fizurpro-crm-team.php' ) ) { require_once __DIR__ . '/fizurpro-crm-team.php'; }
 
 function fcu_is_crm_path() {
 	$path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' );
@@ -40,7 +42,11 @@ add_action( 'parse_request', function () {
 		wp_safe_redirect( fcu_login_page() );
 		exit;
 	}
-	if ( fcu_can_crm() ) { ob_start( 'fcu_restyle' ); }
+	if ( fcu_can_crm() ) {
+		// Plain /crm/ shows the /workspace/ app with the team's leads. /crm/?view=... keeps the old screens.
+		if ( empty( $_GET ) && function_exists( 'fct_render' ) && function_exists( 'fpw_render' ) ) { nocache_headers(); fct_render(); exit; }
+		ob_start( 'fcu_restyle' );
+	}
 }, -10 );
 
 /* 2. After log-in: team members go to the CRM (or the CRM page they asked for). Customers keep going to /workspace/. */

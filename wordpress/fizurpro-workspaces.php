@@ -575,7 +575,7 @@ function fpw_login_page() {
 }
 
 /* ---------- The /workspace/ app ---------- */
-function fpw_render() {
+function fpw_render( $over = array() ) {
 	$u   = wp_get_current_user();
 	$cfg = array(
 		'api'    => esc_url_raw( rest_url( 'fizurpro-workspace/v1' ) ),
@@ -589,6 +589,7 @@ function fpw_render() {
 		'objs'   => fpw_objs(),
 		'testws' => fpw_test_ok(),
 	);
+	$cfg = array_merge( $cfg, $over ); // the team CRM at /crm/ points the app at its own data
 	$dir = __DIR__ . '/workspace-app/';
 	header( 'Content-Type: text/html; charset=utf-8' );
 	echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Home | FizurPro CRM</title>';
