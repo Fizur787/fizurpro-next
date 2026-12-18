@@ -579,7 +579,7 @@ function fpw_render() {
 		'name'   => $u->first_name ? $u->first_name : $u->display_name,
 		'email'  => $u->user_email,
 		'logout' => html_entity_decode( wp_logout_url( home_url( '/account/' ) ) ), // raw & for JS; one click, no confirm page
-		'pass'   => wp_lostpassword_url(),
+		'pass'   => site_url( 'wp-login.php?action=lostpassword', 'login' ), // not the shop's lost-password page
 		'home'   => home_url( '/' ),
 		'objs'   => fpw_objs(),
 		'testws' => fpw_test_ok(),
