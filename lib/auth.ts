@@ -10,7 +10,7 @@ const backdrop = `<div class="au-bg" aria-hidden="true"><div class="au-app">
 
 /** Full auth screen: logo bar, centred card, legal links. */
 export function authScreen(card: string, topRight: string) {
-  return `<link rel="stylesheet" href="${BP}/theme/auth.css">
+  return `<link rel="stylesheet" href="${BP}/theme/auth.css?v=${(process.env.GITHUB_SHA || "dev").slice(0, 7)}">
 <div class="au">${backdrop}
 <header class="au-bar"><a class="au-logo" href="${BP}/"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="28" height="28">FizurPro&trade;</a><span>${topRight}</span></header>
 <main class="au-wrap">${card}</main>

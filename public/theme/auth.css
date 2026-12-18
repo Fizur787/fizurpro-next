@@ -1,6 +1,6 @@
 /* Get started / Log in screens: centred card over a blurred CRM screen */
 .au{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#070b12;color:#e8edf3;font-family:Inter,system-ui,sans-serif;overflow:hidden}
-.au-bg{position:absolute;inset:0;z-index:0;filter:blur(3px);opacity:.55;pointer-events:none}
+.au-bg{position:absolute;inset:0;z-index:0;filter:blur(2.5px);opacity:.8;pointer-events:none}
 .au-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 50% 45%,rgba(7,11,18,.15),rgba(7,11,18,.85))}
 .au-app{display:flex;height:100%}
 .au-side{width:68px;background:#0d141f;border-right:1px solid rgba(255,255,255,.06);padding:18px 14px;display:flex;flex-direction:column;gap:16px}
@@ -42,7 +42,5 @@
 .au-err{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#fdecec;color:#a12626;font-size:13.5px;text-align:left}
 .au-note{margin:18px 0 0;font-size:13.5px;color:#4a5566}
 .au-ok{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:rgba(29,191,115,.14);color:#1dbf73;display:grid;place-items:center;font-size:28px;font-weight:700}
-.au-step[data-s="3"]~.au-note{display:none}
 .au-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;padding:18px 20px 24px;font-size:12.5px;color:#8a97a8}.au-foot a{color:#aab6c5;text-decoration:none}.au-foot a:hover{color:#fff}
-.au~#mm,.au~.nav{display:none}
 @media(max-width:760px){.au-side{display:none}.au-kpis{grid-template-columns:1fr 1fr}.au-pipe{grid-template-columns:1fr 1fr}.au-card{padding:28px 22px 22px}.au-bar{padding:16px 18px}.au-bar span{display:none}.au-2{grid-template-columns:1fr}}
