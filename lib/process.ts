@@ -36,11 +36,11 @@ const STEPS: Step[] = [
     body: `<div class="dm-map">
       <svg class="dm-wires" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true">
         <path style="--d:.6s" d="M78 52 C140 52 140 52 200 52"/><path style="--d:1.3s" d="M268 52 C330 52 330 110 322 150"/>
-        <path style="--d:2s" d="M290 172 C240 172 170 172 132 172"/><path style="--d:2.7s" d="M78 70 C78 120 70 140 70 150"/></svg>
+        <path style="--d:2s" d="M290 172 C265 172 250 172 234 172"/><path style="--d:2.7s" d="M144 172 C120 172 100 172 86 172"/></svg>
       <div class="dm-node" style="--d:.2s;left:3%;top:12%">${svg("mail")}Website form</div>
       <div class="dm-node" style="--d:.9s;left:50%;top:12%">${svg("user")}CRM</div>
       <div class="dm-node ai" style="--d:1.6s;left:70%;top:66%">${svg("bolt")}AI reply</div>
-      <div class="dm-node ok" style="--d:2.3s;left:24%;top:66%">${svg("chat")}Team alert</div>
+      <div class="dm-node ok" style="--d:2.3s;left:36%;top:66%">${svg("chat")}Team alert</div>
       <div class="dm-node gate" style="--d:3s;left:1%;top:66%">${svg("user")}Approve</div>
     </div>` },
   { k: "build", l: "Build", t: "We build, test and check every step",
