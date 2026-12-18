@@ -17,6 +17,11 @@ function fphv_id( $url ) {
 	return '';
 }
 
+// First video, given by Mostafizur on Dec 18: stored once, then wp-admin settings rule.
+add_action( 'init', function () {
+	if ( false === get_option( FPHV_OPT ) ) { add_option( FPHV_OPT, array( 'id' => 'SZMoaVwCiR4', 'title' => '' ) ); }
+} );
+
 add_action( 'rest_api_init', function () {
 	register_rest_route( 'fizurpro-headless/v1', '/home-video', array(
 		'methods'             => 'GET',
