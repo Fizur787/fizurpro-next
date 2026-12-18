@@ -10,14 +10,13 @@
         t=txt(p.title.rendered),ex=txt(p.excerpt.rendered),
         mins=Math.max(1,Math.round(txt(p.content&&p.content.rendered).split(/\s+/).length/200)),
         dt=new Date(p.date).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
-    if(ex.length>130)ex=ex.slice(0,127)+'...';
-    var media=img?'<img src="'+img+'" alt="" loading="lazy">':'<div class="pv-art">'+t.charAt(0)+'</div>';
-    return '<a class="pv" href="'+(window.fpLink?fpLink(p.link):p.link)+'"><div class="pv-media">'+media+'<span class="pv-cat">'+c+'</span><span class="pv-time">'+mins+' min read</span></div><div class="pv-b"><span class="pv-d">'+dt+'</span><h3>'+t+'</h3><p>'+ex+'</p><span class="more">Read article <i>&rarr;</i></span></div></a>';
+    var media=img?'<img src="'+img+'" alt="" loading="lazy">':'<span class="ac-art">'+t.charAt(0)+'</span>';
+    return '<a class="ac" href="'+(window.fpLink?fpLink(p.link):p.link)+'"><span class="ac-img">'+media+'</span><h3>'+t+'</h3><span class="ac-time">'+mins+' min read</span></a>';
   }
   function load(reset){
     if(reset){page=1;g.innerHTML='<div class="pv-skel"></div><div class="pv-skel"></div><div class="pv-skel"></div>'}
     more.hidden=true;var total=1;
-    fetch((window.FP_WP||'https://fizurpro.com')+'/wp-json/wp/v2/posts?per_page=9&_embed&page='+page+(cat?'&categories='+cat:'')).then(function(r){
+    fetch((window.FP_WP||'https://fizurpro.com')+'/wp-json/wp/v2/posts?per_page=12&_embed&page='+page+(cat?'&categories='+cat:'')).then(function(r){
       total=+r.headers.get('X-WP-TotalPages')||1;if(!r.ok)throw 0;return r.json();
     }).then(function(ps){
       var h=ps.map(card).join('');
