@@ -9,7 +9,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-const FPW_DB_VERSION = '2';
+const FPW_DB_VERSION = '3';
 const FPW_ROLE       = 'fpw_owner';
 const FPW_STAGES     = array( 'new' => 'New', 'contacted' => 'Working', 'qualified' => 'Qualification', 'proposal' => 'Proposal', 'won' => 'Closed Won', 'lost' => 'Closed Lost' );
 
@@ -83,6 +83,17 @@ created_at datetime NOT NULL,
 updated_at datetime NOT NULL,
 PRIMARY KEY  (id),
 KEY workspace_id (workspace_id)
+) $c;" );
+	dbDelta( 'CREATE TABLE ' . fpw_t( 'records' ) . " (
+id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+workspace_id bigint(20) unsigned NOT NULL,
+type varchar(20) NOT NULL DEFAULT '',
+lead_id bigint(20) unsigned NOT NULL DEFAULT 0,
+data longtext NOT NULL,
+created_at datetime NOT NULL,
+updated_at datetime NOT NULL,
+PRIMARY KEY  (id),
+KEY ws_type (workspace_id,type)
 ) $c;" );
 	update_option( 'fpw_db_version', FPW_DB_VERSION );
 } );
@@ -262,7 +273,10 @@ add_action( 'rest_api_init', function () {
 		$d  += array( 'workspace_id' => fpw_workspace_id(), 'created_at' => $now, 'updated_at' => $now );
 		if ( 'won' === ( $d['stage'] ?? '' ) && empty( $d['close_date'] ) ) { $d['close_date'] = current_time( 'Y-m-d' ); }
 		$wpdb->insert( fpw_t( 'leads' ), $d );
-		return array( 'id' => (int) $wpdb->insert_id );
+		$id = (int) $wpdb->insert_id;
+		fpw_run_rules( $d['workspace_id'], 'lead_created', $id, $d['name'] ?? '' );
+		if ( 'won' === ( $d['stage'] ?? '' ) ) { fpw_run_rules( $d['workspace_id'], 'opp_won', $id, $d['name'] ?? '' ); }
+		return array( 'id' => $id );
 	} );
 
 	$r( '/leads/(?P<id>\d+)', 'GET', function ( WP_REST_Request $q ) {
@@ -285,6 +299,7 @@ add_action( 'rest_api_init', function () {
 		if ( isset( $d['stage'] ) && 'won' === $d['stage'] && 'won' !== $lead['stage'] && empty( $d['close_date'] ) ) { $d['close_date'] = current_time( 'Y-m-d' ); }
 		$d['updated_at'] = current_time( 'mysql' );
 		$wpdb->update( fpw_t( 'leads' ), $d, array( 'id' => $lead['id'], 'workspace_id' => $ws ) );
+		if ( isset( $d['stage'] ) && 'won' === $d['stage'] && 'won' !== $lead['stage'] ) { fpw_run_rules( $ws, 'opp_won', (int) $lead['id'], $d['name'] ?? $lead['name'] ); }
 		return array( 'ok' => true );
 	} );
 
@@ -365,7 +380,9 @@ add_action( 'rest_api_init', function () {
 		if ( empty( $d['subject'] ) ) { return new WP_Error( 'fpw', 'Please add a subject.', array( 'status' => 400 ) ); }
 		$now = current_time( 'mysql' );
 		$wpdb->insert( fpw_t( 'cases' ), $d + array( 'workspace_id' => $ws, 'status' => 'new', 'priority' => 'medium', 'origin' => 'email', 'description' => '', 'lead_id' => 0, 'created_at' => $now, 'updated_at' => $now ) );
-		return array( 'id' => (int) $wpdb->insert_id );
+		$id = (int) $wpdb->insert_id;
+		fpw_run_rules( $ws, 'case_created', (int) ( $d['lead_id'] ?? 0 ), $d['subject'] );
+		return array( 'id' => $id );
 	} );
 
 	$r( '/cases/(?P<id>\d+)', 'POST', function ( WP_REST_Request $q ) use ( $case_in ) {
@@ -386,6 +403,161 @@ add_action( 'rest_api_init', function () {
 } );
 
 
+/* ---------- Marketing, Commerce and Automation: simple records kept in one table ---------- */
+function fpw_objs() {
+	return array(
+		'campaigns' => array( 'app' => 'marketing', 'one' => 'Campaign', 'many' => 'Campaigns', 'ico' => 'cmp', 'fields' => array(
+			array( 'name', 'Campaign Name', 'text', 190, 1 ),
+			array( 'type', 'Type', 'select', array( 'email' => 'Email', 'social' => 'Social Media', 'ads' => 'Advertisement', 'event' => 'Event', 'webinar' => 'Webinar', 'other' => 'Other' ) ),
+			array( 'status', 'Status', 'select', array( 'planned' => 'Planned', 'in_progress' => 'In Progress', 'completed' => 'Completed', 'aborted' => 'Aborted' ) ),
+			array( 'start_date', 'Start Date', 'date' ), array( 'end_date', 'End Date', 'date' ),
+			array( 'budget', 'Budgeted Cost', 'money' ), array( 'actual', 'Actual Cost', 'money' ), array( 'revenue', 'Expected Revenue', 'money' ),
+			array( 'leads', 'Leads Generated', 'number' ),
+			array( 'description', 'Description', 'textarea' ),
+		) ),
+		'products'  => array( 'app' => 'commerce', 'one' => 'Product', 'many' => 'Products', 'ico' => 'prd', 'fields' => array(
+			array( 'name', 'Product Name', 'text', 190, 1 ),
+			array( 'code', 'Product Code', 'text', 60 ),
+			array( 'family', 'Product Family', 'select', array( 'service' => 'Service', 'software' => 'Software', 'subscription' => 'Subscription', 'hardware' => 'Hardware', 'other' => 'Other' ) ),
+			array( 'price', 'List Price', 'money' ),
+			array( 'active', 'Active', 'check' ),
+			array( 'description', 'Product Description', 'textarea' ),
+		) ),
+		'orders'    => array( 'app' => 'commerce', 'one' => 'Order', 'many' => 'Orders', 'ico' => 'ord', 'fields' => array(
+			array( 'lead_id', 'Customer', 'lead', 0, 1 ),
+			array( 'product_id', 'Product', 'ref', 'products' ),
+			array( 'quantity', 'Quantity', 'number' ),
+			array( 'amount', 'Order Amount', 'money' ),
+			array( 'status', 'Status', 'select', array( 'draft' => 'Draft', 'activated' => 'Activated', 'fulfilled' => 'Fulfilled', 'cancelled' => 'Cancelled' ) ),
+			array( 'order_date', 'Order Start Date', 'date' ),
+			array( 'description', 'Description', 'textarea' ),
+		) ),
+		'rules'     => array( 'app' => 'automation', 'one' => 'Flow', 'many' => 'Flows', 'ico' => 'flw', 'fields' => array(
+			array( 'name', 'Flow Name', 'text', 190, 1 ),
+			array( 'trigger_on', 'When', 'select', array( 'lead_created' => 'A lead is created', 'opp_won' => 'An opportunity is won', 'case_created' => 'A case is created', 'order_activated' => 'An order is activated' ) ),
+			array( 'action', 'Then', 'select', array( 'task' => 'Create a task', 'note' => 'Add a note to the record' ) ),
+			array( 'text', 'Task subject or note ({name} = record name)', 'text', 190, 1 ),
+			array( 'due_days', 'Task due in (days)', 'number' ),
+			array( 'active', 'Active', 'check' ),
+			array( 'runs', 'Times Run', 'ro' ),
+		) ),
+	);
+}
+
+function fpw_rec_rows( $ws, $type ) {
+	global $wpdb;
+	$L    = fpw_t( 'leads' );
+	$rows = $wpdb->get_results( $wpdb->prepare( 'SELECT r.*, l.name lead_name FROM ' . fpw_t( 'records' ) . " r LEFT JOIN $L l ON l.id=r.lead_id AND l.workspace_id=r.workspace_id WHERE r.workspace_id=%d AND r.type=%s ORDER BY r.id DESC LIMIT 500", $ws, $type ), ARRAY_A );
+	return array_map( function ( $r ) {
+		$d = json_decode( $r['data'], true );
+		unset( $r['data'] );
+		return array_merge( is_array( $d ) ? $d : array(), $r );
+	}, $rows );
+}
+
+function fpw_rec_get( $ws, $type, $id ) {
+	global $wpdb;
+	return $wpdb->get_row( $wpdb->prepare( 'SELECT * FROM ' . fpw_t( 'records' ) . ' WHERE id=%d AND workspace_id=%d AND type=%s', $id, $ws, $type ), ARRAY_A );
+}
+
+/** Clean one record's fields; $old is the stored data when editing. */
+function fpw_rec_clean( $type, $p, $ws, $old ) {
+	$o = fpw_objs()[ $type ];
+	$d = $old;
+	foreach ( $o['fields'] as $f ) {
+		list( $k, $label, $t ) = $f;
+		if ( 'ro' === $t ) { if ( ! isset( $d[ $k ] ) ) { $d[ $k ] = 0; } continue; }
+		$has = array_key_exists( $k, $p ) && null !== $p[ $k ];
+		if ( ! $has && null !== $old ) { continue; }
+		$v = $has ? $p[ $k ] : null;
+		switch ( $t ) {
+			case 'text': $v = mb_substr( sanitize_text_field( (string) $v ), 0, $f[3] ); break;
+			case 'textarea': $v = mb_substr( sanitize_textarea_field( (string) $v ), 0, 5000 ); break;
+			case 'select': $v = isset( $f[3][ (string) $v ] ) ? (string) $v : array_keys( $f[3] )[0]; break;
+			case 'date': $v = preg_match( '/^\d{4}-\d{2}-\d{2}$/', (string) $v ) ? $v : ''; break;
+			case 'money': $v = round( max( 0, (float) $v ), 2 ); break;
+			case 'number': $v = max( 0, (int) $v ); break;
+			case 'check': $v = ( $has ? ( $v && '0' !== $v ) : true ) ? 1 : 0; break;
+			case 'lead': $v = (int) $v; if ( $v && ! fpw_lead_row( $v, $ws ) ) { $v = 0; } break;
+			case 'ref': $v = (int) $v; if ( $v && ! fpw_rec_get( $ws, $f[3], $v ) ) { $v = 0; } break;
+		}
+		if ( ! empty( $f[4] ) && ( '' === $v || 0 === $v ) ) { return new WP_Error( 'fpw', 'Please fill in ' . $label . '.', array( 'status' => 400 ) ); }
+		$d[ $k ] = $v;
+	}
+	if ( 'orders' === $type ) {
+		if ( ! $d['quantity'] ) { $d['quantity'] = 1; }
+		if ( ! $d['amount'] && $d['product_id'] ) {
+			$pr = fpw_rec_get( $ws, 'products', $d['product_id'] );
+			$pd = $pr ? json_decode( $pr['data'], true ) : array();
+			$d['amount'] = round( (float) ( $pd['price'] ?? 0 ) * $d['quantity'], 2 );
+		}
+		if ( ! $d['order_date'] ) { $d['order_date'] = current_time( 'Y-m-d' ); }
+	}
+	return $d;
+}
+
+/** Run the workspace's active flows for one event. */
+function fpw_run_rules( $ws, $trigger, $lead_id, $name ) {
+	global $wpdb;
+	foreach ( fpw_rec_rows( $ws, 'rules' ) as $r ) {
+		if ( empty( $r['active'] ) || ( $r['trigger_on'] ?? '' ) !== $trigger ) { continue; }
+		$text = str_replace( '{name}', (string) $name, (string) ( $r['text'] ?? '' ) );
+		$now  = current_time( 'mysql' );
+		if ( 'note' === ( $r['action'] ?? '' ) ) {
+			if ( ! $lead_id ) { continue; }
+			$wpdb->insert( fpw_t( 'notes' ), array( 'workspace_id' => $ws, 'lead_id' => $lead_id, 'body' => mb_substr( $text, 0, 5000 ), 'created_at' => $now ) );
+		} else {
+			$due = gmdate( 'Y-m-d', strtotime( current_time( 'Y-m-d' ) . ' +' . (int) ( $r['due_days'] ?? 0 ) . ' days' ) );
+			$wpdb->insert( fpw_t( 'tasks' ), array( 'workspace_id' => $ws, 'lead_id' => $lead_id, 'title' => mb_substr( $text, 0, 190 ), 'due_date' => $due, 'done' => 0, 'created_at' => $now ) );
+		}
+		$row  = fpw_rec_get( $ws, 'rules', (int) $r['id'] );
+		$data = json_decode( $row['data'], true );
+		$data['runs'] = (int) ( $data['runs'] ?? 0 ) + 1;
+		$wpdb->update( fpw_t( 'records' ), array( 'data' => wp_json_encode( $data ) ), array( 'id' => $row['id'] ) );
+	}
+}
+
+add_action( 'rest_api_init', function () {
+	$ns   = 'fizurpro-workspace/v1';
+	$type = '(?P<type>campaigns|products|orders|rules)';
+	$base = array( 'permission_callback' => 'fpw_ok' );
+	register_rest_route( $ns, '/obj/' . $type, array(
+		$base + array( 'methods' => 'GET', 'callback' => function ( WP_REST_Request $q ) { return fpw_rec_rows( fpw_workspace_id(), $q['type'] ); } ),
+		$base + array( 'methods' => 'POST', 'callback' => function ( WP_REST_Request $q ) {
+			global $wpdb;
+			$ws = fpw_workspace_id();
+			$t  = $q['type'];
+			$d  = fpw_rec_clean( $t, $q->get_params(), $ws, null );
+			if ( is_wp_error( $d ) ) { return $d; }
+			$now = current_time( 'mysql' );
+			$wpdb->insert( fpw_t( 'records' ), array( 'workspace_id' => $ws, 'type' => $t, 'lead_id' => (int) ( $d['lead_id'] ?? 0 ), 'data' => wp_json_encode( $d ), 'created_at' => $now, 'updated_at' => $now ) );
+			$id = (int) $wpdb->insert_id;
+			if ( 'orders' === $t && 'activated' === $d['status'] ) { fpw_run_rules( $ws, 'order_activated', (int) $d['lead_id'], 'Order ' . str_pad( (string) $id, 5, '0', STR_PAD_LEFT ) ); }
+			return array( 'id' => $id );
+		} ),
+	) );
+	register_rest_route( $ns, '/obj/' . $type . '/(?P<id>\d+)', array(
+		$base + array( 'methods' => 'POST', 'callback' => function ( WP_REST_Request $q ) {
+			global $wpdb;
+			$ws  = fpw_workspace_id();
+			$t   = $q['type'];
+			$row = fpw_rec_get( $ws, $t, (int) $q['id'] );
+			if ( ! $row ) { return new WP_Error( 'fpw', 'Not found.', array( 'status' => 404 ) ); }
+			$old = json_decode( $row['data'], true );
+			$d   = fpw_rec_clean( $t, $q->get_params(), $ws, is_array( $old ) ? $old : array() );
+			if ( is_wp_error( $d ) ) { return $d; }
+			$wpdb->update( fpw_t( 'records' ), array( 'lead_id' => (int) ( $d['lead_id'] ?? 0 ), 'data' => wp_json_encode( $d ), 'updated_at' => current_time( 'mysql' ) ), array( 'id' => $row['id'] ) );
+			if ( 'orders' === $t && 'activated' === $d['status'] && 'activated' !== ( $old['status'] ?? '' ) ) { fpw_run_rules( $ws, 'order_activated', (int) $d['lead_id'], 'Order ' . str_pad( (string) $row['id'], 5, '0', STR_PAD_LEFT ) ); }
+			return array( 'ok' => true );
+		} ),
+		$base + array( 'methods' => 'DELETE', 'callback' => function ( WP_REST_Request $q ) {
+			global $wpdb;
+			$wpdb->delete( fpw_t( 'records' ), array( 'id' => (int) $q['id'], 'workspace_id' => fpw_workspace_id(), 'type' => $q['type'] ) );
+			return array( 'ok' => true );
+		} ),
+	) );
+} );
+
 /* ---------- The /workspace/ app ---------- */
 function fpw_render() {
 	$u   = wp_get_current_user();
@@ -398,6 +570,7 @@ function fpw_render() {
 		'logout' => wp_logout_url( home_url( '/' ) ),
 		'pass'   => wp_lostpassword_url(),
 		'home'   => home_url( '/' ),
+		'objs'   => fpw_objs(),
 	);
 	$dir = __DIR__ . '/workspace-app/';
 	header( 'Content-Type: text/html; charset=utf-8' );
@@ -408,7 +581,10 @@ function fpw_render() {
 	$ic['contacts'] = 'M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.7 0-6 1.3-6 3.5V19h12v-2.5C14 14.3 10.7 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h5v-2.5c0-2.2-3.3-3.5-6-3.5z';
 	$ic['sales']    = 'M3 3h2v16h16v2H3zm4 12 4-5 3 3 5-6 1.5 1.3-6.4 7.7-3-3-2.6 3.3z';
 	$ic['service']  = 'M12 21 10.6 19.7C5.4 15 2 12 2 8.3 2 5.3 4.3 3 7.3 3c1.7 0 3.4.8 4.7 2.1C13.3 3.8 15 3 16.7 3 19.7 3 22 5.3 22 8.3c0 3.7-3.4 6.7-8.6 11.4z';
-	foreach ( array( 'home' => array( 'home', 'Home' ), 'contacts' => array( 'contacts', 'Contacts' ), 'accounts' => array( 'accounts', 'Accounts' ), 'sales' => array( 'leads', 'Sales' ), 'service' => array( 'cases', 'Service' ) ) as $k => $v ) {
+	$ic['marketing']  = 'M3 10v4h3l5 4V6L6 10zm13.5 2A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z';
+	$ic['commerce']   = 'M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.2 4H2V2h4.5l1 2H21l-3.6 8H8.1l-1 2H19v2H4l2.2-4.3z';
+	$ic['automation'] = 'M13 2 4 14h7l-1 8 9-12h-7z';
+	foreach ( array( 'home' => array( 'home', 'Home' ), 'contacts' => array( 'contacts', 'Contacts' ), 'accounts' => array( 'accounts', 'Accounts' ), 'sales' => array( 'leads', 'Sales' ), 'service' => array( 'cases', 'Service' ), 'marketing' => array( 'campaigns', 'Marketing' ), 'commerce' => array( 'orders', 'Commerce' ), 'automation' => array( 'rules', 'Automation' ) ) as $k => $v ) {
 		echo '<a data-r="' . $k . '" href="#' . $v[0] . '"><span><svg viewBox="0 0 24 24"><path d="' . $ic[ $k ] . '"/></svg></span>' . $v[1] . '</a>';
 	}
 	echo '<button type="button" id="ms2"><span><svg viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1L11 21h4l.4-2.7a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></span>Your Account</button></nav>';
