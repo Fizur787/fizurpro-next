@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Shell from "./Shell";
 import { html, pageLd, pageMeta } from "@/lib/theme";
 import { getPosts } from "@/lib/wp";
-import { cardHtml } from "@/lib/cards";
+import { articleCard } from "@/lib/cards";
 import { stackHtml } from "@/lib/stack";
 import { processHtml } from "@/lib/process";
 import { crmVideoHtml } from "@/lib/crmvideo";
@@ -13,7 +13,7 @@ export default async function Home() {
   const posts = (await getPosts()).slice(0, 3);
   const body = html("home").replace(
     /(<div class="in-grid2" id="posts-x">)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/,
-    (_m, a, b) => `${a}${posts.map(cardHtml).join("")}${b}`,
+    (_m, _a, b) => `<div class="ac-grid inview" id="posts-x" data-ssr="1">${posts.map(articleCard).join("")}${b}`,
   );
   const withStack = body.replace('<section class="benefits wrap" id="why">', `${stackHtml()}\n${crmVideoHtml()}\n<section class="benefits wrap" id="why">`);
   // Swap the old Structured Delivery heading and pillars for the animated heading + player
