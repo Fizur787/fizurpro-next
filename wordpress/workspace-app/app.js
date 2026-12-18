@@ -17,23 +17,26 @@ function td(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1))
 function late(t){return t.due_date&&!+t.done&&t.due_date<td()}
 function toast(m,bad){var t=document.getElementById('toast');t.innerHTML='<div class="toast'+(bad?' err':'')+'">'+(bad?'':CHK.replace('<svg','<svg width="16" height="16" fill="#fff"'))+e(m)+'</div>';clearTimeout(toast.t);toast.t=setTimeout(function(){t.innerHTML=''},3000)}
 function fail(x){app.innerHTML='<div class="card"><div class="empty"><b>We couldn\'t load this page.</b>'+e(x.message)+'</div></div>'}
-function setTab(t){curKind=t;[].forEach.call(document.querySelectorAll('.t'),function(a){a.classList.toggle('on',a.getAttribute('data-t')===t)})}
+function setTab(t){curKind=t;[].forEach.call(document.querySelectorAll('.t'),function(a){a.classList.toggle('on',a.getAttribute('data-t')===t)});[].forEach.call(document.querySelectorAll('.rail a'),function(a){a.classList.toggle('on',a.getAttribute('data-t')===t)})}
+function ill(k,h,p,b){return '<div class="empty big"><div class="ill">'+ico(k,'lg')+'</div><h3>'+h+'</h3><p>'+p+'</p>'+(b?'<button class="btn brand" data-act="'+b[0]+'">'+b[1]+'</button>':'')+'</div>'}
+function mini(k,rs){var q=k==='leads'?'Leads':'Opportunities';return '<section class="card"><div class="ch">'+ico(k==='leads'?'lead':'opp')+'<h2>My '+q+'</h2><input class="cs" data-cs="'+k+'" type="search" placeholder="Search '+q.toLowerCase()+'..."><button class="btn" data-act="'+(k==='leads'?'new':'newopp')+'">New</button></div><div class="cb"><ul class="lst" data-csl="'+k+'">'+(rs.length?rs.slice(0,5).map(function(r){return '<li data-n="'+e((r.name+' '+r.company).toLowerCase())+'">'+ico(kind(r),'sm')+'<div class="grow"><a href="#r/'+r.id+'">'+e(r.name)+'</a><div class="muted">'+e(r.company||'')+' · '+e(S[r.stage])+'</div></div></li>'}).join(''):'')+'</ul>'+(rs.length?'':k==='leads'?ill('lead','Focus on the right leads','Add leads here and see who needs you next.',['new','Add a Lead']):ill('opp','Opportunities are knocking','Turn a lead into a deal to track it here.',['newopp','Add an Opportunity']))+'</div><div class="cf"><a href="#'+(k==='leads'?'leads':'opps')+'">View Report</a><span class="muted">As of Today at '+new Date().toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})+' ↻</span></div></section>'}
 function sh(id){return document.getElementById(id)}
 sh('mb').textContent=(C.name||'?').charAt(0).toUpperCase();sh('mnm').textContent=C.name;sh('me').textContent=C.email;
 sh('mo').href=C.logout;sh('mp').href=C.pass;sh('mh').href=C.home;sh('wh').href='#home';
 function menuBtn(b,m){sh(b).onclick=function(ev){ev.stopPropagation();var on=!sh(m).classList.contains('on');closeMenus();sh(m).classList.toggle('on',on)}}
 function closeMenus(){['mn','wm'].forEach(function(m){sh(m).classList.remove('on')});var p=document.querySelector('.pop');if(p)p.remove()}
-menuBtn('mb','mn');menuBtn('wb','wm');sh('ms').onclick=settings;
+menuBtn('mb','mn');menuBtn('wb','wm');sh('ms').onclick=settings;if(sh('ms2'))sh('ms2').onclick=settings;
 sh('sf').onsubmit=function(ev){ev.preventDefault();var q=sh('sq').value.trim();if(q)location.hash='#search?q='+encodeURIComponent(q)};
 
 /* ----- Home ----- */
-function pHome(){setTab('home');return api('/home').then(function(h){ws=h.workspace;document.title='Home | '+(ws.name||'FizurPro CRM');
+function pHome(){setTab('home');return Promise.all([api('/home'),api('/leads')]).then(function(x){var h=x[0],all=x[1];all.forEach(function(r){cache[r.id]=r});ws=h.workspace;document.title='Home | '+(ws.name||'FizurPro CRM');
  var goal=+ws.goal||0;
  var al=h.alerts.map(function(a){var link='<a href="#r/'+a.lead_id+'">'+e(a.name)+'</a>',t;
   if(a.k==='task'){t='The task '+(+a.lead_id?link:'<a href="#tasks">'+e(a.name)+'</a>')+' is overdue. It was due '+day(a.d)+'.';return '<div class="ast-i">'+ico('task','sm')+'<div>'+t+'</div></div>'}
   if(a.k==='closing')return '<div class="ast-i">'+ico('opp','sm')+'<div>'+link+' is due to close on '+day(a.d)+'.</div></div>';
   return '<div class="ast-i">'+ico('rec','sm')+'<div>'+link+' hasn\'t had any activity for 7 days.</div></div>'}).join('');
- app.innerHTML='<div class="home"><div>'+
+ var sg=JSON.parse(localStorage.fpwSg||'[]'),cards=[['sg1','Add your first lead','Keep every new enquiry in one place.','new'],['sg2','Create your first deal','Track what a customer could buy and when.','newopp'],['sg3','Set your quarterly goal','See how close you are on the Home page.','goal']].filter(function(c){return sg.indexOf(c[0])<0});
+ app.innerHTML=(cards.length?'<section class="wel"><div class="welh"><div><h2>Welcome, '+e((C.name||'').split(' ')[0])+'</h2><p>Check out these suggestions to kick off your day.</p></div></div><div class="sgs">'+cards.map(function(c){return '<div class="sg"><span class="hat">'+ico('ast','sm')+'</span><div class="grow"><b data-act="'+c[3]+'">'+c[1]+'</b><p>'+c[2]+'</p></div><button class="x" data-sg="'+c[0]+'" aria-label="Dismiss">×</button></div>'}).join('')+'</div></section>':'')+'<div class="grid2">'+mini('leads',all.filter(function(r){return !isOpp(r)}))+mini('opps',all.filter(isOpp))+'</div><div class="home"><div>'+
  '<section class="card"><div class="ch">'+ico('perf')+'<h2>Quarterly Performance</h2><span class="muted">As of Today '+new Date().toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})+'</span></div><div class="cb">'+
  '<div class="qp"><div><span>Closed</span><b>'+money(h.closed)+'</b></div><div><span>Open (&gt;70%)</span><b>'+money(h.hot)+'</b></div><div><span>Goal</span><b>'+(goal?money(goal):'--')+'</b><button class="ib" data-act="goal" title="Edit goal">'+PEN+'</button></div></div>'+chart(h,goal)+'</div></section>'+
  '<section class="card"><div class="ch">'+ico('opp')+'<h2>Key Deals - Recent Opportunities</h2></div>'+
@@ -60,15 +63,15 @@ function pList(k,q){setTab(k==='search'?'':k);return api('/leads'+(q?'?q='+encod
  var rows=k==='leads'?all.filter(function(r){return !isOpp(r)}):k==='opps'?all.filter(isOpp):all,kb=k==='opps'&&localStorage.fpwView==='kanban';
  var obj=k==='leads'?'Leads':k==='opps'?'Opportunities':'Search Results',ttl=k==='leads'?'All Open Leads':k==='opps'?'All Opportunities':'"'+e(q)+'"',ic=k==='leads'?'lead':k==='opps'?'opp':'rec';
  document.title=obj+' | FizurPro CRM';
- app.innerHTML='<div class="ph"><div class="phr">'+ico(ic,'lg')+'<div class="pht"><span class="muted">'+obj+'</span><h1>'+ttl+(k==='search'?'':'<i></i>')+'</h1></div><div class="sp"></div>'+(k==='search'?'':'<div class="bgp"><button class="btn" data-act="new">New</button></div>')+'</div>'+
+ app.innerHTML='<div class="ph"><div class="phr">'+ico(ic,'lg')+'<div class="pht"><span class="muted">'+obj+'</span><h1>'+ttl+(k==='search'?'':'<i></i>')+'</h1></div>'+(k==='search'?'':'<button class="cbn" title="Pin list">📌</button>')+'<div class="sp"></div>'+(k==='search'?'':'<div class="bgp"><button class="btn" data-act="new">New</button></div>')+'</div>'+
  '<div class="phr meta"><span class="muted" id="cnt"></span><div class="sp"></div><input class="lf" id="lf" type="search" placeholder="Search this list...">'+
  (k==='opps'?'<div class="bgp"><button class="btn'+(kb?'':' on')+'" data-view="table" title="Table">☰</button><button class="btn'+(kb?' on':'')+'" data-view="kanban" title="Kanban">▥</button></div>':'')+
- '<button class="btn" data-act="refresh" title="Refresh">↻</button></div></div><div class="lv" id="lv"></div>';
+ '<button class="cbn" data-act="refresh" title="Refresh">↻</button></div></div><div class="lv" id="lv"></div>';
  var draw=function(){var f=sh('lf').value.toLowerCase(),rs=rows.filter(function(r){return !f||(r.name+' '+r.company+' '+r.email).toLowerCase().indexOf(f)>=0});
-  sh('cnt').textContent=rs.length+' item'+(rs.length===1?'':'s')+' · Sorted by Last Modified Date · Updated a few seconds ago';
+  sh('cnt').textContent=rs.length+' item'+(rs.length===1?'':'s')+' • Sorted by Last Modified Date • Updated a few seconds ago';
   sh('lv').innerHTML=kb?board(rs):table(k,rs);if(kb)dnd()};
  sh('lf').oninput=draw;draw()})}
-function table(k,rs){if(!rs.length)return '<div class="nod">No items to display.</div>';
+function table(k,rs){if(!rs.length)return k==='leads'?ill('lead','Focus on the right leads','Add your leads here and work the ones that matter most.',['new','Add a Lead']):k==='opps'?ill('opp','Opportunities are knocking','Track deals from first call to closed won.',['newopp','Add an Opportunity']):'<div class="nod">No items to display.</div>';
  var cols=k==='leads'?[['Name',function(r){return '<a href="#r/'+r.id+'">'+e(r.name)+'</a>'}],['Company',function(r){return e(r.company)}],['Email',function(r){return r.email?'<a href="mailto:'+e(r.email)+'">'+e(r.email)+'</a>':''}],['Phone',function(r){return e(r.phone)}],['Lead Status',function(r){return e(S[r.stage])}],['Lead Source',function(r){return e(r.source)}]]:
  k==='opps'?[['Opportunity Name',function(r){return '<a href="#r/'+r.id+'">'+e(r.name)+'</a>'}],['Account Name',function(r){return e(r.company)}],['Amount',function(r){return money(r.amount)}],['Close Date',function(r){return day(r.close_date)}],['Stage',function(r){return e(S[r.stage])}]]:
  [['Name',function(r){return '<a href="#r/'+r.id+'">'+e(r.name)+'</a>'}],['Type',lbl],['Account Name',function(r){return e(r.company)}],['Stage / Status',function(r){return e(S[r.stage])}]];
@@ -153,15 +156,16 @@ function settings(){closeMenus();var w=ws||{},cs=['USD','EUR','GBP','BDT','INR',
 function err(x){toast(x.message,1)}
 
 /* ----- Events ----- */
-document.addEventListener('click',function(ev){var t=ev.target.closest('[data-act],[data-rowmenu],[data-taskmenu],[data-view],[data-pop]');if(!t||!t.closest('#app,.pop')){closeMenus();return}
+document.addEventListener('click',function(ev){var t=ev.target.closest('[data-act],[data-rowmenu],[data-taskmenu],[data-view],[data-pop],[data-sg]');if(!t||!t.closest('#app,.pop')){closeMenus();return}
  if(t.hasAttribute('data-pop')){var a=t.getAttribute('data-pop'),id=t.getAttribute('data-id');closeMenus();
   if(a==='edit')leadForm(cache[id]);else if(a==='del')delModal(cache[id]);else if(a==='deltask')api('/tasks/'+id,{method:'DELETE'}).then(function(){toast('Task was deleted.');route()}).catch(err);return}
  if(t.hasAttribute('data-rowmenu')||t.hasAttribute('data-taskmenu')){ev.stopPropagation();closeMenus();var tk=t.hasAttribute('data-taskmenu'),rid=t.getAttribute(tk?'data-taskmenu':'data-rowmenu'),r=t.getBoundingClientRect(),p=document.createElement('div');p.className='pop';
   p.innerHTML=tk?'<button data-pop="deltask" data-id="'+rid+'">Delete</button>':'<button data-pop="edit" data-id="'+rid+'">Edit</button><button data-pop="del" data-id="'+rid+'">Delete</button>';
   p.style.top=(r.bottom+window.scrollY+2)+'px';p.style.left=(r.right+window.scrollX-120)+'px';document.body.appendChild(p);return}
  if(t.hasAttribute('data-view')){localStorage.fpwView=t.getAttribute('data-view');route();return}
+ if(t.hasAttribute('data-sg')){var g=JSON.parse(localStorage.fpwSg||'[]');g.push(t.getAttribute('data-sg'));localStorage.fpwSg=JSON.stringify(g);t.closest('.sg').remove();return}
  var act=t.getAttribute('data-act');
- if(act==='new')leadForm({stage:curKind==='opps'?'qualified':'new'});else if(act==='goal')settings();else if(act==='newtask')taskModal();else if(act==='refresh')route();
+ if(act==='new')leadForm({stage:curKind==='opps'?'qualified':'new'});else if(act==='newopp')leadForm({stage:'qualified'});else if(act==='goal')settings();else if(act==='newtask')taskModal();else if(act==='refresh')route();
  else if(act==='edit')leadForm(curRec);else if(act==='del')delModal(curRec);else if(act==='convert')convertModal(curRec)});
 document.addEventListener('change',function(ev){var c=ev.target;if(!c.hasAttribute||!c.hasAttribute('data-task'))return;api('/tasks/'+c.getAttribute('data-task'),{method:'POST',body:{done:c.checked}}).then(function(){toast(c.checked?'Task marked complete.':'Task reopened.');route()}).catch(err)});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape'){md.innerHTML='';closeMenus()}});
@@ -173,3 +177,5 @@ function route(){closeMenus();var h=location.hash.replace(/^#/,'')||'home',m,p;
 window.addEventListener('hashchange',route);
 api('/home').then(function(h){ws=h.workspace;route()}).catch(function(){app.innerHTML='<div class="card"><div class="empty"><b>No workspace on this account</b>This log-in doesn\'t have a CRM workspace. <a href="'+e(C.home)+'get-started/">Get started free</a> to create one.</div></div>'});
 })();
+
+document.addEventListener('input',function(ev){var k=ev.target.getAttribute&&ev.target.getAttribute('data-cs');if(!k)return;var f=ev.target.value.toLowerCase();[].forEach.call(document.querySelectorAll('[data-csl="'+k+'"] li'),function(li){li.hidden=f&&li.getAttribute('data-n').indexOf(f)<0})});
