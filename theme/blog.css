@@ -44,7 +44,7 @@ html[data-theme=light] .rel-h{color:#032d60}
 .nl-star.s3{top:52%;right:5%;width:110px;animation-delay:-1s}
 .nl-star.s4{top:74%;right:10%;width:72px;transform:rotate(14deg);animation-delay:-3s}
 @keyframes nlFloat{to{translate:0 -10px;rotate:8deg}}
-@media(max-width:700px){.nl-star.s1,.nl-star.s3{width:64px}.nl-star.s2,.nl-star.s4{width:38px}.nl-star.s1{top:5%;left:4%}.nl-star.s3{top:auto;bottom:6%}.nl-form button{width:100%}}
+@media(max-width:700px){.nl-star{opacity:.85}.nl-star.s1{width:40px;top:14px;left:12px}.nl-star.s3{width:44px;top:auto;bottom:12px;right:12px}.nl-star.s2,.nl-star.s4{display:none}.nl-form button{width:100%}}
 @media(prefers-reduced-motion:reduce){.nl-star{animation:none}}
 
 /* Pop-up */
