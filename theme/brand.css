@@ -99,12 +99,18 @@ html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=l
 .mm-foot .btn-nav{display:flex;justify-content:center;width:100%}
 .mobile-menu{background:#05080d}html[data-theme=light] .mobile-menu{background:#fff}
 /* Phone menu, centred: no arrows, each list sits in the middle of the screen. */
-.mm-panel{position:relative;justify-content:center;align-items:center;text-align:center;padding:80px 26px 40px}
+.mm-panel{position:relative;justify-content:flex-start;align-items:center;text-align:center;padding:84px 26px 110px}
 .mm-top{position:absolute;top:14px;left:26px;margin:0}
 .mm-ar{display:none}
 .mm-row{justify-content:center;text-align:center;width:auto;padding:14px 0;font-size:21px}
 .mm-head{width:100%;max-width:340px;margin-bottom:18px}
-.mm-foot{margin-top:30px;padding-top:0;width:100%;max-width:260px}
+.mm-foot{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin-top:28px;padding-top:0;width:100%;max-width:280px}
+/* Phone menu: buttons keep their full height, Log in sits under them, and the Ask button hides while the menu is open. */
+.mm-foot .btn-nav{margin:0;min-height:48px;align-items:center}
+.mm-foot .mm-sign{margin-top:6px;align-self:center}
+body:has(#mm.open) #fzai-btn{display:none}
+body:has(#mm.open){overflow:hidden}
+@media (max-height:640px){.mm-panel{padding-top:72px}.mm-row{padding:10px 0}}
 /* Client cards: logo on top, company name under it, then the business category. */
 .clients .cl-card{position:relative;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:14px;min-width:240px;width:240px;padding:20px 18px 22px}
 .clients .cl-card>span:not(.cl-logo){display:block}
