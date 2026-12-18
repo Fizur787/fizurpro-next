@@ -9,10 +9,12 @@ export const metadata: Metadata = pageMeta("insights");
 
 export default async function Insights() {
   const posts = await getPosts();
-  const body = html("insights").replace(
-    /(<div class="in-grid2" id="insGrid"[^>]*>)[\s\S]*?(<\/div>\s*(?:<div class="ins-more|<\/div>\s*<\/section>))/,
-    (_m, a, b) => `${a.replace('class="in-grid2"', 'class="ac-grid inview"')}${posts.slice(0, 12).map(articleCard).join("")}${b}`,
-  ).replace(/(id="insMore"[^>]*>[^<]*<\/button>\s*<\/div>\s*<\/section>)/, `$1${subscribeBand()}`);
+  const body = html("insights")
+    .replace(
+      /(<div class="in-grid2" id="insGrid"[^>]*>)[\s\S]*?(<\/div>\s*<button class="c-btn ins-more)/,
+      (_m, a, b) => `${a.replace('class="in-grid2"', 'class="ac-grid inview"')}${posts.slice(0, 12).map(articleCard).join("")}${b}`,
+    )
+    .replace(/(id="insMore"[^>]*>[^<]*<\/button>\s*<\/div>\s*<\/section>)/, `$1${subscribeBand()}`);
   return (
     <>
       <Shell active="insights" body={body} ld={pageLd("insights")} />
