@@ -622,3 +622,6 @@ if ( is_readable( __DIR__ . '/fizurpro-crm-monitor.php' ) ) { require_once __DIR
 
 /* ---------- Homepage CRM video setting + REST ---------- */
 if ( is_readable( __DIR__ . '/fizurpro-home-video.php' ) ) { require_once __DIR__ . '/fizurpro-home-video.php'; }
+
+/* ---------- Team CRM at /crm/: one log-in (/account/) and the workspace look ---------- */
+if ( is_readable( __DIR__ . '/fizurpro-crm-unify.php' ) ) { require_once __DIR__ . '/fizurpro-crm-unify.php'; }
