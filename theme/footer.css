@@ -37,3 +37,4 @@ html[data-theme=light] .ff-soc a:hover{color:#4f46e5;background:rgba(79,70,229,.
 html[data-theme=light] .ff-dot{background:#c5c6c9}
 .ff-in{position:relative;z-index:1}
 html[data-theme=light] .site-foot.ff::after{display:none}
+.ff-logo span{margin-left:-7px}
