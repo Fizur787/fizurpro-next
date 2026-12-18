@@ -1,0 +1,129 @@
+// Homepage FizurPro CRM section: a tabbed tour that moves through the parts of
+// the CRM on its own (pause, previous and next buttons; stops when someone picks
+// a tab or plays the video). The first tab plays the YouTube video set in
+// wp-admin (Settings > Homepage CRM video): a poster first, the player on click.
+(function () {
+  var root = document.getElementById('crm');
+  if (!root) return;
+  var tabs = [].slice.call(root.querySelectorAll('[role=tab]'));
+  var pause = root.querySelector('.fcrm-pause');
+  var STEP = 7000, cur = 0, timer = null, stopped = false, seen = false;
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var dets = [].slice.call(root.querySelectorAll('.fcrm-det'));
+  function closeDet() {
+    dets.forEach(function (d) {
+      d.setAttribute('aria-expanded', 'false');
+      var c = document.getElementById(d.getAttribute('aria-controls'));
+      if (c) c.hidden = true;
+    });
+  }
+  function show(i, focus) {
+    cur = (i + tabs.length) % tabs.length;
+    closeDet();
+    tabs.forEach(function (t, j) {
+      var on = j === cur, p = document.getElementById(t.getAttribute('aria-controls'));
+      t.classList.toggle('is-on', on);
+      t.classList.remove('is-run');
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      if (p) { p.hidden = !on; p.classList.toggle('is-on', on); }
+    });
+    var t = tabs[cur];
+    if (focus) t.focus();
+    var bar = t.parentNode;
+    bar.scrollTo && bar.scrollTo({ left: t.offsetLeft - bar.offsetWidth / 2 + t.offsetWidth / 2, behavior: still ? 'auto' : 'smooth' });
+    run();
+  }
+  dets.forEach(function (d) {
+    d.addEventListener('click', function () {
+      var open = d.getAttribute('aria-expanded') !== 'true';
+      closeDet();
+      if (open) {
+        stop();
+        d.setAttribute('aria-expanded', 'true');
+        var c = document.getElementById(d.getAttribute('aria-controls'));
+        if (c) c.hidden = false;
+      }
+    });
+  });
+  function run() {
+    clearTimeout(timer);
+    if (stopped || still || !seen) return;
+    var t = tabs[cur];
+    t.style.setProperty('--t', STEP + 'ms');
+    void t.offsetWidth;
+    t.classList.add('is-run');
+    timer = setTimeout(function () { show(cur + 1); }, STEP);
+  }
+  function stop() {
+    stopped = true;
+    clearTimeout(timer);
+    tabs.forEach(function (t) { t.classList.remove('is-run'); });
+    if (pause) { pause.setAttribute('aria-pressed', 'true'); pause.setAttribute('aria-label', 'Play the tour'); }
+  }
+
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { stop(); show(i); });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key, n = k === 'ArrowRight' ? 1 : k === 'ArrowLeft' ? -1 : 0;
+      if (k === 'Home') n = -cur; else if (k === 'End') n = tabs.length - 1 - cur;
+      if (!n) return;
+      e.preventDefault(); stop(); show(cur + n, true);
+    });
+  });
+  [].forEach.call(root.querySelectorAll('[data-go]'), function (b) {
+    b.addEventListener('click', function () { stop(); show(cur + Number(b.getAttribute('data-go'))); });
+  });
+  if (pause) {
+    if (still) pause.hidden = true;
+    pause.addEventListener('click', function () {
+      if (stopped) {
+        stopped = false;
+        pause.setAttribute('aria-pressed', 'false');
+        pause.setAttribute('aria-label', 'Pause the tour');
+        run();
+      } else stop();
+    });
+  }
+  // Run the tour only while the section is on screen.
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      seen = es[0].isIntersecting;
+      if (seen) run(); else clearTimeout(timer);
+    }, { threshold: 0.35 }).observe(root.querySelector('.fcrm-stage'));
+  } else { seen = true; run(); }
+
+  // Video
+  var box = document.getElementById('fcrm-v');
+  if (!box) return;
+  var api = box.getAttribute('data-api') + '?t=' + Math.floor(Date.now() / 60000);
+  fetch(api, { headers: { Accept: 'application/json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      var id = d && /^[A-Za-z0-9_-]{11}$/.test(d.id || '') ? d.id : '';
+      if (!id) return;
+      var title = (d.title || 'FizurPro CRM walkthrough').slice(0, 120);
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'fcrm-play';
+      b.setAttribute('aria-label', 'Play video: ' + title);
+      b.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + id + '/hqdefault.jpg)';
+      b.innerHTML = '<span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
+      b.addEventListener('click', function () {
+        stop();
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+        f.title = title;
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        box.replaceChild(f, b);
+      });
+      box.appendChild(b);
+      box.classList.add('has-v');
+      var cap = document.getElementById('fcrm-cap');
+      if (cap && d.title) cap.textContent = d.title;
+    })
+    .catch(function () {});
+})();
