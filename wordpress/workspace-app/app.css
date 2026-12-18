@@ -247,3 +247,16 @@ input,select,textarea{font-size:16px}
 .cols{width:100%;height:auto;max-height:180px}.cols .cv{font-size:11px;font-weight:600;fill:#181818}.cols .cx{font-size:9px;fill:#444}
 @media(max-width:1100px){.grid3{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}}
+/* Old CRM figures */
+.kpis.k6{grid-template-columns:repeat(6,1fr)}
+.gw{margin:0 0 12px}.gw .ch{flex-wrap:wrap}
+.seg{margin-left:auto;display:inline-flex;border:1px solid #c9c9c9;border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;color:#181818}.seg button+button{border-left:1px solid #c9c9c9}
+.seg button.on{background:#0176d3;color:#fff}
+.gts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 10px}
+.gt{border:1px solid #e5e5e5;border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;gap:2px}
+.gt span{font-size:13px;color:#444;display:flex;align-items:center;gap:6px}.gt span i{width:10px;height:10px;border-radius:2px}
+.gt b{font-size:24px;font-weight:600;color:#032d60}.gt small{font-size:12px;color:#666}
+.gw .cols{max-height:220px}
+@media(max-width:1100px){.kpis.k6{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.kpis.k6{grid-template-columns:1fr 1fr}}
