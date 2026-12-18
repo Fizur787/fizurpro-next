@@ -180,3 +180,9 @@ html[data-theme=light] .lib-card{background:#fff;border-color:rgba(0,0,0,.08)}
 html[data-theme=light] .lib-kind{color:#0a8a55}
 html[data-theme=light] .lib-dl{border-color:rgba(0,0,0,.2)}
 html[data-theme=light] .lib-msg{color:#c0392b}
+/* light mode: the closing call-to-action band stays dark, so keep its text and outline button light */
+html[data-theme=light] .cta{color:#fff;background:#000}
+html[data-theme=light] .cta h2{color:#fff}
+html[data-theme=light] .cta p{color:rgba(255,255,255,.75)}
+html[data-theme=light] .cta .cb.glass{color:#fff;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08)}
+html[data-theme=light] .cta .cb.glass:hover{background:rgba(255,255,255,.16)}
