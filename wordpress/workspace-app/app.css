@@ -162,3 +162,4 @@ main{padding:20px 16px}
 .wel{display:grid;grid-template-columns:minmax(220px,1.1fr) repeat(3,minmax(0,1fr))}.sgs{display:contents}
 .welh h2{font-size:28px;font-weight:400;color:#03234d}.wel .sg{min-height:170px}.wel .sg .hat .ico{background:none}
 @media(max-width:900px){.wel{grid-template-columns:1fr}}
+.gh .logo img{display:block;width:36px;height:36px}
