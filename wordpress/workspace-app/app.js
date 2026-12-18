@@ -46,7 +46,7 @@ function pHome(){setTab('home');return api('/home').then(function(h){ws=h.worksp
 function chart(h,goal){var W=680,H=230,L=60,R=16,T=12,B=26,qs=new Date(h.qs+'T00:00:00'),qe=new Date(h.qe+'T23:59:59'),now=new Date(),span=qe-qs;
  function x(d){return L+(W-L-R)*Math.min(1,Math.max(0,(d-qs)/span))}
  var cum=0,pts=[[x(qs),0]];h.wonlist.forEach(function(w){var d=new Date(w.close_date+'T12:00:00');pts.push([x(d),cum]);cum+=+w.amount;pts.push([x(d),cum])});pts.push([x(now),cum]);
- var top=Math.max(goal,cum+(+h.hot),1)*1.1,p=Math.pow(10,Math.floor(Math.log10(top))),max=Math.ceil(top/p)*p;
+ var top=Math.max(goal,cum+(+h.hot),1)*1.1,p=Math.pow(10,Math.floor(Math.log10(top))),max=Math.ceil(top/(p/4))*(p/4);
  function y(v){return T+(H-T-B)*(1-v/max)}
  var g='';for(var i=0;i<=4;i++){var v=max*i/4;g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#e5e5e5"/><text x="'+(L-8)+'" y="'+(y(v)+4)+'" text-anchor="end">'+money(v,1)+'</text>'}
  for(var m=0;m<3;m++){var d=new Date(qs.getFullYear(),qs.getMonth()+m,1);g+='<text x="'+x(d)+'" y="'+(H-6)+'" text-anchor="'+(m?'middle':'start')+'">'+d.toLocaleDateString(undefined,{month:'short'})+'</text>'}
@@ -95,7 +95,7 @@ function pRecord(id){return api('/leads/'+id).then(function(l){cache[l.id]=l;cur
  var steps=opp?[['qualified','Qualification'],['proposal','Proposal'],['closed',l.stage==='won'?'Closed Won':l.stage==='lost'?'Closed Lost':'Closed']]:[['new','New'],['contacted','Working'],['conv','Converted']];
  var ci=opp?(l.stage==='qualified'?0:l.stage==='proposal'?1:2):(l.stage==='new'?0:1),fin=opp&&ci===2;
  var hf=opp?[['Account Name',e(l.company)],['Close Date',day(l.close_date)],['Amount',money(l.amount)],['Stage',e(S[l.stage])]]:[['Company',e(l.company)],['Email',l.email?'<a href="mailto:'+e(l.email)+'">'+e(l.email)+'</a>':''],['Phone',e(l.phone)],['Lead Status',e(S[l.stage])]];
- var fld=function(a,b){return '<div class="fd"><span>'+a+'</span><div><span>'+(b||'&nbsp;')+'</span><button class="ib" data-act="edit" title="Edit '+a+'">'+PEN+'</button></div></div>'};
+ var fld=function(a,b,ro){return '<div class="fd"><span>'+a+'</span><div><span>'+(b||'&nbsp;')+'</span>'+(ro?'':'<button class="ib" data-act="edit" title="Edit '+a+'">'+PEN+'</button>')+'</div></div>'};
  var open=l.tasks.filter(function(t){return !+t.done}),past=l.tasks.filter(function(t){return +t.done}).map(function(t){return {k:'task',t:t,d:t.due_date||t.created_at}}).concat(l.notes.map(function(n){return {k:/^Call: /.test(n.body)?'call':'note',n:n,d:n.created_at}})).sort(function(a,b){return String(b.d).localeCompare(String(a.d))});
  app.innerHTML='<div class="card hl"><div class="phr">'+ico(kind(l),'lg')+'<div class="pht"><span class="muted">'+L+'</span><h1>'+e(l.name)+'</h1></div><div class="sp"></div><div class="bgp">'+(opp?'':'<button class="btn" data-act="convert">Convert</button>')+'<button class="btn" data-act="edit">Edit</button><button class="btn" data-act="del">Delete</button></div></div>'+
  '<div class="hf">'+hf.map(function(f){return '<div><span>'+f[0]+'</span><div>'+(f[1]||'&nbsp;')+'</div></div>'}).join('')+'</div></div>'+
@@ -103,7 +103,7 @@ function pRecord(id){return api('/leads/'+id).then(function(l){cache[l.id]=l;cur
  '<button class="btn brand" id="mark"'+(fin?' disabled':'')+'>'+CHK+(fin?'Closed':'Mark '+(opp?'Stage':'Status')+' as Complete')+'</button></div>'+
  '<div class="rp"><div><section class="card"><div class="tb"><button class="on" data-tab="det">Details</button><button data-tab="rel">Related</button></div>'+
  '<div class="tp" id="t-det"><h3 class="sh">'+L+' Information</h3><div class="fg">'+fld(opp?'Opportunity Name':'Name',e(l.name))+fld(opp?'Account Name':'Company',e(l.company))+fld('Email',l.email?'<a href="mailto:'+e(l.email)+'">'+e(l.email)+'</a>':'')+fld('Phone',e(l.phone))+fld('Amount',money(l.amount))+fld('Close Date',day(l.close_date))+fld(opp?'Stage':'Lead Status',e(S[l.stage]))+fld('Lead Source',e(l.source))+'</div>'+
- '<h3 class="sh" style="margin-top:16px">System Information</h3><div class="fg">'+fld('Created',day(l.created_at))+fld('Last Modified',day(l.updated_at))+'</div></div>'+
+ '<h3 class="sh" style="margin-top:16px">System Information</h3><div class="fg">'+fld('Created',day(l.created_at),1)+fld('Last Modified',day(l.updated_at),1)+'</div></div>'+
  '<div class="tp" id="t-rel" hidden><div class="rl"><div class="ch">'+ico('task','sm')+'<h2>Open Activities ('+open.length+')</h2></div><div class="cb">'+(open.length?'<ul class="lst">'+open.map(taskLi).join('')+'</ul>':'<div class="empty">No open activities.</div>')+'</div></div>'+
  '<div class="rl"><div class="ch">'+ico('note','sm')+'<h2>Notes ('+l.notes.length+')</h2></div><div class="cb">'+(l.notes.length?'<ul class="lst">'+l.notes.map(function(n){return '<li><div class="grow"><div style="white-space:pre-wrap">'+e(n.body)+'</div><div class="muted">'+day(n.created_at)+'</div></div></li>'}).join('')+'</ul>':'<div class="empty">No notes.</div>')+'</div></div></div></section></div>'+
  '<div><section class="card"><div class="ch"><h2>Activity</h2></div><div class="tb" style="margin-bottom:12px"><button class="on" data-comp="task">New Task</button><button data-comp="call">Log a Call</button><button data-comp="note">New Note</button></div><div class="cb"><form class="comp" id="comp"></form>'+
