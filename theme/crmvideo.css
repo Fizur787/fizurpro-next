@@ -26,7 +26,7 @@ html[data-theme=light] .fcrm-head p{color:#475569}
 .fcrm-bar{display:flex;align-items:center;gap:6px;padding:9px 14px;background:#e0e7ff;font:600 12px Sora,sans-serif;color:#4338ca}
 .fcrm-bar i{width:9px;height:9px;border-radius:50%;background:#a5b4fc}
 .fcrm-bar span{margin-left:8px}
-.fcrm-dash{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:14px;height:calc(100% - 34px);box-sizing:border-box}
+.fcrm-dash{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto 1fr;gap:10px;padding:14px;height:calc(100% - 34px);box-sizing:border-box}
 .fcrm-kpi{padding:10px;border-radius:10px;background:#fff;box-shadow:0 2px 8px rgba(79,70,229,.1)}
 .fcrm-kpi b{display:block;font-size:11px;color:#6366f1}
 .fcrm-kpi em{font:700 clamp(14px,1.8vw,22px) Sora,sans-serif;font-style:normal}
