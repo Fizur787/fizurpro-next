@@ -1,7 +1,8 @@
 // Homepage FizurPro CRM section: a tabbed tour that moves through the parts of
 // the CRM on its own (pause, previous and next buttons; stops when someone picks
 // a tab or plays the video). The first tab plays the YouTube video set in
-// wp-admin (Settings > Homepage CRM video): a poster first, the player on click.
+// wp-admin (Settings > Homepage CRM video): it starts muted on its own when the
+// section comes on screen, and keeps playing while the page scrolls.
 (function () {
   var root = document.getElementById('crm');
   if (!root) return;
@@ -110,18 +111,35 @@
       b.setAttribute('aria-label', 'Play video: ' + title);
       b.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + id + '/hqdefault.jpg)';
       b.innerHTML = '<span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
-      b.addEventListener('click', function () {
+      // Builds the player. auto: started by the page, so it is muted (browsers
+      // only allow muted autoplay) and loops; the viewer can unmute in the player.
+      function mount(auto) {
+        if (!b.parentNode) return;
         stop();
+        if (cur !== 0) show(0);
         var f = document.createElement('iframe');
-        f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+        f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' +
+          (auto ? '&mute=1&loop=1&playlist=' + id : '');
         f.title = title;
         f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         f.allowFullscreen = true;
         f.referrerPolicy = 'strict-origin-when-cross-origin';
         box.replaceChild(f, b);
-      });
+      }
+      b.addEventListener('click', function () { mount(false); });
       box.appendChild(b);
       box.classList.add('has-v');
+      // Start the video by itself the first time the section comes on screen,
+      // and leave it running while the page scrolls.
+      if (!still) {
+        if (seen) mount(true);
+        else if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (es) {
+            if (es[0].isIntersecting) { io.disconnect(); mount(true); }
+          }, { threshold: 0.35 });
+          io.observe(box);
+        } else mount(true);
+      }
       var cap = document.getElementById('fcrm-cap');
       if (cap && d.title) cap.textContent = d.title;
     })
