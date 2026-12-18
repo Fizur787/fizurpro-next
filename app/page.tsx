@@ -5,6 +5,7 @@ import { getPosts } from "@/lib/wp";
 import { cardHtml } from "@/lib/cards";
 import { stackHtml } from "@/lib/stack";
 import { processHtml } from "@/lib/process";
+import { crmVideoHtml } from "@/lib/crmvideo";
 
 export const metadata: Metadata = pageMeta("home");
 
@@ -14,7 +15,7 @@ export default async function Home() {
     /(<div class="in-grid2" id="posts-x">)[\s\S]*?(<\/div>\s*<\/div>\s*<\/section>)/,
     (_m, a, b) => `${a}${posts.map(cardHtml).join("")}${b}`,
   );
-  const withStack = body.replace('<section class="benefits wrap" id="why">', `${stackHtml()}\n<section class="benefits wrap" id="why">`);
+  const withStack = body.replace('<section class="benefits wrap" id="why">', `${stackHtml()}\n${crmVideoHtml()}\n<section class="benefits wrap" id="why">`);
   // Swap the old Structured Delivery heading and pillars for the animated heading + player
   const PILLARS = '<div class="pillars"><div class="p-desk" id="pdesk"></div><div class="p-mob" id="pmob"></div></div>';
   const ha = withStack.indexOf('<div class="p-head" data-fade>');
