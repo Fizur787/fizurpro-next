@@ -11,11 +11,11 @@
       e.preventDefault();
       var em=form.email.value.trim();
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){msg.className='nl-msg err';msg.textContent='Please enter a valid email address.';form.email.focus();return}
-      btn.disabled=true;msg.className='nl-msg';msg.textContent='Signing you up...';
+      btn.disabled=true;msg.className='nl-msg';msg.textContent='Subscribing you...';
       fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,website:form.website.value,page:location.pathname})})
         .then(function(r){return r.json().catch(function(){return {}})})
         .then(function(j){
-          if(j&&j.ok){set({done:1});card.classList.add('done');msg.textContent="You're in. Watch your inbox for the next FizurPro insight.";
+          if(j&&j.ok){set({done:1});card.classList.add('done');msg.textContent="You're subscribed. Watch your inbox for the next FizurPro insight.";
             if(window.gtag)gtag('event','sign_up',{method:'newsletter'});if(window.fbq)fbq('track','Lead');}
           else{msg.className='nl-msg err';msg.textContent=(j&&j.error)||'Something went wrong. Please try again.'}
         })
@@ -30,7 +30,7 @@
   var st=get();
   if(st.done||(st.dismissed&&Date.now()-st.dismissed<14*864e5))return;
   var band=document.querySelector('.nl-band .nl-card');if(!band)return;
-  var pop=document.createElement('div');pop.className='nl-pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-modal','true');pop.setAttribute('aria-label','Newsletter sign-up');
+  var pop=document.createElement('div');pop.className='nl-pop';pop.setAttribute('role','dialog');pop.setAttribute('aria-modal','true');pop.setAttribute('aria-label','Subscribe to the newsletter');
   pop.innerHTML='<button class="nl-x" type="button" aria-label="Close">Close</button>';
   var c=band.cloneNode(true);c.classList.remove('nl-inline','done');c.querySelector('.nl-msg').textContent='';
   pop.appendChild(c);document.body.appendChild(pop);bind(c.querySelector('.nl-form'));
