@@ -98,7 +98,7 @@ html[data-theme="night"] .nav a:hover{background:var(--fld)}
 html[data-theme="night"] .btn{color:var(--tx)}html[data-theme="night"] .btn:hover{background:var(--fld)}
 .card,.stat,.col,.authbox,.kpis>div,.tip{border-radius:4px}
 .card{padding:16px;margin-bottom:12px}
-.stats{gap:12px;margin-bottom:12px}.stat{padding:14px 16px;box-shadow:var(--sh)}.stat small{font:400 .78rem/1.4 inherit;letter-spacing:0;text-transform:none;color:var(--mut)}.stat b{font-size:1.6rem;font-weight:700;letter-spacing:0}
+.stats{gap:12px;margin-bottom:12px}.stat{padding:14px 16px;box-shadow:var(--sh)}.stat small{font-family:inherit;font-size:.78rem;font-weight:400;line-height:1.4;letter-spacing:0;text-transform:none;color:var(--mut)}.stat b{font-size:1.6rem;font-weight:700;letter-spacing:0}
 a.stat:hover{transform:none}
 .cols{gap:12px}
 .rt th{font:600 .76rem/1.4 inherit;letter-spacing:0;text-transform:none;padding:8px 12px;background:#fafaf9;color:#444}
@@ -122,7 +122,7 @@ input,select,textarea{min-height:36px;padding:6px 12px;border-radius:4px;font-si
 .nav a{border-bottom:0;margin:0;padding:6px 2px;color:var(--mut)}.nav a:hover{background:none}
 .nav svg{width:24px;height:24px}.nav a.on{background:#eef4ff;color:#0250d9}
 html[data-theme="night"] .nav a.on{background:var(--fld);color:var(--ac)}
-.top{padding:12px}.top .btn.pri{width:100%}.top>div:first-child{width:100%}
+.top{padding:12px}.top .btn.pri{width:100%}.top .acts{display:flex;gap:8px;width:100%}.top .acts .btn{flex:1;width:auto;text-align:center}.top>div:first-child{width:100%}
 .card{border-radius:4px;padding:14px}.stats{gap:8px}.stat b{font-size:1.35rem}
 input,select,textarea{font-size:16px}
 }
