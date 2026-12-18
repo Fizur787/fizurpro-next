@@ -87,7 +87,7 @@
     {l:'Design',i:['workflow map','data flow','integrations','approvals'],x:22.4,y:9.08},
     {l:'Build',i:['n8n workflows','AI agents','testing','QA'],x:41.2,y:11.16},
     {l:'Launch',i:['handover','docs','training','support'],x:61.1,y:13.24}];
-  var D=document.getElementById('pdesk'),M=document.getElementById('pmob');
+  var D=document.getElementById('pdesk'),M=document.getElementById('pmob');if(!D||!M)return;
   P.forEach(function(p,n){
     var items=p.i.map(function(t){return '<div>'+t+'</div>'}).join('');
     D.insertAdjacentHTML('beforeend','<div class="pl" style="left:'+p.x+'vw;bottom:'+p.y+'vw"><div class="p-chip"><span class="p-dot"></span>'+p.l+'</div><div class="p-stem"><div class="p-items">'+items+'</div><div class="p-line"></div></div></div>');
