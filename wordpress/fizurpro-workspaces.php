@@ -578,7 +578,7 @@ function fpw_render() {
 		'stages' => FPW_STAGES,
 		'name'   => $u->first_name ? $u->first_name : $u->display_name,
 		'email'  => $u->user_email,
-		'logout' => wp_logout_url( home_url( '/' ) ),
+		'logout' => html_entity_decode( wp_logout_url( home_url( '/account/' ) ) ), // raw & for JS; one click, no confirm page
 		'pass'   => wp_lostpassword_url(),
 		'home'   => home_url( '/' ),
 		'objs'   => fpw_objs(),
