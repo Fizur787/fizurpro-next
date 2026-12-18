@@ -33,9 +33,9 @@ export default function GetStarted() {
 </div>
 <div class="au-step" data-s="3" hidden>
 <div class="au-ok">&#10003;</div>
-<h1>You're on your way</h1>
-<p class="au-sub">Thanks, <span data-name></span>. We're setting up your free FizurPro CRM and will email <b data-email></b> within one business day.</p>
-<a class="au-btn" href="${BP}/">Back to fizurpro.com</a>
+<h1>Check your email</h1>
+<p class="au-sub">Thanks, <span data-name></span>. Your free FizurPro CRM is ready. We've sent a link to <b data-email></b> to set your password, then you can log in and open your workspace.</p>
+<a class="au-btn" href="${BP}/account/">Go to log in</a>
 </div>
 <p class="au-err" role="alert" hidden></p>
 <p class="au-note">Already have an account? <a href="${BP}/account/">Log in</a></p>

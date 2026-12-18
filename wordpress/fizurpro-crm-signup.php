@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: FizurPro CRM free sign-ups
- * Description: "Get started free" sign-up for the Next.js front end. Saves each sign-up as a lead in the FizurPro CRM (source "CRM free sign-up"). It does NOT create a WordPress account and gives no access to the CRM.
- * Version: 1.0.0
+ * Description: "Get started free" sign-up for the Next.js front end. Saves each sign-up as a lead in the FizurPro team CRM (source "CRM free sign-up") and, when the FizurPro CRM workspaces plugin is installed, creates the person's own separate CRM workspace and emails them a set-password link. It never gives access to the team CRM.
+ * Version: 1.1.0
  * Author: FizurPro
  *
  * Install as a must-use plugin: wp-content/mu-plugins/fizurpro-crm-signup.php
@@ -42,6 +42,21 @@ function fzcs_signup( WP_REST_Request $req ) {
 	if ( $hits >= 5 ) { return $out( array( 'ok' => false, 'error' => 'Too many sign-ups from this connection. Please try again later.' ), 429 ); }
 	set_transient( $key, $hits + 1, HOUR_IN_SECONDS );
 
+	fzcs_record_lead( $email, $name, $company, $phone, $team );
+	if ( function_exists( 'fpw_create_account' ) ) {
+		if ( email_exists( $email ) ) {
+			$u = get_user_by( 'email', $email );
+			if ( $u ) { retrieve_password( $u->user_login ); }
+		} else {
+			$uid = fpw_create_account( $email, $name, $company, $phone );
+			if ( is_wp_error( $uid ) ) { return $out( array( 'ok' => false, 'error' => 'We could not create your account. Please try again or email aipro@fizur.tech.' ), 500 ); }
+		}
+		return $out( array( 'ok' => true, 'account' => true ) );
+	}
+	return $out( array( 'ok' => true ) );
+}
+
+function fzcs_record_lead( $email, $name, $company, $phone, $team ) {
 	global $wpdb;
 	$leads = $wpdb->prefix . 'fizurpro_leads';
 	$acts  = $wpdb->prefix . 'fizurpro_activities';
@@ -49,7 +64,7 @@ function fzcs_signup( WP_REST_Request $req ) {
 	$note  = sprintf( 'Signed up for the free FizurPro CRM. Company: %s. Team size: %s.', $company, $team ? $team : 'not given' );
 	if ( $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $leads ) ) !== $leads ) {
 		wp_mail( get_option( 'admin_email' ), 'New FizurPro CRM sign-up', "Name: $name\nEmail: $email\nPhone: $phone\n$note" );
-		return $out( array( 'ok' => true ) );
+		return;
 	}
 	$has_acts = $wpdb->get_var( $wpdb->prepare( 'SHOW TABLES LIKE %s', $acts ) ) === $acts;
 	$existing = (int) $wpdb->get_var( $wpdb->prepare( "SELECT id FROM `$leads` WHERE email = %s ORDER BY id ASC LIMIT 1", $email ) ); // phpcs:ignore
@@ -57,7 +72,7 @@ function fzcs_signup( WP_REST_Request $req ) {
 		if ( $has_acts ) {
 			$wpdb->insert( $acts, array( 'lead_id' => $existing, 'user_id' => 0, 'activity_type' => 'enquiry', 'description' => $note, 'created_at' => $now ) );
 		}
-		return $out( array( 'ok' => true ) );
+		return;
 	}
 	$cols = $wpdb->get_col( "SHOW COLUMNS FROM `$leads`" ); // phpcs:ignore
 	$row  = array_intersect_key( array(
@@ -68,5 +83,4 @@ function fzcs_signup( WP_REST_Request $req ) {
 	if ( $wpdb->insert( $leads, $row ) && $has_acts ) {
 		$wpdb->insert( $acts, array( 'lead_id' => (int) $wpdb->insert_id, 'user_id' => 0, 'activity_type' => 'created', 'description' => 'Lead created from the Get started free sign-up.', 'created_at' => $now ) );
 	}
-	return $out( array( 'ok' => true ) );
 }
