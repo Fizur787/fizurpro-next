@@ -2,7 +2,8 @@
 // the CRM on its own (pause, previous and next buttons; stops when someone picks
 // a tab or plays the video). The first tab plays the YouTube video set in
 // wp-admin (Settings > Homepage CRM video): it starts muted on its own when the
-// section comes on screen, and keeps playing while the page scrolls.
+// section comes on screen, sound comes on at the visitor's first click or tap,
+// and when they scroll past it keeps playing in a small player in the corner.
 (function () {
   var root = document.getElementById('crm');
   if (!root) return;
@@ -118,13 +119,62 @@
         stop();
         if (cur !== 0) show(0);
         var f = document.createElement('iframe');
-        f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' +
+        f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin) +
           (auto ? '&mute=1&loop=1&playlist=' + id : '');
         f.title = title;
         f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         f.allowFullscreen = true;
         f.referrerPolicy = 'strict-origin-when-cross-origin';
         box.replaceChild(f, b);
+        frame = f;
+        f.addEventListener('load', function () { if (auto && !muted) { muted = true; unmute(); } });
+        if (auto) soundOnFirstTouch(); else muted = false;
+        dockWatch();
+      }
+      var frame = null, muted = true, closed = false;
+      function cmd(func, args) {
+        if (frame && frame.contentWindow) frame.contentWindow.postMessage(JSON.stringify({ event: 'command', func: func, args: args || [] }), '*');
+      }
+      // Browsers only let a video start with sound after the visitor clicks,
+      // taps or presses a key, so the sound comes on at their first one.
+      function unmute() {
+        if (!muted) return;
+        muted = false;
+        cmd('unMute'); cmd('setVolume', [100]); cmd('playVideo');
+        if (snd) snd.hidden = true;
+        ['pointerdown', 'keydown', 'touchend'].forEach(function (e) { document.removeEventListener(e, unmute, true); });
+      }
+      var snd = null;
+      function soundOnFirstTouch() {
+        snd = document.createElement('button');
+        snd.type = 'button';
+        snd.className = 'fcrm-snd';
+        snd.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 10v4h4l5 4V6L7 10H3zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Tap for sound';
+        snd.addEventListener('click', unmute);
+        box.appendChild(snd);
+        ['pointerdown', 'keydown', 'touchend'].forEach(function (e) { document.addEventListener(e, unmute, true); });
+      }
+      // When the visitor scrolls past, the player moves to a corner of the
+      // screen and keeps playing; it moves back when the section returns.
+      var pane = document.getElementById('fcrm-p-video');
+      function dock(on) {
+        box.classList.toggle('is-dock', on);
+        pane.classList.toggle('has-dock', on);
+        var st = root.querySelector('.fcrm-stage');
+        if (st) st.classList.toggle('dock-on', on);
+      }
+      function dockWatch() {
+        if (!pane || !('IntersectionObserver' in window)) return;
+        var x = document.createElement('button');
+        x.type = 'button';
+        x.className = 'fcrm-x';
+        x.setAttribute('aria-label', 'Close the small player');
+        x.innerHTML = '&times;';
+        x.addEventListener('click', function () { closed = true; cmd('pauseVideo'); dock(false); });
+        box.appendChild(x);
+        new IntersectionObserver(function (es) {
+          dock(!closed && !pane.hidden && !es[0].isIntersecting && es[0].boundingClientRect.top < 0);
+        }, { threshold: 0 }).observe(pane);
       }
       b.addEventListener('click', function () { mount(false); });
       box.appendChild(b);
