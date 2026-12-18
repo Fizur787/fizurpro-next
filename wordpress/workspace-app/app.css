@@ -221,5 +221,8 @@ main{padding:10px 8px}
 input,select,textarea{font-size:16px}
 .mdl{padding:0;place-items:end stretch}
 .mbox{width:100%;max-height:92vh;border-radius:18px 18px 0 0}
+.wel{padding:16px;gap:8px;border-radius:16px}.welh h2{font-size:22px}.welh p{margin:0 0 4px}
+.wel .sg{min-height:0;padding:12px 40px 12px 14px;border-radius:12px}
+.card .ch{flex-wrap:wrap}.card .ch input{flex:1 1 140px;min-width:0;height:38px}
 .board{padding:8px;scroll-snap-type:x mandatory}.kc{min-width:82vw;scroll-snap-align:start}
 }
