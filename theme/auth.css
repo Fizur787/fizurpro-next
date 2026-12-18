@@ -73,3 +73,10 @@
 
 @media(max-width:900px){.au-li{grid-template-columns:1fr}.au-promo{display:none}.au-left{min-height:100vh}}
 @media(max-width:760px){.au-side{display:none}.au-row1{grid-template-columns:1fr}.au-row2{grid-template-columns:1fr}.au-su .au-card{padding:26px 22px 24px}.au-2{grid-template-columns:1fr}.au-wrap{padding-top:28px}}
+
+/* show/hide password */
+.au-pw{position:relative;display:block}.au-pw input{width:100%;padding-right:44px!important}
+.au-eye{position:absolute;right:4px;top:calc(50% + 2px);transform:translateY(-50%);width:34px;height:28px;border:0;background:none;display:grid;place-items:center;cursor:pointer;border-radius:4px;color:#5c5c5c}
+.au-eye:hover{background:#f3f3f3;color:#181818}.au-eye:focus-visible{outline:2px solid #0176d3}
+.au-eye svg{width:20px;height:20px;fill:currentColor}.au-eye .au-ec{display:none}
+.au-eye[aria-pressed=true] .au-eo{display:none}.au-eye[aria-pressed=true] .au-ec{display:block}
