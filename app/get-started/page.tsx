@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { BP, WP } from "@/lib/theme";
 import { SITE } from "@/lib/seo";
-import { authScreen } from "@/lib/auth";
+import { signupScreen } from "@/lib/auth";
 
 export const metadata: Metadata = {
   title: { absolute: "Get started free with FizurPro CRM | FizurPro" },
@@ -14,11 +14,11 @@ export default function GetStarted() {
   const card = `<form class="au-card" id="auSignup" data-api="${WP}/wp-json/fizurpro-headless/v1/crm-signup" novalidate>
 <img class="au-mark" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="44" height="44">
 <div class="au-step" data-s="1">
-<h1>Start your free FizurPro CRM</h1>
-<p class="au-sub">No credit card required. Set up in a few minutes.</p>
-<ul class="au-ticks"><li>Leads, deals and follow-ups in one place</li><li>Pipeline and sales dashboard</li><li>Free for small teams</li></ul>
-<label>Business email<input type="email" name="email" autocomplete="email" placeholder="name@business.com" required></label>
+<h1>Let&rsquo;s get you into your free FizurPro CRM.</h1>
+<p class="au-sub">No credit card required, no software to install. Just takes a few minutes.</p>
+<label>Business email<input type="email" name="email" autocomplete="email" placeholder="name@business-email.com" required></label>
 <button type="button" class="au-btn" data-next>Next</button>
+<p class="au-fine">By continuing you&rsquo;ll be creating or accessing a FizurPro account.</p>
 </div>
 <div class="au-step" data-s="2" hidden>
 <button type="button" class="au-back" data-back>&larr; <span data-email></span></button>
@@ -42,7 +42,7 @@ export default function GetStarted() {
 </form>`;
   return (
     <>
-      <div dangerouslySetInnerHTML={{ __html: authScreen(card, `Already have an account? <a href="${BP}/account/">Log in</a>`) }} style={{ display: "contents" }} />
+      <div dangerouslySetInnerHTML={{ __html: signupScreen(card) }} style={{ display: "contents" }} />
       <Script src={`${BP}/theme/auth.js`} strategy="afterInteractive" />
     </>
   );
