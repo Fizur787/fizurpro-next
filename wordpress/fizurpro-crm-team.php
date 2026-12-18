@@ -148,7 +148,7 @@ add_action( 'rest_api_init', function () {
 		$l = fct_lead( $q['id'] );
 		if ( ! $l ) { return new WP_Error( 'fct', 'Not found.', array( 'status' => 404 ) ); }
 		$x = fct_map( $l, fct_deals() );
-		$types = array( 'note' => '', 'call' => 'Call: ', 'email' => 'Email: ', 'status' => 'Status: ', 'created' => '', 'assigned' => 'Owner: ', 'appointment' => 'Appointment: ' );
+		$types = array( 'note' => '', 'call' => 'Call: ', 'email' => 'Email: ', 'status' => '', 'created' => '', 'assigned' => 'Owner: ', 'appointment' => 'Appointment: ' );
 		$x['notes'] = array_map( function ( $a ) use ( $types ) {
 			$p = $types[ $a['activity_type'] ] ?? ( ucfirst( str_replace( '_', ' ', $a['activity_type'] ) ) . ': ' );
 			return array( 'id' => (int) $a['id'], 'body' => $p . $a['description'], 'created_at' => $a['created_at'] );
