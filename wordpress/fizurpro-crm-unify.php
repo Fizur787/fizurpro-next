@@ -233,7 +233,7 @@ html[data-theme="night"] .path button{background:var(--fld);color:var(--tx)}
 .card>h2,.card>.top h2{font-size:.95rem}
 .col{border-top:3px solid #0176d3}
 @media(min-width:821px){
-.hdr .in{display:grid;grid-template-columns:minmax(150px,1fr) minmax(240px,560px) minmax(150px,1fr);grid-template-rows:52px 40px;height:auto;align-items:center;column-gap:16px}
+.hdr .in{display:grid;grid-template-columns:minmax(150px,1fr) minmax(240px,560px) minmax(150px,1fr);grid-template-rows:52px 40px;height:auto;min-height:0;padding:0;row-gap:0;align-items:center;column-gap:16px}
 .hdr .brand{grid-column:1;grid-row:1}
 .hdr .gs{grid-column:2;grid-row:1}
 .hdr .ha{grid-column:3;grid-row:1;justify-self:end}
@@ -255,7 +255,7 @@ html[data-theme="night"] .hdr .nav a,html[data-theme="night"] .hdr .nav a.on{col
 .hdr .gs{order:3;flex:1 0 100%}
 .oi{width:28px;height:28px;margin-right:10px}
 .sfpath{flex-direction:column;align-items:stretch;padding:10px}
-.path{overflow-x:auto}.path li{flex:0 0 auto}.path button{min-width:96px}
+.path{overflow-x:auto;scrollbar-width:none}.path::-webkit-scrollbar{display:none}.path li{flex:0 0 auto}.path button{min-width:96px}
 .hl{gap:6px 20px}
 .rec .top{flex-wrap:wrap}
 }
