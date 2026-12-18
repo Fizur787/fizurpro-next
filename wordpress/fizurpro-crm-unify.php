@@ -2,7 +2,7 @@
 /**
  * Plugin Name: FizurPro CRM: one log-in and the new look
  * Description: Joins the team CRM at /crm/ with the FizurPro log-in page (/account/) and gives it the same Salesforce-style look as the customer CRM app (/workspace/). /crm/ no longer shows its own sign-in form: signed-out visitors go to the log-in page and come straight back to the CRM page they asked for. Team members who log in at /account/ land in /crm/. No data, table or handler is changed.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: FizurPro
  *
  * Install as a must-use plugin: wp-content/mu-plugins/fizurpro-crm-unify.php
@@ -60,7 +60,8 @@ add_filter( 'login_redirect', function ( $to, $requested, $user ) {
 /* 3. The workspace look, added to the CRM page's own HTML. */
 function fcu_restyle( $html ) {
 	if ( false === strpos( $html, 'FizurPro CRM' ) ) { return $html; }
-	$html = str_replace( '</head>', '<style id="fcu">' . fcu_css() . '</style></head>', $html );
+	$html = str_replace( '</head>', '<style id="fcu">' . fcu_css() . fcu_sf_css() . '</style></head>', $html );
+	$html = fcu_sf_markup( $html );
 	if ( current_user_can( 'manage_options' ) ) {
 		$html = preg_replace( '#(<details class="um">.*?</strong>)#s', '$1<a href="' . esc_url( admin_url() ) . '">WordPress admin</a>', $html, 1 );
 	}
@@ -128,3 +129,136 @@ input,select,textarea{font-size:16px}
 }
 CSS;
 }
+
+/* 4. Closer to Salesforce Lightning: global search, app bar, object icons, record path and highlights. */
+function fcu_icon( $k ) {
+	$p = array(
+		'dashboard' => 'M3 3h8v10H3zM13 3h8v6h-8zM13 11h8v10h-8zM3 15h8v6H3z',
+		'leads'     => 'M12 12a4 4 0 100-8 4 4 0 000 8zm-8 9a8 8 0 0116 0z',
+		'board'     => 'M3 4h5v16H3zM10 4h5v10h-5zM17 4h4v13h-4z',
+		'appts'     => 'M5 5h14v15H5zM5 9h14M9 3v4M15 3v4',
+		'new'       => 'M12 5v14M5 12h14',
+		'search'    => 'M11 18a7 7 0 100-14 7 7 0 000 14zM21 21l-5-5',
+	);
+	return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' . $p[ $k ] . '"/></svg>';
+}
+
+function fcu_sf_markup( $html ) {
+	$crm  = class_exists( 'FPC_Portal' ) ? FPC_Portal::url() : home_url( '/crm/' );
+	$view = isset( $_GET['view'] ) ? sanitize_key( wp_unslash( $_GET['view'] ) ) : 'dashboard';
+	$q    = ( 'leads' === $view && isset( $_GET['s'] ) ) ? sanitize_text_field( wp_unslash( $_GET['s'] ) ) : '';
+
+	/* Global search in the header, like Salesforce's search bar. */
+	$search = '<form class="gs" role="search" method="get" action="' . esc_url( $crm ) . '"><input type="hidden" name="view" value="leads">'
+		. fcu_icon( 'search' ) . '<input type="search" name="s" value="' . esc_attr( $q ) . '" placeholder="Search leads..." aria-label="Search leads"></form>';
+	$html = preg_replace( '#<nav class="nav"#', $search . '<nav class="nav"', $html, 1 );
+
+	/* Object icon tile beside each page title. */
+	$tiles = array( 'dashboard' => 'dashboard', 'leads' => 'leads', 'board' => 'board', 'appts' => 'appts', 'new' => 'leads' );
+	if ( isset( $tiles[ $view ] ) ) {
+		$html = preg_replace( '#<header class="top"><div>#', '<header class="top"><span class="oi oi-' . $view . '">' . fcu_icon( $tiles[ $view ] ) . '</span><div>', $html, 1 );
+	}
+
+	/* Lead record: path of stages and a highlights row, like a Salesforce lead page. */
+	if ( 'lead' === $view && class_exists( 'FPC_Core' ) ) {
+		$id = isset( $_GET['id'] ) ? absint( $_GET['id'] ) : 0;
+		$l  = $id ? FPC_Core::get_lead( $id ) : null;
+		if ( $l && FPC_Core::can_access_lead( $l ) ) {
+			$st   = FPC_Core::statuses();
+			$keys = array_keys( $st );
+			$cur  = array_search( $l->status, $keys, true );
+			$path = '<section class="card sfpath"><ol class="path">';
+			foreach ( $keys as $i => $k ) {
+				$cls  = $k === $l->status ? ( 'lost' === $k ? 'cur lost' : 'cur' ) : ( ( false !== $cur && $i < $cur && 'lost' !== $l->status ) ? 'done' : '' );
+				$path .= '<li class="' . $cls . '"><button type="button" data-s="' . esc_attr( $k ) . '" title="' . esc_attr( $st[ $k ] ) . '"><span>' . esc_html( $st[ $k ] ) . '</span></button></li>';
+			}
+			$next  = ( false !== $cur && isset( $keys[ $cur + 1 ] ) && ! in_array( $l->status, array( 'won', 'lost' ), true ) && 'lost' !== $keys[ $cur + 1 ] ) ? $keys[ $cur + 1 ] : '';
+			$path .= '</ol>' . ( $next ? '<button type="button" class="btn pri" data-s="' . esc_attr( $next ) . '">Mark as ' . esc_html( $st[ $next ] ) . '</button>' : '' ) . '</section>';
+
+			$owner = $l->assigned_user ? get_userdata( (int) $l->assigned_user ) : null;
+			$hl    = array(
+				'Business' => $l->business ?? '',
+				'Phone'    => $l->phone ?? '',
+				'Email'    => $l->email ?? '',
+				'Source'   => $l->source ?? '',
+				'Owner'    => $owner ? $owner->display_name : 'Unassigned',
+			);
+			$row = '<dl class="hl">';
+			foreach ( $hl as $k => $v ) { $row .= '<div><dt>' . esc_html( $k ) . '</dt><dd>' . esc_html( '' !== (string) $v ? $v : '-' ) . '</dd></div>'; }
+			$row .= '</dl>';
+
+			$html = preg_replace( '#(<header class="top"><div class="who big">.*?</header>)#s', '<div class="rec">$1' . $row . '</div>' . $path, $html, 1 );
+			$js   = "document.addEventListener('click',function(e){var b=e.target.closest('[data-s]');if(!b||!b.closest('.sfpath'))return;var a=document.querySelector('input[name=action][value=fpc_save_lead]');if(!a)return;var f=a.form,s=f.querySelector('select[name=status]');if(!s)return;s.value=b.getAttribute('data-s');b.disabled=true;f.requestSubmit?f.requestSubmit():f.submit();});";
+			$html = str_replace( '</body>', '<script id="fcu-path">' . $js . '</script></body>', $html );
+		}
+	}
+	return $html;
+}
+
+function fcu_sf_css() {
+	return <<<'CSS'
+.gs{position:relative;display:flex;align-items:center}
+.gs svg{position:absolute;left:10px;width:16px;height:16px;color:#747474;pointer-events:none}
+.gs input{width:100%;min-height:32px;padding:4px 12px 4px 34px;border:1px solid #c9c9c9;border-radius:4px;background:var(--fld);font-size:.88rem}
+.gs input:focus{border-color:#0176d3;box-shadow:0 0 3px #0176d3;outline:0}
+.oi{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;border-radius:4px;color:#fff;background:#0176d3;margin-right:12px}
+.oi svg{width:20px;height:20px}
+.oi-dashboard{background:#ef6e64}.oi-leads,.oi-new{background:#f88962}.oi-board{background:#fcb95b}.oi-appts{background:#cb65ff}
+.top{justify-content:flex-start}.top>div:first-of-type{margin-right:auto}
+.top h1{font-size:1.15rem;line-height:1.25}.top .mut{font-size:.8rem;margin:0}
+.who.big .av{border-radius:4px;background:#f88962;color:#fff;width:40px;height:40px;font-size:.85rem}
+.who.big h1::before{content:"Lead";display:block;font-size:.78rem;font-weight:400;color:var(--mut)}
+.rec{background:var(--sf);border:1px solid var(--line);border-radius:4px;box-shadow:var(--sh);margin-bottom:12px}
+.rec .top{border:0;box-shadow:none;margin:0;border-radius:4px 4px 0 0}
+.hl{display:flex;flex-wrap:wrap;gap:8px 32px;margin:0;padding:10px 16px 14px;border-top:1px solid var(--line);background:#fafaf9;border-radius:0 0 4px 4px}
+html[data-theme="night"] .hl{background:var(--sf)}
+.hl div{min-width:0}.hl dt{font-size:.75rem;color:var(--mut)}.hl dd{margin:0;font-size:.88rem;overflow-wrap:anywhere}
+.sfpath{display:flex;gap:12px;align-items:center;padding:12px 16px}
+.path{display:flex;flex:1;min-width:0;margin:0;padding:0;list-style:none}
+.path li{flex:1;min-width:0;margin-right:-2px}
+.path button{position:relative;width:100%;height:32px;border:0;padding:0 18px 0 22px;background:#ecebea;color:#181818;font:inherit;font-size:.84rem;cursor:pointer;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%)}
+.path li:first-child button{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%);border-radius:16px 0 0 16px;padding-left:16px}
+.path li:last-child button{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,12px 50%);border-radius:0 16px 16px 0}
+.path button span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.path button:hover{background:#dddbda}
+.path .done button{background:#3ba755;color:#fff}.path .done button:hover{background:#2e844a}
+.path .cur button{background:#014486;color:#fff;font-weight:600}
+.path .cur.lost button{background:#ba0517}
+html[data-theme="night"] .path button{background:var(--fld);color:var(--tx)}
+.rt{border-collapse:collapse}
+.rt th{background:#f3f3f3;font-weight:400;font-size:.78rem;color:#444;border-bottom:1px solid var(--line2);border-right:1px solid var(--line);white-space:nowrap}
+.rt th:last-child{border-right:0}
+.rt td{border-bottom:1px solid var(--line)}
+.rt tbody tr:hover{background:#f3f3f3}
+.card>h2,.card>.top h2{font-size:.95rem}
+.col{border-top:3px solid #0176d3}
+@media(min-width:821px){
+.hdr .in{display:grid;grid-template-columns:minmax(150px,1fr) minmax(240px,560px) minmax(150px,1fr);grid-template-rows:52px 40px;height:auto;align-items:center;column-gap:16px}
+.hdr .brand{grid-column:1;grid-row:1}
+.hdr .gs{grid-column:2;grid-row:1}
+.hdr .ha{grid-column:3;grid-row:1;justify-self:end}
+.hdr .nav{grid-column:1/-1;grid-row:2;align-self:stretch;margin:0 -16px;padding:0 16px;border-top:1px solid var(--line);display:flex;align-items:stretch}
+.hdr .nav::before{content:"CRM";display:flex;align-items:center;padding:0 20px 0 30px;margin-right:4px;font-size:1.05rem;font-weight:700;color:var(--tx);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='%23706e6b'%3E%3Ccircle cx='3' cy='3' r='2'/%3E%3Ccircle cx='9' cy='3' r='2'/%3E%3Ccircle cx='15' cy='3' r='2'/%3E%3Ccircle cx='3' cy='9' r='2'/%3E%3Ccircle cx='9' cy='9' r='2'/%3E%3Ccircle cx='15' cy='9' r='2'/%3E%3Ccircle cx='3' cy='15' r='2'/%3E%3Ccircle cx='9' cy='15' r='2'/%3E%3Ccircle cx='15' cy='15' r='2'/%3E%3C/svg%3E") left center/18px no-repeat}
+.hdr .nav svg{display:none}
+.hdr .nav a{padding:0 14px;color:#181818;font-size:.88rem}
+.hdr .nav a.on{border-bottom-color:#0176d3;color:#181818;background:rgba(1,118,211,.06)}
+.hdr .nav a.on b{font-weight:700}
+html[data-theme="night"] .hdr .nav a,html[data-theme="night"] .hdr .nav a.on{color:var(--tx)}
+.top .acts{display:flex;gap:0}
+.top .acts>.btn,.top .acts>form .btn{border-radius:0;margin-left:-1px}
+.top .acts>:first-child,.top .acts>:first-child .btn{border-radius:4px 0 0 4px;margin-left:0}
+.top .acts>:last-child,.top .acts>:last-child .btn{border-radius:0 4px 4px 0}
+.top .acts>:only-child,.top .acts>:only-child .btn{border-radius:4px}
+}
+@media(max-width:820px){
+.hdr .in{flex-wrap:wrap;height:auto;padding:8px 0;row-gap:8px}
+.hdr .gs{order:3;flex:1 0 100%}
+.oi{width:28px;height:28px;margin-right:10px}
+.sfpath{flex-direction:column;align-items:stretch;padding:10px}
+.path{overflow-x:auto}.path li{flex:0 0 auto}.path button{min-width:96px}
+.hl{gap:6px 20px}
+.rec .top{flex-wrap:wrap}
+}
+CSS;
+}
+
