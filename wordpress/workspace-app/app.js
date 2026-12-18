@@ -202,7 +202,7 @@ function route(){closeMenus();var h=location.hash.replace(/^#/,'')||'home',m,p;
  else if(h==='leads'||h==='opps')p=pList(h);else if(h==='accounts')p=pAccounts();else if(h==='contacts')p=pContacts();else if(h==='cases')p=pCases();else if((C.objs||{})[h])p=pObj(h);else if(h==='tasks')p=pTasks();else p=pHome();
  p.catch(fail);window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
-api('/home').then(function(h){ws=h.workspace;route()}).catch(function(){app.innerHTML='<div class="card"><div class="empty"><b>No workspace on this account</b>This log-in doesn\'t have a CRM workspace. <a href="'+e(C.home)+'get-started/">Get started free</a> to create one.</div></div>'});
+api('/home').then(function(h){ws=h.workspace;route()}).catch(function(){app.innerHTML='<div class="card"><div class="empty"><b>No workspace on this account</b>This log-in doesn\'t have a CRM workspace. <a href="'+e(C.home)+'get-started/">Get started free</a> to create one.'+(C.testws?'<p><button class="btn brand" id="fpwTest">Create a test workspace for this log-in</button> (staging only)</p>':'')+'</div></div>';var b=document.getElementById('fpwTest');if(b)b.onclick=function(){b.disabled=true;api('/test-workspace',{method:'POST',body:{}}).then(function(){location.reload()}).catch(function(){b.disabled=false;b.textContent='Could not create it. Try again'})}});
 
 document.addEventListener('input',function(ev){var k=ev.target.getAttribute&&ev.target.getAttribute('data-cs');if(!k)return;var f=ev.target.value.toLowerCase();[].forEach.call(document.querySelectorAll('[data-csl="'+k+'"] li'),function(li){li.hidden=f&&li.getAttribute('data-n').indexOf(f)<0})});
 

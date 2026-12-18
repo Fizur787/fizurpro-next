@@ -184,6 +184,10 @@ add_action( 'template_redirect', function () {
 
 /* ---------- REST API (every query is limited to the caller's own workspace) ---------- */
 function fpw_ok() { return fpw_workspace_id() > 0; }
+/** Staging only: lets a site admin with no workspace make a test workspace for their own log-in. Role is not changed. */
+function fpw_test_ok() {
+	return is_user_logged_in() && current_user_can( 'manage_options' ) && 0 === strpos( (string) wp_parse_url( home_url(), PHP_URL_HOST ), 'staging.' ) && ! fpw_workspace_id();
+}
 function fpw_lead_row( $id, $ws ) {
 	global $wpdb;
 	return $wpdb->get_row( $wpdb->prepare( 'SELECT * FROM ' . fpw_t( 'leads' ) . ' WHERE id = %d AND workspace_id = %d', $id, $ws ), ARRAY_A );
@@ -244,6 +248,13 @@ add_action( 'rest_api_init', function () {
 		);
 	} );
 
+	register_rest_route( $ns, '/test-workspace', array( 'methods' => 'POST', 'permission_callback' => 'fpw_test_ok', 'callback' => function () {
+		global $wpdb;
+		$uid = get_current_user_id();
+		$wpdb->insert( fpw_t( 'workspaces' ), array( 'name' => 'Test workspace', 'owner_id' => $uid, 'currency' => 'USD', 'goal' => 0, 'created_at' => current_time( 'mysql' ) ) );
+		update_user_meta( $uid, 'fpw_workspace_id', (int) $wpdb->insert_id );
+		return array( 'ok' => true );
+	} ) );
 	$r( '/workspace', 'POST', function ( WP_REST_Request $q ) {
 		global $wpdb;
 		$d = array();
@@ -571,6 +582,7 @@ function fpw_render() {
 		'pass'   => wp_lostpassword_url(),
 		'home'   => home_url( '/' ),
 		'objs'   => fpw_objs(),
+		'testws' => fpw_test_ok(),
 	);
 	$dir = __DIR__ . '/workspace-app/';
 	header( 'Content-Type: text/html; charset=utf-8' );
