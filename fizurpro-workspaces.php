@@ -575,7 +575,7 @@ function fpw_login_page() {
 }
 
 /* ---------- The /workspace/ app ---------- */
-function fpw_render() {
+function fpw_render( $over = array() ) {
 	$u   = wp_get_current_user();
 	$cfg = array(
 		'api'    => esc_url_raw( rest_url( 'fizurpro-workspace/v1' ) ),
@@ -589,6 +589,7 @@ function fpw_render() {
 		'objs'   => fpw_objs(),
 		'testws' => fpw_test_ok(),
 	);
+	$cfg = array_merge( $cfg, $over ); // the team CRM at /crm/ points the app at its own data
 	$dir = __DIR__ . '/workspace-app/';
 	header( 'Content-Type: text/html; charset=utf-8' );
 	echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Home | FizurPro CRM</title>';
@@ -619,4 +620,9 @@ if ( is_admin() && is_readable( __DIR__ . '/fizurpro-crm-customers.php' ) ) { re
 
 /* ---------- User activity monitor (tracking + admin page) ---------- */
 if ( is_readable( __DIR__ . '/fizurpro-crm-monitor.php' ) ) { require_once __DIR__ . '/fizurpro-crm-monitor.php'; }
+
+/* ---------- Homepage CRM video setting + REST ---------- */
 if ( is_readable( __DIR__ . '/fizurpro-home-video.php' ) ) { require_once __DIR__ . '/fizurpro-home-video.php'; }
+
+/* ---------- Team CRM at /crm/: one log-in (/account/) and the workspace look ---------- */
+if ( is_readable( __DIR__ . '/fizurpro-crm-unify.php' ) ) { require_once __DIR__ . '/fizurpro-crm-unify.php'; }
