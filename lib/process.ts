@@ -92,7 +92,7 @@ export function processHtml(): string {
   </div>`).join("");
   const apps = ["mail", "sheet", "chat", "cal", "bolt", "user", "chart"].map((k, n) => `<span style="--n:${n}">${svg(k)}</span>`).join("");
   return `${headHtml()}
-<div class="dp" id="dp">
+<div class="dp-scroll" id="dps"><div class="dp" id="dp">
   <div class="dp-rail"><div class="dp-tabs" role="tablist" aria-orientation="vertical" aria-label="How FizurPro delivers">${tabs}</div>
     <div class="dp-ctl">${btn("dp-prev", "Previous step", '<path d="m15 6-6 6 6 6"/>')}${btn("dp-next", "Next step", '<path d="m9 6 6 6-6 6"/>')}${btn("dp-play", "Pause demo", '<path class="pz" d="M9 6v12M15 6v12"/><path class="pl" d="M8 5l11 7-11 7z"/>')}</div></div>
   <div class="dp-main">
@@ -102,5 +102,5 @@ export function processHtml(): string {
       <div class="dp-stage">${panes}<div class="dp-apps" aria-hidden="true">${apps}</div></div>
     </div>
   </div>
-</div>`;
+</div></div>`;
 }
