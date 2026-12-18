@@ -619,3 +619,6 @@ if ( is_admin() && is_readable( __DIR__ . '/fizurpro-crm-customers.php' ) ) { re
 
 /* ---------- User activity monitor (tracking + admin page) ---------- */
 if ( is_readable( __DIR__ . '/fizurpro-crm-monitor.php' ) ) { require_once __DIR__ . '/fizurpro-crm-monitor.php'; }
+
+/* ---------- Homepage CRM video setting + REST ---------- */
+if ( is_readable( __DIR__ . '/fizurpro-home-video.php' ) ) { require_once __DIR__ . '/fizurpro-home-video.php'; }
