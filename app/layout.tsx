@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 /** Changes with every build, so browsers fetch fresh theme files. */
 const V = `?v=${(process.env.GITHUB_SHA || "dev").slice(0, 7)}`;
-const CSS = ["style", "extra", "extra2", "contact", "pages", "detail", "brand"];
+const CSS = ["style", "extra", "extra2", "contact", "pages", "detail", "brand", "blog"];
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

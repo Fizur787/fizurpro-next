@@ -4,7 +4,7 @@ name: Build staging preview
 # `preview-build` branch, which Hostinger serves at staging.fizurpro.com/preview/.
 on:
   push:
-    branches: [main]
+    branches: [main, blog-redesign]
   schedule:
     - cron: "0 */6 * * *" # pick up new WordPress posts
   workflow_dispatch:
@@ -50,6 +50,8 @@ jobs:
           FP_INDEX: ${{ matrix.index }}
           FP_ANALYTICS: ${{ matrix.analytics }}
       - name: Publish to the build branch
+        # Only main publishes the live site; other branches update the staging preview only.
+        if: matrix.branch == 'preview-build' || github.ref == 'refs/heads/main'
         # Add a commit on top of the branch (no force push), so Hostinger's git pull can fast-forward.
         run: |
           REMOTE="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"

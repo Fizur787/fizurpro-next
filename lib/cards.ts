@@ -15,3 +15,15 @@ export function cardHtml(p: WPPost) {
   const ex = plain(p.excerpt.rendered);
   return `<a class="pv" href="${BP}/${p.slug}/"><div class="pv-media">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ""}<span class="pv-cat">${esc(category(p))}</span><span class="pv-time">${readMins(p)} min read</span></div><div class="pv-b"><span class="pv-d">${fmtDate(p.date)}</span><h3>${esc(plain(p.title.rendered))}</h3><p>${esc(ex.length > 130 ? ex.slice(0, 127).replace(/\s+\S*$/, "") + "..." : ex)}</p><span class="more">Read article <i>&rarr;</i></span></div></a>`;
 }
+
+/** Blog card in the "Related articles" style: rounded cover, bold title, read time. */
+export function articleCard(p: WPPost) {
+  const img = cover(p, "large");
+  const t = plain(p.title.rendered);
+  const media = img ? `<img src="${esc(img)}" alt="" loading="lazy">` : `<span class="ac-art">${esc(t.charAt(0))}</span>`;
+  return `<a class="ac" href="${BP}/${p.slug}/"><span class="ac-img">${media}</span><h3>${esc(t)}</h3><span class="ac-time">${readMins(p)} min read</span></a>`;
+}
+
+/** Newsletter sign-up band (same look as the pop-up). */
+export const subscribeBand = () =>
+  `<section class="nl-band"><div class="nl-card nl-inline"><i class="nl-star s1"></i><i class="nl-star s2"></i><i class="nl-star s3"></i><i class="nl-star s4"></i><h2>Insight, Automation, News, and Data</h2><p>Sign up for FizurPro News &amp; Insights, direct to your inbox.</p><form class="nl-form" novalidate><div class="nl-field"><label>Email *<input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label><input type="text" name="website" class="nl-hp" tabindex="-1" autocomplete="off" aria-hidden="true"></div><button type="submit">Sign up now</button></form><p class="nl-msg" role="status"></p><p class="nl-fine">No spam. Unsubscribe anytime. See our <a href="${BP}/privacy-policy/">privacy policy</a>.</p></div></section>`;

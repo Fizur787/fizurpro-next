@@ -5,7 +5,7 @@ import Shell from "../Shell";
 import { BP, STATIC_PAGES, html, pageLd, pageMeta } from "@/lib/theme";
 import { postLd, postMeta } from "@/lib/seo";
 import { getPost, getPosts, fmtDate } from "@/lib/wp";
-import { category, cover, readMins } from "@/lib/cards";
+import { articleCard, category, cover, readMins, subscribeBand } from "@/lib/cards";
 
 // One route for the theme's pages (/about/, /contact/, ...) and blog posts (/<post-slug>/),
 // matching the live WordPress URLs.
@@ -50,11 +50,23 @@ export default async function Page({ params }: Props) {
   const post = await getPost(slug);
   if (!post) notFound();
   const img = cover(post, "large");
+  // Related: same category first, then newest; 4 cards.
+  const all = (await getPosts()).filter((p) => p.slug !== post.slug);
+  const cat = category(post);
+  const related = [...all.filter((p) => category(p) === cat), ...all.filter((p) => category(p) !== cat)].slice(0, 4);
   const body = `<header class="c-hero sm"><div class="veil"></div><div class="c-hero-in">
 <span class="crumb" data-fade><a href="${BP}/insights/">Insights</a> / ${category(post)}</span>
 <h1 data-fade>${post.title.rendered}</h1>
 <div class="post-meta" data-fade><span>${fmtDate(post.date)}</span><span>${readMins(post)} min read</span></div></div></header>
 <section class="pg-sec"><div class="pg-in">${img ? `<div class="post-cover"><img src="${img}" alt=""></div>` : ""}
-<article class="prose">${post.content.rendered.replace(/(href)="https:\/\/fizurpro\.com\/(?!wp-content|wp-json|wp-admin|wp-includes|crm)/g, `$1="${BP}/`)}</article></div></section>`;
-  return <Shell active="insights" body={body} ld={postLd(post)} />;
+<article class="prose">${post.content.rendered.replace(/(href)="https:\/\/fizurpro\.com\/(?!wp-content|wp-json|wp-admin|wp-includes|crm)/g, `$1="${BP}/`)}</article></div></section>
+${subscribeBand()}
+${related.length ? `<section class="rel-sec"><div class="pg-in"><h2 class="rel-h">Related Articles</h2><div class="ac-grid rel">${related.map(articleCard).join("")}</div></div></section>` : ""}`;
+  return (
+    <>
+      <Shell active="insights" body={body} ld={postLd(post)} />
+      <Script id="nl-pop" strategy="afterInteractive">{"window.FP_NL_POPUP=1"}</Script>
+      <Script src={`${BP}/theme/newsletter.js`} strategy="afterInteractive" />
+    </>
+  );
 }
