@@ -611,3 +611,6 @@ function fpw_render() {
 
 /* ---------- Admin: CRM customers page ---------- */
 if ( is_admin() && is_readable( __DIR__ . '/fizurpro-crm-customers.php' ) ) { require_once __DIR__ . '/fizurpro-crm-customers.php'; }
+
+/* ---------- User activity monitor (tracking + admin page) ---------- */
+if ( is_readable( __DIR__ . '/fizurpro-crm-monitor.php' ) ) { require_once __DIR__ . '/fizurpro-crm-monitor.php'; }
