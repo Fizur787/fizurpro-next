@@ -608,3 +608,6 @@ function fpw_render() {
 	echo '</div></nav><main id="app"><div class="card"><div class="empty">Loading...</div></div></main><div class="ub"><a href="#tasks"><svg width="16" height="16" viewBox="0 0 24 24" fill="#444"><path d="M3 5h2v2H3zm4 0h14v2H7zM3 11h2v2H3zm4 0h14v2H7zm-4 6h2v2H3zm4 0h14v2H7z"/></svg>To Do List</a></div><div id="md"></div><div id="toast" aria-live="polite"></div>';
 	echo '<script>window.FPW=' . wp_json_encode( $cfg ) . ';</script><script>' . file_get_contents( $dir . 'app.js' ) . '</script></body></html>';
 }
+
+/* ---------- Admin: CRM customers page ---------- */
+if ( is_admin() && is_readable( __DIR__ . '/fizurpro-crm-customers.php' ) ) { require_once __DIR__ . '/fizurpro-crm-customers.php'; }
