@@ -1,0 +1,49 @@
+import type { Metadata } from "next";
+import Script from "next/script";
+import { BP, WP } from "@/lib/theme";
+import { SITE } from "@/lib/seo";
+import { authScreen } from "@/lib/auth";
+
+export const metadata: Metadata = {
+  title: { absolute: "Get started free with FizurPro CRM | FizurPro" },
+  description: "Start your free FizurPro CRM. Keep leads, deals and follow-ups in one place. No credit card required.",
+  alternates: { canonical: `${SITE}/get-started/` },
+};
+
+export default function GetStarted() {
+  const card = `<form class="au-card" id="auSignup" data-api="${WP}/wp-json/fizurpro-headless/v1/crm-signup" novalidate>
+<img class="au-mark" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="44" height="44">
+<div class="au-step" data-s="1">
+<h1>Start your free FizurPro CRM</h1>
+<p class="au-sub">No credit card required. Set up in a few minutes.</p>
+<ul class="au-ticks"><li>Leads, deals and follow-ups in one place</li><li>Pipeline and sales dashboard</li><li>Free for small teams</li></ul>
+<label>Business email<input type="email" name="email" autocomplete="email" placeholder="name@business.com" required></label>
+<button type="button" class="au-btn" data-next>Next</button>
+</div>
+<div class="au-step" data-s="2" hidden>
+<button type="button" class="au-back" data-back>&larr; <span data-email></span></button>
+<h1>Tell us about your business</h1>
+<label>Full name<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+<label>Company<input type="text" name="company" autocomplete="organization" maxlength="190" required></label>
+<div class="au-2"><label>Phone <span class="opt">(optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+<label>Team size<select name="team"><option value="">Choose</option><option>Just me</option><option>2-5</option><option>6-20</option><option>21-100</option><option>100+</option></select></label></div>
+<input class="au-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="au-chk"><input type="checkbox" name="consent" value="1"> <span>I agree to the <a href="${BP}/terms/" target="_blank">Terms</a> and <a href="${BP}/privacy-policy/" target="_blank">Privacy Policy</a>.</span></label>
+<button type="submit" class="au-btn">Create my free CRM</button>
+</div>
+<div class="au-step" data-s="3" hidden>
+<div class="au-ok">&#10003;</div>
+<h1>You're on your way</h1>
+<p class="au-sub">Thanks, <span data-name></span>. We're setting up your free FizurPro CRM and will email <b data-email></b> within one business day.</p>
+<a class="au-btn" href="${BP}/">Back to fizurpro.com</a>
+</div>
+<p class="au-err" role="alert" hidden></p>
+<p class="au-note">Already have an account? <a href="${BP}/account/">Log in</a></p>
+</form>`;
+  return (
+    <>
+      <div dangerouslySetInnerHTML={{ __html: authScreen(card, `Already have an account? <a href="${BP}/account/">Log in</a>`) }} style={{ display: "contents" }} />
+      <Script src={`${BP}/theme/auth.js`} strategy="afterInteractive" />
+    </>
+  );
+}
