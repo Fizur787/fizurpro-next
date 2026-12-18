@@ -244,3 +244,6 @@ document.addEventListener('click',function(ev){var t=ev.target.closest('[data-on
  var a=(t.getAttribute('data-oedit')||t.getAttribute('data-odel')).split(':'),k=a[0],id=+a[1],r=((OBJ[k]||{}).rows||[]).filter(function(x){return +x.id===id})[0],o=C.objs[k];if(!r)return;
  if(t.hasAttribute('data-oedit'))objForm(k,r);else{var nm=k==='orders'?'order '+onum(r):e(r.name);modal('Delete '+o.one,'<p style="text-align:center;margin:8px 0">Are you sure you want to delete '+nm+'?</p>',function(){return api('/obj/'+k+'/'+id,{method:'DELETE'}).then(function(){toast(o.one+' was deleted.');route()})},'Delete')}});
 })();
+/* phone: label table cells so rows can show as cards */
+(function(){function lab(){[].forEach.call(document.querySelectorAll('table.dt'),function(t){var h=[].map.call(t.querySelectorAll('thead th'),function(x){return x.className==='rn'||x.className==='cx'||x.className==='ra'?'':x.textContent.trim()});[].forEach.call(t.querySelectorAll('tbody tr'),function(r){if(r.dataset.l)return;r.dataset.l=1;var n=0;[].forEach.call(r.children,function(c,i){if(h[i]){c.setAttribute('data-l',h[i]);if(!n){c.classList.add('nm');n=1}}})})})}
+new MutationObserver(lab).observe(document.body,{childList:true,subtree:true});lab()})();
