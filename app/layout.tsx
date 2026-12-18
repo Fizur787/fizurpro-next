@@ -34,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js" strategy="afterInteractive" />
         <Script src={`${BP}/theme/app.js${V}`} strategy="afterInteractive" />
         <Script src={`${BP}/theme/extra.js${V}`} strategy="afterInteractive" />
+        <Script src={`${BP}/theme/stack.js${V}`} strategy="afterInteractive" />
         <script dangerouslySetInnerHTML={{ __html: chatConfig() }} />
         <Script src={`${BP}/theme/chat.js${V}`} strategy="afterInteractive" />
         <div dangerouslySetInnerHTML={{ __html: tailHtml() }} style={{ display: "contents" }} />
