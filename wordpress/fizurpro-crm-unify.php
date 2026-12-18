@@ -226,7 +226,7 @@ html[data-theme="night"] .hl{background:var(--sf)}
 .path .cur.lost button{background:#ba0517}
 html[data-theme="night"] .path button{background:var(--fld);color:var(--tx)}
 .rt{border-collapse:collapse}
-.rt th{background:#f3f3f3;font-weight:400;font-size:.78rem;color:#444;border-bottom:1px solid var(--line2);border-right:1px solid var(--line);white-space:nowrap}
+.rt th{font-family:inherit;letter-spacing:0;text-transform:none;background:#f3f3f3;font-weight:400;font-size:.78rem;color:#444;border-bottom:1px solid var(--line2);border-right:1px solid var(--line);white-space:nowrap}
 .rt th:last-child{border-right:0}
 .rt td{border-bottom:1px solid var(--line)}
 .rt tbody tr:hover{background:#f3f3f3}
