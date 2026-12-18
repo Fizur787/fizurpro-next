@@ -9,7 +9,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-const FPW_DB_VERSION = '1';
+const FPW_DB_VERSION = '2';
 const FPW_ROLE       = 'fpw_owner';
 const FPW_STAGES     = array( 'new' => 'New', 'contacted' => 'Working', 'qualified' => 'Qualification', 'proposal' => 'Proposal', 'won' => 'Closed Won', 'lost' => 'Closed Lost' );
 
@@ -67,6 +67,20 @@ workspace_id bigint(20) unsigned NOT NULL,
 lead_id bigint(20) unsigned NOT NULL DEFAULT 0,
 body text NOT NULL,
 created_at datetime NOT NULL,
+PRIMARY KEY  (id),
+KEY workspace_id (workspace_id)
+) $c;" );
+	dbDelta( 'CREATE TABLE ' . fpw_t( 'cases' ) . " (
+id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+workspace_id bigint(20) unsigned NOT NULL,
+lead_id bigint(20) unsigned NOT NULL DEFAULT 0,
+subject varchar(190) NOT NULL DEFAULT '',
+status varchar(20) NOT NULL DEFAULT 'new',
+priority varchar(10) NOT NULL DEFAULT 'medium',
+origin varchar(20) NOT NULL DEFAULT 'email',
+description text NOT NULL,
+created_at datetime NOT NULL,
+updated_at datetime NOT NULL,
 PRIMARY KEY  (id),
 KEY workspace_id (workspace_id)
 ) $c;" );
@@ -326,6 +340,49 @@ add_action( 'rest_api_init', function () {
 		$wpdb->delete( fpw_t( 'tasks' ), array( 'id' => (int) $q['id'], 'workspace_id' => fpw_workspace_id() ) );
 		return array( 'ok' => true );
 	} );
+	$case_in = function ( WP_REST_Request $q, $ws ) {
+		$d = array();
+		foreach ( array( 'subject' => 190, 'status' => 20, 'priority' => 10, 'origin' => 20 ) as $k => $n ) {
+			if ( null !== $q[ $k ] ) { $d[ $k ] = mb_substr( sanitize_text_field( (string) $q[ $k ] ), 0, $n ); }
+		}
+		if ( isset( $d['status'] ) && ! in_array( $d['status'], array( 'new', 'working', 'escalated', 'closed' ), true ) ) { $d['status'] = 'new'; }
+		if ( isset( $d['priority'] ) && ! in_array( $d['priority'], array( 'low', 'medium', 'high' ), true ) ) { $d['priority'] = 'medium'; }
+		if ( null !== $q['description'] ) { $d['description'] = sanitize_textarea_field( (string) $q['description'] ); }
+		if ( null !== $q['lead_id'] ) { $l = (int) $q['lead_id']; $d['lead_id'] = ( $l && fpw_lead_row( $l, $ws ) ) ? $l : 0; }
+		return $d;
+	};
+
+	$r( '/cases', 'GET', function () {
+		global $wpdb;
+		$L = fpw_t( 'leads' );
+		return $wpdb->get_results( $wpdb->prepare( 'SELECT c.*, l.name contact_name FROM ' . fpw_t( 'cases' ) . " c LEFT JOIN $L l ON l.id=c.lead_id AND l.workspace_id=c.workspace_id WHERE c.workspace_id=%d ORDER BY c.id DESC LIMIT 500", fpw_workspace_id() ), ARRAY_A );
+	} );
+
+	$r( '/cases', 'POST', function ( WP_REST_Request $q ) use ( $case_in ) {
+		global $wpdb;
+		$ws = fpw_workspace_id();
+		$d  = $case_in( $q, $ws );
+		if ( empty( $d['subject'] ) ) { return new WP_Error( 'fpw', 'Please add a subject.', array( 'status' => 400 ) ); }
+		$now = current_time( 'mysql' );
+		$wpdb->insert( fpw_t( 'cases' ), $d + array( 'workspace_id' => $ws, 'status' => 'new', 'priority' => 'medium', 'origin' => 'email', 'description' => '', 'lead_id' => 0, 'created_at' => $now, 'updated_at' => $now ) );
+		return array( 'id' => (int) $wpdb->insert_id );
+	} );
+
+	$r( '/cases/(?P<id>\d+)', 'POST', function ( WP_REST_Request $q ) use ( $case_in ) {
+		global $wpdb;
+		$ws = fpw_workspace_id();
+		$d  = $case_in( $q, $ws );
+		if ( isset( $d['subject'] ) && '' === $d['subject'] ) { unset( $d['subject'] ); }
+		$d['updated_at'] = current_time( 'mysql' );
+		$wpdb->update( fpw_t( 'cases' ), $d, array( 'id' => (int) $q['id'], 'workspace_id' => $ws ) );
+		return array( 'ok' => true );
+	} );
+
+	$r( '/cases/(?P<id>\d+)', 'DELETE', function ( WP_REST_Request $q ) {
+		global $wpdb;
+		$wpdb->delete( fpw_t( 'cases' ), array( 'id' => (int) $q['id'], 'workspace_id' => fpw_workspace_id() ) );
+		return array( 'ok' => true );
+	} );
 } );
 
 
@@ -348,18 +405,18 @@ function fpw_render() {
 	echo '<style>' . file_get_contents( $dir . 'app.css' ) . '</style></head><body>';
 	$ic = array( 'home' => 'M12 3 2 12h3v8h5v-6h4v6h5v-8h3z', 'leads' => 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5z', 'opps' => 'M3 18h18v2H3zM3 7l4.5 4L12 4l4.5 7L21 7l-2 9H5z', 'accounts' => 'M4 21V3h10v4h6v14h-6v-4h-4v4zM7 6v2h2V6zm4 0v2h2V6zM7 10v2h2v-2zm4 0v2h2v-2zm5 1v2h2v-2zM7 14v2h2v-2zm9 0v2h2v-2z', 'tasks' => 'M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z' );
 	echo '<nav class="rail" aria-label="Apps">';
-	foreach ( array( 'home' => 'Home', 'leads' => 'Leads', 'opps' => 'Deals', 'accounts' => 'Accounts', 'tasks' => 'Tasks' ) as $k => $v ) {
-		echo '<a data-t="' . $k . '" href="#' . $k . '"><span><svg viewBox="0 0 24 24"><path d="' . $ic[ $k ] . '"/></svg></span>' . $v . '</a>';
+	$ic['contacts'] = 'M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.7 0-6 1.3-6 3.5V19h12v-2.5C14 14.3 10.7 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h5v-2.5c0-2.2-3.3-3.5-6-3.5z';
+	$ic['sales']    = 'M3 3h2v16h16v2H3zm4 12 4-5 3 3 5-6 1.5 1.3-6.4 7.7-3-3-2.6 3.3z';
+	$ic['service']  = 'M12 21 10.6 19.7C5.4 15 2 12 2 8.3 2 5.3 4.3 3 7.3 3c1.7 0 3.4.8 4.7 2.1C13.3 3.8 15 3 16.7 3 19.7 3 22 5.3 22 8.3c0 3.7-3.4 6.7-8.6 11.4z';
+	foreach ( array( 'home' => array( 'home', 'Home' ), 'contacts' => array( 'contacts', 'Contacts' ), 'accounts' => array( 'accounts', 'Accounts' ), 'sales' => array( 'leads', 'Sales' ), 'service' => array( 'cases', 'Service' ) ) as $k => $v ) {
+		echo '<a data-r="' . $k . '" href="#' . $v[0] . '"><span><svg viewBox="0 0 24 24"><path d="' . $ic[ $k ] . '"/></svg></span>' . $v[1] . '</a>';
 	}
-	echo '<button type="button" id="ms2"><span><svg viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1L11 21h4l.4-2.7a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></span>Settings</button></nav>';
+	echo '<button type="button" id="ms2"><span><svg viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1L11 21h4l.4-2.7a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></span>Your Account</button></nav>';
 	echo '<header class="gh"><a class="logo" id="wh" href="#home" aria-label="FizurPro CRM home"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="FizurPro" width="36" height="36"></a>'
 		. '<form class="gs" id="sf" role="search"><span>All</span><svg class="si" viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg><input id="sq" type="search" placeholder="Search..." aria-label="Search"></form>'
 		. '<div class="gi"><a class="ib" href="#tasks" title="To Do List"><svg viewBox="0 0 24 24"><path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6V11a6 6 0 0 0-5-5.9V4a1 1 0 0 0-2 0v1.1A6 6 0 0 0 6 11v5l-2 2v1h16v-1z"/></svg></a><div class="me"><button class="av" id="mb" aria-label="Your profile"></button><div class="menu" id="mn"><div class="mh"><b id="mnm"></b><span id="me"></span></div>'
 		. '<button id="ms" type="button">Workspace settings</button><a id="mp" href="#">Change password</a><a id="mh" href="#">FizurPro website</a><a id="mo" href="#">Log out</a></div></div></div></header>';
-	echo '<nav class="nb"><button class="waffle" id="wb" aria-label="App launcher"></button><div class="menu" id="wm"></div><span class="appn">Sales</span><div class="tabs">';
-	foreach ( array( 'home' => 'Home', 'leads' => 'Leads', 'opps' => 'Opportunities', 'accounts' => 'Accounts', 'tasks' => 'Tasks' ) as $k => $v ) {
-		echo '<a class="t" data-t="' . $k . '" href="#' . $k . '">' . $v . ( 'home' === $k ? '' : '<i></i>' ) . '</a>';
-	}
+	echo '<nav class="nb"><button class="waffle" id="wb" aria-label="App launcher"></button><div class="menu" id="wm"></div><span class="appn" id="appn">Sales</span><div class="tabs" id="tabs">';
 	echo '</div></nav><main id="app"><div class="card"><div class="empty">Loading...</div></div></main><div class="ub"><a href="#tasks"><svg width="16" height="16" viewBox="0 0 24 24" fill="#444"><path d="M3 5h2v2H3zm4 0h14v2H7zM3 11h2v2H3zm4 0h14v2H7zm-4 6h2v2H3zm4 0h14v2H7z"/></svg>To Do List</a></div><div id="md"></div><div id="toast" aria-live="polite"></div>';
 	echo '<script>window.FPW=' . wp_json_encode( $cfg ) . ';</script><script>' . file_get_contents( $dir . 'app.js' ) . '</script></body></html>';
 }
