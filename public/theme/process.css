@@ -111,7 +111,7 @@
   .dm-map{height:230px}.dm-node{font-size:12px;padding:7px 9px}
   .dm-kpis b{font-size:13px}
   .dp-apps span{width:38px;height:38px;border-radius:12px}.dp-apps svg{width:18px;height:18px}
-  .dp-star.a{width:34px;height:34px}.dp-star.c{display:none}
+  .dp-star.a{width:34px;height:34px}.dp-star.b,.dp-star.c{display:none}
 }
 @media(prefers-reduced-motion:reduce){
   .dp *{animation:none!important}
