@@ -203,7 +203,6 @@ function route(){closeMenus();var h=location.hash.replace(/^#/,'')||'home',m,p;
  p.catch(fail);window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
 api('/home').then(function(h){ws=h.workspace;route()}).catch(function(){app.innerHTML='<div class="card"><div class="empty"><b>No workspace on this account</b>This log-in doesn\'t have a CRM workspace. <a href="'+e(C.home)+'get-started/">Get started free</a> to create one.</div></div>'});
-})();
 
 document.addEventListener('input',function(ev){var k=ev.target.getAttribute&&ev.target.getAttribute('data-cs');if(!k)return;var f=ev.target.value.toLowerCase();[].forEach.call(document.querySelectorAll('[data-csl="'+k+'"] li'),function(li){li.hidden=f&&li.getAttribute('data-n').indexOf(f)<0})});
 
@@ -243,3 +242,4 @@ document.addEventListener('click',function(ev){var t=ev.target.closest('[data-on
  if(t.hasAttribute('data-onew')){objForm(t.getAttribute('data-onew'),{});return}
  var a=(t.getAttribute('data-oedit')||t.getAttribute('data-odel')).split(':'),k=a[0],id=+a[1],r=((OBJ[k]||{}).rows||[]).filter(function(x){return +x.id===id})[0],o=C.objs[k];if(!r)return;
  if(t.hasAttribute('data-oedit'))objForm(k,r);else{var nm=k==='orders'?'order '+onum(r):e(r.name);modal('Delete '+o.one,'<p style="text-align:center;margin:8px 0">Are you sure you want to delete '+nm+'?</p>',function(){return api('/obj/'+k+'/'+id,{method:'DELETE'}).then(function(){toast(o.one+' was deleted.');route()})},'Delete')}});
+})();
