@@ -58,14 +58,12 @@ add_action( 'wp_login_failed', function ( $login ) {
 
 add_action( 'wp_logout', function ( $uid ) { if ( fpwm_tracked( $uid ) ) { fpwm_log( $uid, 'logout' ); } } );
 
-/* Opening the CRM counts as a visit once per 30 minutes. */
-add_action( 'template_redirect', function () {
-	$uid = get_current_user_id();
-	if ( ! fpwm_tracked( $uid ) ) { return; }
-	if ( 'workspace' !== trim( (string) parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' ) ) { return; }
-	$last = fpwm_seen( $uid );
-	if ( ! $last || strtotime( current_time( 'mysql' ) ) - strtotime( $last ) > 30 * MINUTE_IN_SECONDS ) { fpwm_log( $uid, 'visit' ); }
-}, 5 );
+/* Using the CRM counts as a visit once per 30 minutes (the CRM app calls the REST API on open). */
+function fpwm_visit( $uid ) {
+	global $wpdb;
+	$since = gmdate( 'Y-m-d H:i:s', strtotime( current_time( 'mysql' ) ) - 30 * MINUTE_IN_SECONDS );
+	if ( ! $wpdb->get_var( $wpdb->prepare( 'SELECT id FROM ' . fpw_t( 'activity' ) . " WHERE user_id = %d AND event = 'visit' AND created_at >= %s LIMIT 1", $uid, $since ) ) ) { fpwm_log( $uid, 'visit' ); }
+}
 
 /* Changes made in the CRM: event + object type only. */
 add_filter( 'rest_request_after_callbacks', function ( $res, $handler, $req ) {
@@ -74,6 +72,7 @@ add_filter( 'rest_request_after_callbacks', function ( $res, $handler, $req ) {
 	$uid = get_current_user_id();
 	if ( ! fpwm_tracked( $uid ) ) { return $res; }
 	fpwm_seen( $uid );
+	fpwm_visit( $uid );
 	$m = $req->get_method();
 	if ( 'GET' === $m || is_wp_error( $res ) ) { return $res; }
 	if ( $res instanceof WP_REST_Response && $res->get_status() >= 400 ) { return $res; }
