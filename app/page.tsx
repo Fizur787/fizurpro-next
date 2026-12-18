@@ -4,6 +4,7 @@ import { html, pageLd, pageMeta } from "@/lib/theme";
 import { getPosts } from "@/lib/wp";
 import { cardHtml } from "@/lib/cards";
 import { stackHtml } from "@/lib/stack";
+import { processHtml } from "@/lib/process";
 
 export const metadata: Metadata = pageMeta("home");
 
@@ -14,5 +15,6 @@ export default async function Home() {
     (_m, a, b) => `${a}${posts.map(cardHtml).join("")}${b}`,
   );
   const withStack = body.replace('<section class="benefits wrap" id="why">', `${stackHtml()}\n<section class="benefits wrap" id="why">`);
-  return <Shell active="" body={withStack} ld={pageLd("home")} />;
+  const withProcess = withStack.replace('<div class="pillars"><div class="p-desk" id="pdesk"></div><div class="p-mob" id="pmob"></div></div>', processHtml());
+  return <Shell active="" body={withProcess} ld={pageLd("home")} />;
 }
