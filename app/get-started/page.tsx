@@ -3,6 +3,7 @@ import Script from "next/script";
 import { BP, WP } from "@/lib/theme";
 import { SITE } from "@/lib/seo";
 import { signupScreen } from "@/lib/auth";
+import { countryOptions } from "@/lib/countries";
 
 export const metadata: Metadata = {
   title: { absolute: "Get started free with FizurPro CRM | FizurPro" },
@@ -25,8 +26,9 @@ export default function GetStarted() {
 <h1>Tell us about your business</h1>
 <label>Full name<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
 <label>Company<input type="text" name="company" autocomplete="organization" maxlength="190" required></label>
-<div class="au-2"><label>Phone <span class="opt">(optional)</span><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
-<label>Team size<select name="team"><option value="">Choose</option><option>Just me</option><option>2-5</option><option>6-20</option><option>21-100</option><option>100+</option></select></label></div>
+<div class="au-2"><label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="40" placeholder="+880 1XXX XXXXXX" required></label>
+<label>Country<select name="country" autocomplete="country-name" required><option value="">Choose</option>${countryOptions()}</select></label></div>
+<label>Team size<select name="team"><option value="">Choose</option><option>Just me</option><option>2-5</option><option>6-20</option><option>21-100</option><option>100+</option></select></label>
 <input class="au-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="au-chk"><input type="checkbox" name="consent" value="1"> <span>I agree to the <a href="${BP}/terms/" target="_blank">Terms</a> and <a href="${BP}/privacy-policy/" target="_blank">Privacy Policy</a>.</span></label>
 <button type="submit" class="au-btn">Create my free CRM</button>
@@ -43,7 +45,7 @@ export default function GetStarted() {
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: signupScreen(card) }} style={{ display: "contents" }} />
-      <Script src={`${BP}/theme/auth.js`} strategy="afterInteractive" />
+      <Script src={`${BP}/theme/auth.js?v=${(process.env.GITHUB_SHA || "dev").slice(0, 7)}`} strategy="afterInteractive" />
     </>
   );
 }
