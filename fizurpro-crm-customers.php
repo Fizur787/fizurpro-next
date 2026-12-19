@@ -13,6 +13,9 @@ function fpwc_data() {
 	$rows = $wpdb->get_results( "SELECT w.id, w.name, w.owner_id, w.currency, w.created_at, u.display_name owner_name, u.user_email owner_email FROM $W w LEFT JOIN {$wpdb->users} u ON u.ID = w.owner_id ORDER BY w.created_at DESC", ARRAY_A );
 	$by = array();
 	foreach ( (array) $rows as $r ) {
+		$oid = (int) $r['owner_id'];
+		$r['owner_phone']   = $oid ? (string) get_user_meta( $oid, 'fpw_phone', true ) : '';
+		$r['owner_country'] = $oid ? (string) get_user_meta( $oid, 'fpw_country', true ) : '';
 		$r += array( 'leads' => 0, 'opps' => 0, 'pipeline' => 0, 'won' => 0, 'tasks' => 0, 'tasks_open' => 0, 'cases' => 0, 'cases_open' => 0, 'notes' => 0, 'records' => 0, 'types' => array(), 'last' => '' );
 		$by[ (int) $r['id'] ] = $r;
 	}
@@ -74,9 +77,9 @@ add_action( 'admin_post_fpw_customers_csv', function () {
 	header( 'Content-Type: text/csv; charset=utf-8' );
 	header( 'Content-Disposition: attachment; filename=fizurpro-crm-customers-' . current_time( 'Y-m-d' ) . '.csv' );
 	$o = fopen( 'php://output', 'w' );
-	fputcsv( $o, array( 'Workspace', 'Owner', 'Email', 'Signed up', 'Last active', 'Status', 'Leads', 'Open deals', 'Pipeline', 'Won', 'Tasks', 'Cases', 'Other records' ) );
+	fputcsv( $o, array( 'Workspace', 'Owner', 'Email', 'Phone', 'Country', 'Signed up', 'Last active', 'Status', 'Leads', 'Open deals', 'Pipeline', 'Won', 'Tasks', 'Cases', 'Other records' ) );
 	foreach ( fpwc_data() as $r ) {
-		fputcsv( $o, array_map( $safe, array( $r['name'], $r['owner_name'], $r['owner_email'], $r['created_at'], $r['last'], ucfirst( $r['status'] ), $r['leads'], $r['opps'], $r['pipeline'], $r['won'], $r['tasks'], $r['cases'], $r['records'] ) ) );
+		fputcsv( $o, array_map( $safe, array( $r['name'], $r['owner_name'], $r['owner_email'], $r['owner_phone'], $r['owner_country'], $r['created_at'], $r['last'], ucfirst( $r['status'] ), $r['leads'], $r['opps'], $r['pipeline'], $r['won'], $r['tasks'], $r['cases'], $r['records'] ) ) );
 	}
 	fclose( $o );
 	exit;
@@ -140,7 +143,7 @@ function fpwc_page() {
 	$list = array_filter( $all, function ( $r ) use ( $tab, $q ) {
 		if ( 'all' !== $tab && $r['status'] !== $tab ) { return false; }
 		if ( '' === $q ) { return true; }
-		return false !== stripos( $r['name'] . ' ' . $r['owner_name'] . ' ' . $r['owner_email'], $q );
+		return false !== stripos( $r['name'] . ' ' . $r['owner_name'] . ' ' . $r['owner_email'] . ' ' . $r['owner_country'], $q );
 	} );
 	$base = admin_url( 'admin.php?page=fpw-customers' );
 	$csv  = wp_nonce_url( admin_url( 'admin-post.php?action=fpw_customers_csv' ), 'fpw_customers_csv' );
@@ -169,7 +172,7 @@ function fpwc_page() {
 	foreach ( $list as $r ) {
 		$url = add_query_arg( 'ws', (int) $r['id'], $base );
 		echo '<tr><td><div class="fc-ws">' . fpwc_av( $r['name'] ) . '<div><a href="' . esc_url( $url ) . '">' . esc_html( $r['name'] ?: 'Untitled workspace' ) . '</a><div class="fc-m">#' . (int) $r['id'] . '</div></div></div></td>';
-		echo '<td class="fc-hide">' . esc_html( $r['owner_name'] ?: '(deleted user)' ) . '<div class="fc-m">' . ( $r['owner_email'] ? '<a href="mailto:' . esc_attr( $r['owner_email'] ) . '">' . esc_html( $r['owner_email'] ) . '</a>' : '' ) . '</div></td>';
+		echo '<td class="fc-hide">' . esc_html( $r['owner_name'] ?: '(deleted user)' ) . '<div class="fc-m">' . ( $r['owner_email'] ? '<a href="mailto:' . esc_attr( $r['owner_email'] ) . '">' . esc_html( $r['owner_email'] ) . '</a>' : '' ) . ( $r['owner_country'] || $r['owner_phone'] ? '<div class="fc-m">' . esc_html( implode( ' · ', array_filter( array( $r['owner_country'], $r['owner_phone'] ) ) ) ) . '</div>' : '' ) . '</div></td>';
 		echo '<td>' . esc_html( date_i18n( 'M j, Y', strtotime( $r['created_at'] ) ) ) . '</td><td>' . esc_html( fpwc_ago( $r['last'] ) ) . '</td>';
 		echo '<td><span class="fc-pill ' . esc_attr( $r['status'] ) . '">' . esc_html( ucfirst( $r['status'] ) ) . '</span></td>';
 		echo '<td class="n fc-hide">' . esc_html( (int) $r['leads'] ) . '</td><td class="n fc-hide">' . esc_html( (int) $r['opps'] ) . '</td><td class="n">' . esc_html( fpwc_money( $r['pipeline'], $r['currency'] ) ) . '</td>';
@@ -186,6 +189,8 @@ function fpwc_detail( $r ) {
 	echo '</div><div class="fc-grid"><div class="fc-card fc-pad"><h2>Owner</h2><div class="fc-kv">';
 	echo '<span>Name</span><div>' . esc_html( $r['owner_name'] ?: '(deleted user)' ) . '</div>';
 	echo '<span>Email</span><div>' . esc_html( $r['owner_email'] ) . '</div>';
+	echo '<span>Phone</span><div>' . esc_html( $r['owner_phone'] ?: 'Not given' ) . '</div>';
+	echo '<span>Country</span><div>' . esc_html( $r['owner_country'] ?: 'Not given' ) . '</div>';
 	echo '<span>Status</span><div><span class="fc-pill ' . esc_attr( $r['status'] ) . '">' . esc_html( ucfirst( $r['status'] ) ) . '</span></div>';
 	echo '<span>Currency</span><div>' . esc_html( $r['currency'] ) . '</div></div>';
 	if ( $r['owner_id'] && get_userdata( (int) $r['owner_id'] ) ) { echo '<p style="margin:16px 0 0"><a class="fc-btn" href="' . esc_url( get_edit_user_link( (int) $r['owner_id'] ) ) . '">Open user profile</a></p>'; }
