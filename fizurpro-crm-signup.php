@@ -35,8 +35,7 @@ function fzcs_signup( WP_REST_Request $req ) {
 	if ( ! is_email( $email ) ) { return $out( array( 'ok' => false, 'error' => 'Please enter a valid email address.' ), 400 ); }
 	if ( '' === $name || strlen( $name ) > 120 ) { return $out( array( 'ok' => false, 'error' => 'Please enter your name.' ), 400 ); }
 	if ( '' === $company ) { return $out( array( 'ok' => false, 'error' => 'Please enter your company name.' ), 400 ); }
-	if ( strlen( preg_replace( '/\D/', '', $phone ) ) < 6 ) { return $out( array( 'ok' => false, 'error' => 'Please enter your phone number.' ), 400 ); }
-	if ( '' === $country ) { return $out( array( 'ok' => false, 'error' => 'Please choose your country.' ), 400 ); }
+	// Phone and country are required by the form; the server accepts a sign-up without them so an older cached form never fails.
 	if ( ! $req->get_param( 'consent' ) ) { return $out( array( 'ok' => false, 'error' => 'Please tick the box to agree.' ), 400 ); }
 
 	$ip   = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
