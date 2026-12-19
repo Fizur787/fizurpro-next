@@ -23,11 +23,13 @@
     e.preventDefault();
     if (!f.name.value.trim()) return show("Please enter your name.");
     if (!f.company.value.trim()) return show("Please enter your company name.");
+    if (f.phone.value.replace(/[^0-9]/g, "").length < 6) return show("Please enter your phone number.");
+    if (!f.country.value) return show("Please choose your country.");
     if (!f.consent.checked) return show("Please tick the box to agree.");
     show("");
     var b = f.querySelector('button[type="submit"]');
     b.disabled = true; b.textContent = "Creating your CRM...";
-    var d = { email: email(), name: f.name.value.trim(), company: f.company.value.trim(), phone: f.phone.value.trim(), team: f.team.value, consent: 1, website: f.website.value };
+    var d = { email: email(), name: f.name.value.trim(), company: f.company.value.trim(), phone: f.phone.value.trim(), country: f.country.value, team: f.team.value, consent: 1, website: f.website.value };
     fetch(f.getAttribute("data-api"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) })
       .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (j) {
