@@ -190,6 +190,7 @@ function fpw_test_ok() {
 }
 function fpw_lead_row( $id, $ws ) {
 	global $wpdb;
+	if ( 0 === (int) $ws ) { $l = function_exists( 'fct_lead' ) ? fct_lead( $id ) : null; return $l ? (array) $l : null; } /* workspace 0 is the team CRM */
 	return $wpdb->get_row( $wpdb->prepare( 'SELECT * FROM ' . fpw_t( 'leads' ) . ' WHERE id = %d AND workspace_id = %d', $id, $ws ), ARRAY_A );
 }
 function fpw_clean_lead( $p, $partial ) {
@@ -457,8 +458,9 @@ function fpw_objs() {
 
 function fpw_rec_rows( $ws, $type ) {
 	global $wpdb;
-	$L    = fpw_t( 'leads' );
-	$rows = $wpdb->get_results( $wpdb->prepare( 'SELECT r.*, l.name lead_name FROM ' . fpw_t( 'records' ) . " r LEFT JOIN $L l ON l.id=r.lead_id AND l.workspace_id=r.workspace_id WHERE r.workspace_id=%d AND r.type=%s ORDER BY r.id DESC LIMIT 500", $ws, $type ), ARRAY_A );
+	$L    = ( 0 === (int) $ws && function_exists( 'fct_L' ) ) ? fct_L() : fpw_t( 'leads' );
+	$on   = 0 === (int) $ws ? 'l.id=r.lead_id' : 'l.id=r.lead_id AND l.workspace_id=r.workspace_id';
+	$rows = $wpdb->get_results( $wpdb->prepare( 'SELECT r.*, l.name lead_name FROM ' . fpw_t( 'records' ) . " r LEFT JOIN $L l ON $on WHERE r.workspace_id=%d AND r.type=%s ORDER BY r.id DESC LIMIT 500", $ws, $type ), ARRAY_A );
 	return array_map( function ( $r ) {
 		$d = json_decode( $r['data'], true );
 		unset( $r['data'] );
@@ -516,7 +518,8 @@ function fpw_run_rules( $ws, $trigger, $lead_id, $name ) {
 		$now  = current_time( 'mysql' );
 		if ( 'note' === ( $r['action'] ?? '' ) ) {
 			if ( ! $lead_id ) { continue; }
-			$wpdb->insert( fpw_t( 'notes' ), array( 'workspace_id' => $ws, 'lead_id' => $lead_id, 'body' => mb_substr( $text, 0, 5000 ), 'created_at' => $now ) );
+			if ( 0 === (int) $ws && class_exists( 'FPC_Core' ) ) { FPC_Core::log( $lead_id, 'note', mb_substr( $text, 0, 5000 ) ); FPC_Core::touch_lead( $lead_id ); }
+			else $wpdb->insert( fpw_t( 'notes' ), array( 'workspace_id' => $ws, 'lead_id' => $lead_id, 'body' => mb_substr( $text, 0, 5000 ), 'created_at' => $now ) );
 		} else {
 			$due = gmdate( 'Y-m-d', strtotime( current_time( 'Y-m-d' ) . ' +' . (int) ( $r['due_days'] ?? 0 ) . ' days' ) );
 			$wpdb->insert( fpw_t( 'tasks' ), array( 'workspace_id' => $ws, 'lead_id' => $lead_id, 'title' => mb_substr( $text, 0, 190 ), 'due_date' => $due, 'done' => 0, 'created_at' => $now ) );

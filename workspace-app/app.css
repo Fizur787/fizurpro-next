@@ -213,6 +213,7 @@ main{padding:10px 8px}
 .dt td.cx input{width:20px;height:20px}
 .dt tr td:not([data-l]):not(.cx):not(.rn){position:absolute;right:10px;top:8px;padding:0}
 .dt tr:has(button) td.nm{padding-right:36px}
+.dt tr td:not([data-l]):not(.cx):not(.rn):has(button+button){position:static;width:auto;justify-content:flex-end;gap:8px;padding:8px 0 0;margin-top:6px;border-top:1px solid #eee}
 .card .dt tr{border-radius:10px;margin:0 12px 8px}
 .pathc{flex-wrap:wrap;gap:10px}.pathc .path{flex-basis:100%}.pathc #mark{width:100%;justify-content:center;height:42px}
 .hf{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
@@ -260,3 +261,6 @@ input,select,textarea{font-size:16px}
 .gw .cols{max-height:220px}
 @media(max-width:1100px){.kpis.k6{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:900px){.kpis.k6{grid-template-columns:1fr 1fr}}
+
+/* Page is loading after a click */
+#app.busy{opacity:.55;pointer-events:none;transition:opacity .15s}

@@ -94,7 +94,6 @@ add_action( 'rest_api_init', function () {
 	$r = function ( $route, $methods, $cb ) {
 		register_rest_route( FCT_NS, $route, array( 'methods' => $methods, 'callback' => $cb, 'permission_callback' => 'fct_ok' ) );
 	};
-	$no = function () { return new WP_Error( 'fct', 'This part is not in the team CRM yet.', array( 'status' => 400 ) ); };
 
 	$r( '/home', 'GET', function () {
 		global $wpdb;
@@ -166,6 +165,8 @@ add_action( 'rest_api_init', function () {
 		$deal = array_intersect_key( $d, array( 'amount' => 1, 'close_date' => 1 ) );
 		if ( 'won' === ( $p['stage'] ?? '' ) && empty( $deal['close_date'] ) ) { $deal['close_date'] = current_time( 'Y-m-d' ); }
 		if ( $deal ) { fct_set_deal( $id, $deal ); }
+		fpw_run_rules( 0, 'lead_created', (int) $id, (string) $p['name'] );
+		if ( 'won' === ( $p['stage'] ?? '' ) ) { fpw_run_rules( 0, 'opp_won', (int) $id, (string) $p['name'] ); }
 		return array( 'id' => $id );
 	} );
 	$r( '/leads/(?P<id>\d+)', 'GET', function ( WP_REST_Request $q ) {
@@ -224,6 +225,7 @@ add_action( 'rest_api_init', function () {
 		$deal = array_intersect_key( $d, array( 'amount' => 1, 'close_date' => 1 ) );
 		if ( isset( $d['stage'] ) && 'won' === $d['stage'] && 'won' !== $l->status && empty( $deal['close_date'] ) ) { $deal['close_date'] = current_time( 'Y-m-d' ); }
 		if ( $deal ) { fct_set_deal( (int) $l->id, $deal ); FPC_Core::touch_lead( $l->id ); }
+		if ( isset( $d['stage'] ) && 'won' === $d['stage'] && 'won' !== $l->status ) { fpw_run_rules( 0, 'opp_won', (int) $l->id, (string) $l->name ); }
 		return array( 'ok' => true );
 	} );
 	$r( '/leads/(?P<id>\d+)', 'DELETE', function ( WP_REST_Request $q ) {
@@ -235,7 +237,9 @@ add_action( 'rest_api_init', function () {
 		$wpdb->delete( FPC_DB::table( 'activities' ), array( 'lead_id' => $id ) );
 		$wpdb->delete( FPC_DB::table( 'appointments' ), array( 'lead_id' => $id ) );
 		$wpdb->delete( fpw_t( 'tasks' ), array( 'workspace_id' => 0, 'lead_id' => $id ) );
-		$wpdb->delete( fpw_t( 'records' ), array( 'workspace_id' => 0, 'lead_id' => $id ) );
+		$wpdb->delete( fpw_t( 'records' ), array( 'workspace_id' => 0, 'type' => 'deal', 'lead_id' => $id ) );
+		$wpdb->update( fpw_t( 'records' ), array( 'lead_id' => 0 ), array( 'workspace_id' => 0, 'lead_id' => $id ) );
+		$wpdb->update( fpw_t( 'cases' ), array( 'lead_id' => 0 ), array( 'workspace_id' => 0, 'lead_id' => $id ) );
 		$wpdb->delete( fct_L(), array( 'id' => $id ) );
 		return array( 'ok' => true );
 	} );
@@ -282,12 +286,76 @@ add_action( 'rest_api_init', function () {
 		$wpdb->delete( fpw_t( 'tasks' ), array( 'id' => (int) $q['id'], 'workspace_id' => 0 ) );
 		return array( 'ok' => true );
 	} );
-	$r( '/cases', 'GET', function () { return array(); } );
-	$r( '/cases', 'POST', $no );
-	$r( '/cases/(?P<id>\d+)', 'POST,DELETE', $no );
-	$r( '/obj/(?P<type>[a-z]+)', 'GET', function () { return array(); } );
-	$r( '/obj/(?P<type>[a-z]+)', 'POST', $no );
-	$r( '/obj/(?P<type>[a-z]+)/(?P<id>\d+)', 'POST,DELETE', $no );
+	/* Cases, campaigns, products, orders and flows: kept in the fpw_ tables under workspace 0. */
+	$case_in = function ( WP_REST_Request $q ) {
+		$d = array();
+		foreach ( array( 'subject' => 190, 'status' => 20, 'priority' => 10, 'origin' => 20 ) as $k => $n ) {
+			if ( null !== $q[ $k ] ) { $d[ $k ] = mb_substr( sanitize_text_field( (string) $q[ $k ] ), 0, $n ); }
+		}
+		if ( isset( $d['status'] ) && ! in_array( $d['status'], array( 'new', 'working', 'escalated', 'closed' ), true ) ) { $d['status'] = 'new'; }
+		if ( isset( $d['priority'] ) && ! in_array( $d['priority'], array( 'low', 'medium', 'high' ), true ) ) { $d['priority'] = 'medium'; }
+		if ( null !== $q['description'] ) { $d['description'] = sanitize_textarea_field( (string) $q['description'] ); }
+		if ( null !== $q['lead_id'] ) { $l = (int) $q['lead_id']; $d['lead_id'] = ( $l && fct_lead( $l ) ) ? $l : 0; }
+		return $d;
+	};
+	$r( '/cases', 'GET', function () {
+		global $wpdb;
+		return $wpdb->get_results( 'SELECT c.*, l.name contact_name FROM ' . fpw_t( 'cases' ) . ' c LEFT JOIN ' . fct_L() . ' l ON l.id=c.lead_id WHERE c.workspace_id=0 ORDER BY c.id DESC LIMIT 500', ARRAY_A );
+	} );
+	$r( '/cases', 'POST', function ( WP_REST_Request $q ) use ( $case_in ) {
+		global $wpdb;
+		$d = $case_in( $q );
+		if ( empty( $d['subject'] ) ) { return new WP_Error( 'fct', 'Please add a subject.', array( 'status' => 400 ) ); }
+		$now = current_time( 'mysql' );
+		$wpdb->insert( fpw_t( 'cases' ), $d + array( 'workspace_id' => 0, 'status' => 'new', 'priority' => 'medium', 'origin' => 'email', 'description' => '', 'lead_id' => 0, 'created_at' => $now, 'updated_at' => $now ) );
+		$id = (int) $wpdb->insert_id;
+		if ( ! empty( $d['lead_id'] ) ) { FPC_Core::log( $d['lead_id'], 'note', 'Case opened: ' . $d['subject'] ); }
+		fpw_run_rules( 0, 'case_created', (int) ( $d['lead_id'] ?? 0 ), $d['subject'] );
+		return array( 'id' => $id );
+	} );
+	$r( '/cases/(?P<id>\d+)', 'POST', function ( WP_REST_Request $q ) use ( $case_in ) {
+		global $wpdb;
+		$d = $case_in( $q );
+		if ( isset( $d['subject'] ) && '' === $d['subject'] ) { unset( $d['subject'] ); }
+		$d['updated_at'] = current_time( 'mysql' );
+		$wpdb->update( fpw_t( 'cases' ), $d, array( 'id' => (int) $q['id'], 'workspace_id' => 0 ) );
+		return array( 'ok' => true );
+	} );
+	$r( '/cases/(?P<id>\d+)', 'DELETE', function ( WP_REST_Request $q ) {
+		global $wpdb;
+		$wpdb->delete( fpw_t( 'cases' ), array( 'id' => (int) $q['id'], 'workspace_id' => 0 ) );
+		return array( 'ok' => true );
+	} );
+	$ty = '(?P<type>campaigns|products|orders|rules)';
+	$r( '/obj/' . $ty, 'GET', function ( WP_REST_Request $q ) { return fpw_rec_rows( 0, $q['type'] ); } );
+	$r( '/obj/' . $ty, 'POST', function ( WP_REST_Request $q ) {
+		global $wpdb;
+		$t = $q['type'];
+		$d = fpw_rec_clean( $t, $q->get_params(), 0, null );
+		if ( is_wp_error( $d ) ) { return $d; }
+		$now = current_time( 'mysql' );
+		$wpdb->insert( fpw_t( 'records' ), array( 'workspace_id' => 0, 'type' => $t, 'lead_id' => (int) ( $d['lead_id'] ?? 0 ), 'data' => wp_json_encode( $d ), 'created_at' => $now, 'updated_at' => $now ) );
+		$id = (int) $wpdb->insert_id;
+		if ( 'orders' === $t && 'activated' === $d['status'] ) { fpw_run_rules( 0, 'order_activated', (int) $d['lead_id'], 'Order ' . str_pad( (string) $id, 5, '0', STR_PAD_LEFT ) ); }
+		return array( 'id' => $id );
+	} );
+	$r( '/obj/' . $ty . '/(?P<id>\d+)', 'POST', function ( WP_REST_Request $q ) {
+		global $wpdb;
+		$t   = $q['type'];
+		$row = fpw_rec_get( 0, $t, (int) $q['id'] );
+		if ( ! $row ) { return new WP_Error( 'fct', 'Not found.', array( 'status' => 404 ) ); }
+		$old = json_decode( $row['data'], true );
+		$d   = fpw_rec_clean( $t, $q->get_params(), 0, is_array( $old ) ? $old : array() );
+		if ( is_wp_error( $d ) ) { return $d; }
+		$wpdb->update( fpw_t( 'records' ), array( 'lead_id' => (int) ( $d['lead_id'] ?? 0 ), 'data' => wp_json_encode( $d ), 'updated_at' => current_time( 'mysql' ) ), array( 'id' => $row['id'] ) );
+		if ( 'orders' === $t && 'activated' === $d['status'] && 'activated' !== ( $old['status'] ?? '' ) ) { fpw_run_rules( 0, 'order_activated', (int) $d['lead_id'], 'Order ' . str_pad( (string) $row['id'], 5, '0', STR_PAD_LEFT ) ); }
+		return array( 'ok' => true );
+	} );
+	$r( '/obj/' . $ty . '/(?P<id>\d+)', 'DELETE', function ( WP_REST_Request $q ) {
+		global $wpdb;
+		$wpdb->delete( fpw_t( 'records' ), array( 'id' => (int) $q['id'], 'workspace_id' => 0, 'type' => $q['type'] ) );
+		return array( 'ok' => true );
+	} );
 } );
 
 /* The /workspace/ app at /crm/, pointed at the team data. */
@@ -296,7 +364,7 @@ function fct_render() {
 	fpw_render( array(
 		'api'    => esc_url_raw( rest_url( FCT_NS ) ),
 		'testws' => false,
-		'objs'   => array(),
+		'objs'   => fpw_objs(),
 		'team'   => true,
 		'uid'    => get_current_user_id(),
 		'users'  => fct_users(),
