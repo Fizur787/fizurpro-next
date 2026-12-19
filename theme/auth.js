@@ -16,6 +16,20 @@
     f.querySelectorAll("[data-email]").forEach(function (e) { e.textContent = email(); });
     step(2);
   }
+  function code() { var o = f.country.options[f.country.selectedIndex]; return (o && o.getAttribute("data-code")) || ""; }
+  function local() {
+    var d = f.phone.value.replace(/[^0-9]/g, ""), c = code().replace("+", "");
+    if (c && d.indexOf(c) === 0 && d.length > c.length + 6) d = d.slice(c.length); // typed with the country code
+    if (c !== "39" && d.charAt(0) === "0") d = d.slice(1); // drop the trunk 0
+    return d;
+  }
+  var cc = f.querySelector("[data-cc]");
+  f.country.addEventListener("change", function () {
+    cc.textContent = code() || "+ code";
+    cc.classList.toggle("on", !!code());
+    f.phone.placeholder = code() ? "Phone number" : "Choose a country first";
+    if (code()) f.phone.focus();
+  });
   f.querySelector("[data-next]").addEventListener("click", next);
   f.email.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); next(); } });
   f.querySelector("[data-back]").addEventListener("click", function () { show(""); step(1); });
@@ -23,11 +37,13 @@
     e.preventDefault();
     if (!f.name.value.trim()) return show("Please enter your name.");
     if (!f.company.value.trim()) return show("Please enter your company name.");
+    if (!f.country.value) return show("Please choose your country.");
+    if (local().length < 5) return show("Please enter your phone number.");
     if (!f.consent.checked) return show("Please tick the box to agree.");
     show("");
     var b = f.querySelector('button[type="submit"]');
     b.disabled = true; b.textContent = "Creating your CRM...";
-    var d = { email: email(), name: f.name.value.trim(), company: f.company.value.trim(), phone: f.phone.value.trim(), team: f.team.value, consent: 1, website: f.website.value };
+    var d = { email: email(), name: f.name.value.trim(), company: f.company.value.trim(), phone: code() + " " + local(), country: f.country.value, team: f.team.value, consent: 1, website: f.website.value };
     fetch(f.getAttribute("data-api"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) })
       .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
       .then(function (j) {

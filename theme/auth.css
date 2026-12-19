@@ -80,3 +80,6 @@
 .au-eye:hover{background:#f3f3f3;color:#181818}.au-eye:focus-visible{outline:2px solid #0176d3}
 .au-eye svg{width:20px;height:20px;fill:currentColor}.au-eye .au-ec{display:none}
 .au-eye[aria-pressed=true] .au-eo{display:none}.au-eye[aria-pressed=true] .au-ec{display:block}
+.au-ph{display:flex;gap:8px;margin-top:6px}.au-card .au-ph input[type=tel]{margin-top:0;flex:1;min-width:0}
+.au-cc{flex:none;display:flex;align-items:center;justify-content:center;min-width:72px;padding:0 12px;border:1px solid #747474;border-radius:6px;background:#f3f3f3;color:#706e6b;font:500 15px Inter,system-ui,sans-serif}
+.au-cc.on{color:#181818;background:#fff}
