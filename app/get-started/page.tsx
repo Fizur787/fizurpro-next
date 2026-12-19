@@ -26,8 +26,8 @@ export default function GetStarted() {
 <h1>Tell us about your business</h1>
 <label>Full name<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
 <label>Company<input type="text" name="company" autocomplete="organization" maxlength="190" required></label>
-<div class="au-2"><label>Phone number<input type="tel" name="phone" autocomplete="tel" maxlength="40" placeholder="+880 1XXX XXXXXX" required></label>
-<label>Country<select name="country" autocomplete="country-name" required><option value="">Choose</option>${countryOptions()}</select></label></div>
+<label>Country<select name="country" autocomplete="country-name" required><option value="" data-code="">Choose your country</option>${countryOptions()}</select></label>
+<label>Phone number<div class="au-ph"><span class="au-cc" data-cc aria-label="Country code">+ code</span><input type="tel" name="phone" autocomplete="tel-national" inputmode="tel" maxlength="20" placeholder="Choose a country first" required></div></label>
 <label>Team size<select name="team"><option value="">Choose</option><option>Just me</option><option>2-5</option><option>6-20</option><option>21-100</option><option>100+</option></select></label>
 <input class="au-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="au-chk"><input type="checkbox" name="consent" value="1"> <span>I agree to the <a href="${BP}/terms/" target="_blank">Terms</a> and <a href="${BP}/privacy-policy/" target="_blank">Privacy Policy</a>.</span></label>
