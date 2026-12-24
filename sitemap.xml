@@ -51,6 +51,11 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://fizurpro.com/services/ai-agents-chatbots/</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://fizurpro.com/services/ai-seo/</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>

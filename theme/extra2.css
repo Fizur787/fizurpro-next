@@ -46,3 +46,18 @@ html[data-theme=light] .sf-desc{color:#404145}
 html[data-theme=light] .sf-soc a{border-color:#dadbdd;color:#222325}
 html[data-theme=light] .sf-col a{color:#404145}
 html[data-theme=light] .sf-bot{border-top-color:#e4e5e7;color:#404145}
+
+/* ===== Homepage: AI services first ===== */
+.hero .sub{color:#dbe3f0;text-shadow:0 1px 14px rgba(3,6,14,.95),0 0 4px rgba(3,6,14,.8)}
+.hx-safe{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:18px 0 0;font-size:14px;color:#dbe3f0;text-shadow:0 1px 12px rgba(3,6,14,.95)}
+.hx-safe span::before{content:"\2713";margin-right:7px;color:#22d3ee;font-weight:700}
+.hx-safe a{text-decoration:underline;text-underline-offset:4px}
+.hx-tools{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:28px}
+.hx-tools b{font-family:Sora,sans-serif;font-weight:500;font-size:14px;margin-right:6px;opacity:.75}
+.hx-tools span{padding:8px 14px;border-radius:999px;border:1px solid rgba(129,140,248,.28);font-size:14px}
+.hx-ask{display:grid;gap:36px;grid-template-columns:1fr}
+.hx-ask h2{font-family:Sora,sans-serif;font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1.14;margin:18px 0 12px}
+.hx-ask>div>p{margin:0 0 18px;opacity:.7;line-height:1.65}
+.hx-ask .fz-form textarea{min-height:110px}
+@media(min-width:960px){.hx-ask{grid-template-columns:.9fr 1.1fr;align-items:center}}
+html[data-theme=light] .hx-tools span{border-color:rgba(0,0,0,.12)}
