@@ -7665,5 +7665,1201 @@
         "inLanguage": "en"
       }
     ]
+  },
+  "services__pest-control-seo": {
+    "title": "Pest Control SEO Services for US Companies | FizurPro",
+    "description": "SEO for US pest control companies: pages for each pest and service area, Google Maps, reviews and fast follow-up on every call and form. Get a free check.",
+    "canonical": "https://fizurpro.com/services/pest-control-seo/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Pest Control SEO Services for US Companies | FizurPro",
+      "description": "SEO for US pest control companies: pages for each pest and service area, Google Maps, reviews and fast follow-up on every call and form. Get a free check.",
+      "url": "https://fizurpro.com/services/pest-control-seo/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/pest-control-seo/#service",
+            "name": "Pest Control SEO",
+            "serviceType": "SEO for pest control companies",
+            "description": "SEO for US pest control companies: pages for each pest and service area, Google Maps, reviews and fast follow-up on every call and form. Get a free check.",
+            "url": "https://fizurpro.com/services/pest-control-seo/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/pest-control-seo/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is pest control SEO?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is the work that helps a pest control company appear when people nearby search for help with a pest, in Google Maps, the normal results and AI answers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does SEO take?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Technical fixes can be picked up within days or weeks. Rankings for competitive searches usually take months, so we agree on what to check each month before we start."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you guarantee the first page of Google?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Nobody can honestly guarantee that. We improve the things that decide it and show you what changed each month."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need a page for every city?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Only for cities you really serve and can say something true about. Copied city pages with a different name on each one can hurt your site."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are you based in the US?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FizurPro is based in Dhaka, Bangladesh, and we work online with US companies. We agree on call times that suit your working day."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Pest control SEO",
+                "item": "https://fizurpro.com/services/pest-control-seo/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/pest-control-seo/#webpage",
+        "url": "https://fizurpro.com/services/pest-control-seo/",
+        "name": "Pest Control SEO Services for US Companies | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "services__healthcare-seo": {
+    "title": "Healthcare SEO Services for US Practices | FizurPro",
+    "description": "SEO for US medical practices and clinics: pages for each condition and treatment, doctor profiles, Google Maps and booking tracking, reviewed by your team.",
+    "canonical": "https://fizurpro.com/services/healthcare-seo/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Healthcare SEO Services for US Practices | FizurPro",
+      "description": "SEO for US medical practices and clinics: pages for each condition and treatment, doctor profiles, Google Maps and booking tracking, reviewed by your team.",
+      "url": "https://fizurpro.com/services/healthcare-seo/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/healthcare-seo/#service",
+            "name": "Healthcare SEO",
+            "serviceType": "SEO for medical practices and clinics",
+            "description": "SEO for US medical practices and clinics: pages for each condition and treatment, doctor profiles, Google Maps and booking tracking, reviewed by your team.",
+            "url": "https://fizurpro.com/services/healthcare-seo/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/healthcare-seo/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is healthcare SEO?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is the work that helps a medical practice appear when patients search for a treatment, a condition or a doctor nearby, in Google and in AI answers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who writes the medical content?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We draft it from sources your team accepts, and your clinician approves it. Nothing medical goes live without that approval."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does SEO take?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Technical fixes can be picked up within days or weeks. Rankings for competitive searches usually take months, so we agree on what to check each month before we start."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you guarantee the first page of Google?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Nobody can honestly guarantee that, and health searches are held to a higher standard. We improve the pages, the proof and the technical side."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are you based in the US?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FizurPro is based in Dhaka, Bangladesh, and we work online with US companies. We agree on call times that suit your working day."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Healthcare SEO",
+                "item": "https://fizurpro.com/services/healthcare-seo/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/healthcare-seo/#webpage",
+        "url": "https://fizurpro.com/services/healthcare-seo/",
+        "name": "Healthcare SEO Services for US Practices | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "services__dental-seo": {
+    "title": "Dental SEO Services for US Practices | FizurPro",
+    "description": "SEO for US dentists: pages for implants, aligners and emergency visits, Google Maps, honest reviews and tracking of new patient calls. Get a free check.",
+    "canonical": "https://fizurpro.com/services/dental-seo/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Dental SEO Services for US Practices | FizurPro",
+      "description": "SEO for US dentists: pages for implants, aligners and emergency visits, Google Maps, honest reviews and tracking of new patient calls. Get a free check.",
+      "url": "https://fizurpro.com/services/dental-seo/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/dental-seo/#service",
+            "name": "Dental SEO",
+            "serviceType": "SEO for dental practices",
+            "description": "SEO for US dentists: pages for implants, aligners and emergency visits, Google Maps, honest reviews and tracking of new patient calls. Get a free check.",
+            "url": "https://fizurpro.com/services/dental-seo/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/dental-seo/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is dental SEO?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is the work that helps a dental practice appear when people nearby search for a dentist or a treatment, in Google Maps, the normal results and AI answers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which treatments should we start with?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Start with the ones you want more of and have time for. We compare their value with how hard the searches are, then agree on the first three."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does SEO take?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Technical fixes can be picked up within days or weeks. Rankings for competitive searches usually take months, so we agree on what to check each month before we start."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you guarantee the first page of Google?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Nobody can honestly guarantee that. We improve what decides it and show you what changed each month."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are you based in the US?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FizurPro is based in Dhaka, Bangladesh, and we work online with US companies. We agree on call times that suit your working day."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Dental SEO",
+                "item": "https://fizurpro.com/services/dental-seo/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/dental-seo/#webpage",
+        "url": "https://fizurpro.com/services/dental-seo/",
+        "name": "Dental SEO Services for US Practices | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "services__roofing-seo": {
+    "title": "Roofing SEO Services for US Contractors | FizurPro",
+    "description": "SEO for US roofers: repair, replacement and storm damage pages, project galleries, Google Maps, reviews and quick follow-up on estimates. Get a free check.",
+    "canonical": "https://fizurpro.com/services/roofing-seo/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Roofing SEO Services for US Contractors | FizurPro",
+      "description": "SEO for US roofers: repair, replacement and storm damage pages, project galleries, Google Maps, reviews and quick follow-up on estimates. Get a free check.",
+      "url": "https://fizurpro.com/services/roofing-seo/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/roofing-seo/#service",
+            "name": "Roofing SEO",
+            "serviceType": "SEO for roofing companies",
+            "description": "SEO for US roofers: repair, replacement and storm damage pages, project galleries, Google Maps, reviews and quick follow-up on estimates. Get a free check.",
+            "url": "https://fizurpro.com/services/roofing-seo/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/roofing-seo/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is roofing SEO?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is the work that helps a roofing company appear when homeowners nearby search for repair, replacement or storm damage help, in Google Maps, the normal results and AI answers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is SEO or Google Ads better for roofers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ads can bring calls sooner, and you pay for each click. SEO takes longer and keeps working after a page is published. Many roofers use ads for urgent jobs while SEO grows."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does SEO take?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Technical fixes can be picked up within days or weeks. Rankings for competitive searches usually take months, so we agree on what to check each month before we start."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you guarantee the first page of Google?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Nobody can honestly guarantee that. We improve what decides it and show you what changed each month."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are you based in the US?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FizurPro is based in Dhaka, Bangladesh, and we work online with US companies. We agree on call times that suit your working day."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Roofing SEO",
+                "item": "https://fizurpro.com/services/roofing-seo/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/roofing-seo/#webpage",
+        "url": "https://fizurpro.com/services/roofing-seo/",
+        "name": "Roofing SEO Services for US Contractors | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }
