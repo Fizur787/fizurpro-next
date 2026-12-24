@@ -13,13 +13,14 @@ export const robotsMeta: Metadata["robots"] = INDEXABLE
   : { index: false, follow: false };
 
 const short = (s: string, n = 155) => (s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "").replace(/[.,;:!?]+$/, "") + "…");
+const absCover = (p: WPPost) => cover(p, "large").replace(/^\//, `${SITE}/`);
 const postUrl = (p: WPPost) => `${SITE}/${p.slug}/`;
 
 export async function postMeta(p: WPPost): Promise<Metadata> {
   const title = plain(p.title.rendered);
   const seo = await getPostSeo(p.link);
   const description = seo.description || short(plain(p.excerpt.rendered));
-  const img = cover(p, "large") || meta.home?.og?.image; // live theme falls back to the site share image
+  const img = absCover(p) || meta.home?.og?.image; // live theme falls back to the site share image
   return {
     title: { absolute: seo.title || `${title} | FizurPro` },
     description,
@@ -34,7 +35,7 @@ export async function postMeta(p: WPPost): Promise<Metadata> {
 export function postLd(p: WPPost) {
   const title = plain(p.title.rendered);
   const url = postUrl(p);
-  const img = cover(p, "large");
+  const img = absCover(p);
   return [
     meta._postLd,
     { "@context": "https://schema.org", "@type": "BlogPosting", "@id": `${url}#article`, headline: title, url,

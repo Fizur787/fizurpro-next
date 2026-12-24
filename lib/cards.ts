@@ -3,7 +3,13 @@ import { BP } from "./theme";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 export const readMins = (p: WPPost) => Math.max(1, Math.round(plain(p.content.rendered).split(/\s+/).length / 220));
+/** Two uploaded article pictures were saved with empty boxes instead of letters. These replace them until the uploads are fixed. */
+const COVER_FIX: Record<string, string> = {
+  "copilot-studio-agents-lose-old-defender-blocking": "copilot-studio.jpg",
+  "deepmind-adds-a-security-guard-to-ai-agents": "deepmind-guard.jpg",
+};
 export const cover = (p: WPPost, size = "large") => {
+  if (COVER_FIX[p.slug]) return `${BP}/theme/covers/${COVER_FIX[p.slug]}`;
   const m = p._embedded?.["wp:featuredmedia"]?.[0];
   return m?.media_details?.sizes?.[size]?.source_url || m?.source_url || "";
 };
