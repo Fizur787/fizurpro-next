@@ -166,3 +166,4 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
 /* Home sits in the middle of the bar */
 @media(min-width:1040px){.nav .nav-links{position:absolute;left:calc(50% + 7px);transform:translateX(-50%);margin:0;white-space:nowrap}}
 @media(min-width:1300px){.nav .nav-links{gap:3px}.nav .nav-links>a,.nav .nav-links>.nd>a{padding-left:11px;padding-right:11px}}
+@media(min-width:1040px){.nav .nav-actions{margin-left:auto}}
