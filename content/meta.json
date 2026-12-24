@@ -3407,14 +3407,14 @@
     ]
   },
   "services__website-development-seo": {
-    "title": "WordPress Website Development & Technical SEO | FizurPro",
-    "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+    "title": "Website Development & SEO for Local Businesses | FizurPro",
+    "description": "Your website, SEO, AI chatbot and lead follow-up built as one system for clinics, salons, restaurants and home services. Book a free call.",
     "canonical": "https://fizurpro.com/services/website-development-seo/",
     "og": {
       "type": "website",
       "site_name": "FizurPro",
-      "title": "WordPress Website Development & Technical SEO | FizurPro",
-      "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+      "title": "Website Development & SEO for Local Businesses | FizurPro",
+      "description": "Your website, SEO, AI chatbot and lead follow-up built as one system for clinics, salons, restaurants and home services. Book a free call.",
       "url": "https://fizurpro.com/services/website-development-seo/",
       "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
       "image:width": "1200",
@@ -3609,7 +3609,7 @@
             "@id": "https://fizurpro.com/services/website-development-seo/#service",
             "name": "Website Development & SEO",
             "serviceType": "WordPress website development and technical SEO",
-            "description": "WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.",
+            "description": "Your website, SEO, AI chatbot and lead follow-up built as one system for clinics, salons, restaurants and home services. Book a free call.",
             "url": "https://fizurpro.com/services/website-development-seo/",
             "provider": {
               "@id": "https://fizurpro.com/#organization"
@@ -3625,6 +3625,30 @@
             "@type": "FAQPage",
             "@id": "https://fizurpro.com/services/website-development-seo/#faq",
             "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What does a local business website need?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Clear services and prices, a way to book or ask, your location and hours, and tracking that shows which visits became customers."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will ChatGPT or Google's AI recommend my business?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nobody can guarantee that. Clear answers on your pages, accurate business details and mentions of your name on other sites make it easier for them to find you."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I order only the website?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You can add the chatbot, CRM and follow-up later."
+                }
+              },
               {
                 "@type": "Question",
                 "name": "Can you guarantee search rankings?",
@@ -3689,7 +3713,7 @@
         "@type": "WebPage",
         "@id": "https://fizurpro.com/services/website-development-seo/#webpage",
         "url": "https://fizurpro.com/services/website-development-seo/",
-        "name": "WordPress Website Development & Technical SEO | FizurPro",
+        "name": "Website Development & SEO for Local Businesses | FizurPro",
         "isPartOf": {
           "@id": "https://fizurpro.com/#website"
         },
