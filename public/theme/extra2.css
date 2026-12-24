@@ -162,3 +162,7 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
 [data-theme=light] .f-panel .bars+.chip{color:#fff}
 /* desktop menu order: search sits between Home and Insights */
 @media(min-width:900px){.nav .nav-links .srch-btn{margin:0 2px;flex:none}.nav .nav-actions+.acct-btn{margin-left:10px}}
+@media(min-width:900px){.nav .nav-links{align-items:center}}
+/* Home sits in the middle of the bar */
+@media(min-width:1040px){.nav .nav-links{position:absolute;left:calc(50% + 7px);transform:translateX(-50%);margin:0;white-space:nowrap}}
+@media(min-width:1300px){.nav .nav-links{gap:3px}.nav .nav-links>a,.nav .nav-links>.nd>a{padding-left:11px;padding-right:11px}}
