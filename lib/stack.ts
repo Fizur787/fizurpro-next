@@ -18,6 +18,12 @@ const I: Record<string, string> = {
 const svg = (k: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
 
 const ITEMS: Item[] = [
+  { key: "ai", name: "AI Automation", bar: "AI workflows that work while you sleep",
+    title: "Give every lead an <em>instant, smart reply</em>",
+    text: "n8n, Python and OpenAI workflows that capture leads, update your CRM, reply on WhatsApp and email, and hand you only what needs a human.",
+    cta: "Explore AI Automation", href: "/services/ai-workflow-automation/", icon: "ai", bg: "linear-gradient(120deg,#1e1b4b 0%,#4338ca 55%,#0891b2 100%)",
+    mock: { head: "FizurPro CRM", who: "New lead", sub: "From website form", rows: [["Lead score", "High intent"], ["Source", "Google search"]], meter: "Workflow steps done",
+      next: "Next best action", acts: [["Send AI reply", "Within 1 minute"], ["Book discovery call", "Calendar link"]], btn: "Send reply" } },
   { key: "web", name: "Websites &amp; SEO", bar: "Websites that turn visitors into booked calls",
     title: "Websites built to <em>win clients</em>, not just look good",
     text: "Fast, search-ready websites with booking, forms and tracking wired in from day one, so every visit has a clear next step.",
@@ -42,12 +48,6 @@ const ITEMS: Item[] = [
     cta: "Explore Project Management", href: "/services/project-management-project-controls/", icon: "pm", bg: "linear-gradient(120deg,#042f2e 0%,#0f766e 55%,#0e7490 100%)",
     mock: { head: "Schedule", who: "Rollout plan", sub: "P6 baseline set", rows: [["Critical path", "Tracked"], ["Next milestone", "Site handover"]], meter: "Progress vs plan",
       next: "This week", acts: [["Update progress", "Field teams"], ["Send status report", "Client"]], btn: "Send report" } },
-  { key: "ai", name: "AI Automation", bar: "AI workflows that work while you sleep",
-    title: "Give every lead an <em>instant, smart reply</em>",
-    text: "n8n, Python and OpenAI workflows that capture leads, update your CRM, reply on WhatsApp and email, and hand you only what needs a human.",
-    cta: "Explore AI Automation", href: "/services/ai-workflow-automation/", icon: "ai", bg: "linear-gradient(120deg,#1e1b4b 0%,#4338ca 55%,#0891b2 100%)",
-    mock: { head: "FizurPro CRM", who: "New lead", sub: "From website form", rows: [["Lead score", "High intent"], ["Source", "Google search"]], meter: "Workflow steps done",
-      next: "Next best action", acts: [["Send AI reply", "Within 1 minute"], ["Book discovery call", "Calendar link"]], btn: "Send reply" } },
 ];
 
 export function stackHtml() {

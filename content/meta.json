@@ -163,6 +163,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -322,6 +330,61 @@
               },
               "description": "Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.",
               "serviceType": "AWS, Windows Server and systems integration"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://fizurpro.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does an AI automation agency do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We connect the apps you already use and let software do the repeated steps: answering new leads, updating your CRM, sending follow-ups and building reports. AI reads and writes text where a fixed rule is not enough."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does AI automation cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on how many apps are connected, how much logic is involved and whether AI is needed. You get a fixed quote in writing after a free call, before any work starts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which tools can you connect?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most tools with an API, a webhook or an n8n connection, such as Google Sheets, Gmail, Slack, Shopify, WooCommerce and many CRMs. We check your list on the first call."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I own the workflows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Workflows, accounts and keys stay in your name, and you get documentation, so you can keep running them without us."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data safe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each workflow gets only the access it needs. If your data should stay on your own server, we can run n8n there."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you work with companies in the US?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We work online from Dhaka, Bangladesh, with clients in the US, UK and UAE, and we agree on call times that suit your day."
             }
           }
         ]
@@ -487,6 +550,14 @@
                 "@type": "Service",
                 "name": "AI Video Ads",
                 "url": "https://fizurpro.com/services/ai-video-ads/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Agents and Chatbots",
+                "url": "https://fizurpro.com/services/ai-agents-chatbots/"
               }
             },
             {
@@ -687,6 +758,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -950,6 +1029,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -1268,6 +1355,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -1502,6 +1597,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -1685,6 +1788,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -1913,6 +2024,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -2129,6 +2248,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -2364,6 +2491,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -2688,6 +2823,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -2976,6 +3119,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -3276,6 +3427,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -3564,6 +3723,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -3888,6 +4055,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -4192,6 +4367,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -4508,6 +4691,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -4804,6 +4995,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -5112,6 +5311,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -5408,6 +5615,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -5716,6 +5931,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -6012,6 +6235,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -6320,6 +6551,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -6616,6 +6855,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -6924,6 +7171,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -7220,6 +7475,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -7528,6 +7791,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -7824,6 +8095,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -8137,6 +8416,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -8438,6 +8725,14 @@
                     "@type": "Service",
                     "name": "AI Video Ads",
                     "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
                   }
                 },
                 {
@@ -8751,6 +9046,14 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
                     "name": "AI Voice Agents",
                     "url": "https://fizurpro.com/services/ai-voice-agents/"
                   }
@@ -8884,6 +9187,324 @@
         "@id": "https://fizurpro.com/services/roofing-seo/#webpage",
         "url": "https://fizurpro.com/services/roofing-seo/",
         "name": "Roofing SEO Services for US Contractors | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "services__ai-agents-chatbots": {
+    "title": "AI Agent & Chatbot Development Services | FizurPro",
+    "description": "AI agents and chatbots that answer from your own content, qualify leads and update your tools, with a person for the hard ones. Fixed quote after a free call.",
+    "canonical": "https://fizurpro.com/services/ai-agents-chatbots/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "AI Agent & Chatbot Development Services | FizurPro",
+      "description": "AI agents and chatbots that answer from your own content, qualify leads and update your tools, with a person for the hard ones. Fixed quote after a free call.",
+      "url": "https://fizurpro.com/services/ai-agents-chatbots/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/ai-agents-chatbots/#service",
+            "name": "AI Agent and Chatbot Development",
+            "serviceType": "AI agent and chatbot development",
+            "description": "AI agents and chatbots that answer from your own content, qualify leads and update your tools, with a person for the hard ones. Fixed quote after a free call.",
+            "url": "https://fizurpro.com/services/ai-agents-chatbots/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/ai-agents-chatbots/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does an AI agent or chatbot cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on how many tasks it handles, which tools it connects to and how much content it answers from. You get a fixed quote in writing after a free call. The AI and chat tools you use are paid by you directly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a chatbot and an AI agent?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A chatbot answers questions. An AI agent can also take a step, such as saving a lead in your CRM, checking an order or booking a call. Many businesses start with a chatbot and add actions later."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will it make things up?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We lower that risk by letting it answer only from the content you approve, telling it to say when it does not know, and testing it with real questions before launch. No AI is perfect, so important answers can go to a person first."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which AI model do you use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We choose with you, based on quality, cost and where your data may be stored. OpenAI, Claude and Gemini are common choices, and we can switch later."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can it work with the tools I already use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Usually, yes, when the tool has an API, a webhook or an n8n connection. We check your tools on the first call."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is my customer data safe?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The agent only gets the data it needs for its job. Accounts and keys stay yours, and we agree in writing what is stored and for how long. For health or payment data, your compliance adviser should check the setup."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "AI agents and chatbots",
+                "item": "https://fizurpro.com/services/ai-agents-chatbots/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/ai-agents-chatbots/#webpage",
+        "url": "https://fizurpro.com/services/ai-agents-chatbots/",
+        "name": "AI Agent & Chatbot Development Services | FizurPro",
         "isPartOf": {
           "@id": "https://fizurpro.com/#website"
         },
