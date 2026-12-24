@@ -125,3 +125,47 @@ html[data-theme=light] .fs2 mark{color:#4338ca}
 html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=true]{background:#eef2ff}
 @media(max-width:640px){.fs2{width:calc(100vw - 20px);margin-top:10px;max-height:calc(100dvh - 20px);border-radius:18px}}
 @media(min-width:1300px){.nav .nav-links{left:calc(50% - 50px)}}
+/* Homepage hero: grow with its content, so the headline never slides under the header on phones or short laptop screens */
+.hero{height:auto;min-height:max(620px,100svh)}
+@media(max-width:759px){
+  .hero{padding:104px 20px 104px}
+  .hero .sub span{display:inline}
+  .hero .sub{text-wrap:balance}
+  .hero .hx-safe{margin-top:4px}
+  .hero .hx-safe a{padding:6px 0}
+  .hero .feats{margin-top:6px}
+  .hero .rule{display:none}
+}
+
+/* Homepage phone check, Dec 25 */
+@media(max-width:640px){
+  /* the four process cards keep one height; the labels in the workflow map no longer overlap */
+  .dm-map .dm-node{font-size:11px;padding:7px 7px;gap:5px}
+  .dm-map .dm-node svg{width:14px;height:14px}
+  .dm-map .dm-node.ok{left:34%!important}
+  .dm-map .dm-node.ai{left:auto!important;right:1%}
+  /* the CRM tour keeps one height, so the page below does not jump when the tab changes */
+  .fcrm .fcrm-panes{display:grid;min-height:470px}
+  .fcrm #fcrm-p-video{display:grid;align-content:center}
+  .fcrm #fcrm-p-video .fcrm-frame:not(.has-v){aspect-ratio:4/3.4;width:100%}
+  .fcrm .fcrm-link{padding:12px 6px}
+  .hero .hfoot #foot1{max-width:230px;margin:0 auto;text-wrap:balance}
+  body .fs-who small,body .axis span{font-size:11px}
+  .sd-head .sd-glow{inset:-50px 0}
+}
+/* phones: the chat button becomes a round icon so it stops covering text */
+@media(max-width:520px){
+  body #fzai-btn{width:52px;padding:0;gap:0;justify-content:center}
+  body #fzai-btn>span:not(.fzai-spark){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+@media(max-width:375px){.dm-map .dm-node.ok svg,.dm-map .dm-node.gate svg{display:none}}
+[data-theme=light] .f-panel .bars+.chip{color:#fff}
+/* desktop menu order: search sits between Home and Insights */
+@media(min-width:900px){.nav .nav-links .srch-btn{margin:0 2px;flex:none}.nav .nav-actions+.acct-btn{margin-left:10px}}
+@media(min-width:900px){.nav .nav-links{align-items:center}}
+/* Home sits in the middle of the bar */
+@media(min-width:1040px){.nav .nav-links{position:absolute;left:calc(50% + 7px);transform:translateX(-50%);margin:0;white-space:nowrap}}
+@media(min-width:1300px){.nav .nav-links{gap:3px}.nav .nav-links>a,.nav .nav-links>.nd>a{padding-left:11px;padding-right:11px}}
+@media(min-width:1040px){.nav .nav-actions{margin-left:auto}}
+/* drop-downs line up with the bar, clear of the scrollbar */
+@media(min-width:1040px){.nav .nav-links .mega{left:calc(50% - 7px);width:min(1240px,calc(100vw - 40px))}}
