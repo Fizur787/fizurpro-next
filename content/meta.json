@@ -6457,5 +6457,911 @@
         "inLanguage": "en"
       }
     ]
+  },
+  "services__clinic-website-design": {
+    "title": "Clinic Website Design & SEO | FizurPro",
+    "description": "Clinic websites with treatment pages, clear prices, booking requests and reminders, built so patients find you, trust you and book. Get a fixed quote.",
+    "canonical": "https://fizurpro.com/services/clinic-website-design/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Clinic Website Design & SEO | FizurPro",
+      "description": "Clinic websites with treatment pages, clear prices, booking requests and reminders, built so patients find you, trust you and book. Get a fixed quote.",
+      "url": "https://fizurpro.com/services/clinic-website-design/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/clinic-website-design/#service",
+            "name": "Clinic Website Design & SEO",
+            "serviceType": "Website design and SEO for clinics",
+            "description": "Clinic websites with treatment pages, clear prices, booking requests and reminders, built so patients find you, trust you and book. Get a fixed quote.",
+            "url": "https://fizurpro.com/services/clinic-website-design/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/clinic-website-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does a clinic website cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on how many treatments you list and which tools we connect. You get a fixed quote in writing after a free call, before any work starts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can patients book online?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We connect the booking tool you already use, or add a request form that your front desk confirms."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will the website store patient records?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Medical details stay in your own patient system. The website collects only what is needed to arrange a visit."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is the website HIPAA compliant?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A website alone cannot make a clinic compliant. In the US, tools that handle patient information need a signed agreement with your clinic, and your compliance adviser should check the setup. We plan the forms, chat and tracking around that."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can the chatbot give medical advice?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. It answers questions about your services, prices and hours, and passes anything medical to your staff."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Clinic websites",
+                "item": "https://fizurpro.com/services/clinic-website-design/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/clinic-website-design/#webpage",
+        "url": "https://fizurpro.com/services/clinic-website-design/",
+        "name": "Clinic Website Design & SEO | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "services__salon-website-design": {
+    "title": "Salon & Barber Website Design | FizurPro",
+    "description": "Websites for hair, beauty, lash and barber businesses: price list, gallery, booking and automatic reminders, built from your own photos. Get a fixed quote.",
+    "canonical": "https://fizurpro.com/services/salon-website-design/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Salon & Barber Website Design | FizurPro",
+      "description": "Websites for hair, beauty, lash and barber businesses: price list, gallery, booking and automatic reminders, built from your own photos. Get a fixed quote.",
+      "url": "https://fizurpro.com/services/salon-website-design/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/salon-website-design/#service",
+            "name": "Salon & Barber Website Design",
+            "serviceType": "Website design and SEO for salons and barbers",
+            "description": "Websites for hair, beauty, lash and barber businesses: price list, gallery, booking and automatic reminders, built from your own photos. Get a fixed quote.",
+            "url": "https://fizurpro.com/services/salon-website-design/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/salon-website-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does a salon website cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the number of pages and which tools we connect. You get a fixed quote in writing after a free call, before any work starts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need a website if I have Instagram?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Instagram shows your work. A website puts your prices, hours, location and booking in one place, and gives Google a page to show when someone searches for a salon nearby."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you keep my current booking app?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. If your app gives you a booking link or a widget, we connect the site to it, so your calendar stays the same."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I change prices and photos myself?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You edit them in WordPress, and we give you a short guide."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you build it from my Instagram photos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, with photos you own and have permission to use. For photos of clients, please ask them first."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Salon and barber websites",
+                "item": "https://fizurpro.com/services/salon-website-design/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/salon-website-design/#webpage",
+        "url": "https://fizurpro.com/services/salon-website-design/",
+        "name": "Salon & Barber Website Design | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  },
+  "services__restaurant-website-design": {
+    "title": "Restaurant & Cafe Website Design | FizurPro",
+    "description": "Restaurant and cafe websites with a photo menu, pre-orders, table requests and an AI chatbot that knows your menu and hours. Get a fixed quote.",
+    "canonical": "https://fizurpro.com/services/restaurant-website-design/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Restaurant & Cafe Website Design | FizurPro",
+      "description": "Restaurant and cafe websites with a photo menu, pre-orders, table requests and an AI chatbot that knows your menu and hours. Get a fixed quote.",
+      "url": "https://fizurpro.com/services/restaurant-website-design/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/restaurant-website-design/#service",
+            "name": "Restaurant Website Design",
+            "serviceType": "Website design and SEO for restaurants and cafes",
+            "description": "Restaurant and cafe websites with a photo menu, pre-orders, table requests and an AI chatbot that knows your menu and hours. Get a fixed quote.",
+            "url": "https://fizurpro.com/services/restaurant-website-design/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/restaurant-website-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does a restaurant website cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the size of your menu and whether you need online payment. You get a fixed quote in writing after a free call, before any work starts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can customers order and pay on the site?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We start with pre-orders paid at pick-up. If you want online payment, we connect an ordering or payment tool that you choose, and its fees are paid by you."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I update the menu myself?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. You change dishes, prices and photos in WordPress, and we give you a short guide."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I have to stop using delivery apps?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Many customers will still find you there. Your own site is a direct way to order for people who already know you."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can the chatbot answer allergy questions?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It can point to the allergy details you give us, and it asks the customer to confirm with your staff before ordering."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Restaurant websites",
+                "item": "https://fizurpro.com/services/restaurant-website-design/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/restaurant-website-design/#webpage",
+        "url": "https://fizurpro.com/services/restaurant-website-design/",
+        "name": "Restaurant & Cafe Website Design | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }
