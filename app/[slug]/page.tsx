@@ -42,7 +42,7 @@ export default async function Page({ params }: Props) {
     return (
       <>
         <Shell active={active} body={slug === "contact" ? contactForm(html(slug)) : html(slug)} ld={pageLd(slug)} />
-        {slug === "contact" && <Script src={`${BP}/theme/contact.js`} strategy="afterInteractive" />}
+        {slug === "contact" && <Script src={`${BP}/theme/contact.js?v=${(process.env.GITHUB_SHA || "dev").slice(0, 7)}`} strategy="afterInteractive" />}
         {slug === "contact" && <Script src={`${BP}/theme/form-bridge.js`} strategy="afterInteractive" />}
       </>
     );

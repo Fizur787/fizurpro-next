@@ -94,7 +94,7 @@
 	var c=get();
 	if(c==='yes'){hide();load();}else if(c==='no'){hide();}else{show();}
 	/* Page-load events (only fire when consent was given earlier). */
-	if(/[?&]contact=sent(&|$)/.test(location.search)){ev('generate_lead',{form_name:'contact',page_path:location.pathname});fbev('Lead',{content_name:'contact_form'});try{history.replaceState(null,'',location.pathname);}catch(e){}}
+	if(/[?&]contact=sent(&|$)/.test(location.search)){ev('generate_lead',{form_name:'contact',page_path:location.pathname});fbev('Lead',{content_name:'contact_form'});window.FZ_SENT=1;try{history.replaceState(null,'',location.pathname);}catch(e){}}
 	var sm=location.pathname.match(/^\/services\/([^\/]+)\/?$/);if(sm){ev('view_service',{service_slug:sm[1]});}
 })();
 </script>
