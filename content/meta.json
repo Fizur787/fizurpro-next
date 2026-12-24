@@ -7363,5 +7363,307 @@
         "inLanguage": "en"
       }
     ]
+  },
+  "services__home-services-website-design": {
+    "title": "Home Services Website Design & SEO | FizurPro",
+    "description": "Websites for plumbers, HVAC, cleaners and other home services: service areas, quote forms, instant replies and a Google listing that matches. Fixed quote.",
+    "canonical": "https://fizurpro.com/services/home-services-website-design/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "Home Services Website Design & SEO | FizurPro",
+      "description": "Websites for plumbers, HVAC, cleaners and other home services: service areas, quote forms, instant replies and a Google listing that matches. Fixed quote.",
+      "url": "https://fizurpro.com/services/home-services-website-design/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/home-services-website-design/#service",
+            "name": "Home Services Website Design",
+            "serviceType": "Website design and SEO for home service companies",
+            "description": "Websites for plumbers, HVAC, cleaners and other home services: service areas, quote forms, instant replies and a Google listing that matches. Fixed quote.",
+            "url": "https://fizurpro.com/services/home-services-website-design/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/home-services-website-design/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does a home service website cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on how many services and areas you list and which tools we connect. You get a fixed quote in writing after a free call, before any work starts."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need a page for every town?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Only for towns you really serve and can write something useful about, such as jobs you have done there. We do not copy one page and swap the town name."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you connect my job or CRM software?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, when the software has an API, a webhook or a form connector. We check your tool on the first call and tell you what is possible."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens when I miss a call?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "An automatic text or email can reply straight away, or an AI voice agent can answer, take the details and book a visit. You choose which jobs come to you at once."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who owns the website and the Google profile?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You do. The domain, hosting, website and Google Business Profile stay in accounts that you control, and we work as an invited user."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Home service websites",
+                "item": "https://fizurpro.com/services/home-services-website-design/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/home-services-website-design/#webpage",
+        "url": "https://fizurpro.com/services/home-services-website-design/",
+        "name": "Home Services Website Design & SEO | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }
