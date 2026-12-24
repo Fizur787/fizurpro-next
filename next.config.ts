@@ -8,6 +8,7 @@ const basePath = isPreview ? process.env.BASE_PATH ?? "/preview" : "";
 const nextConfig: NextConfig = {
   ...(isPreview ? { output: "export" as const, basePath } : {}),
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
+  staticPageGenerationTimeout: 180, // leaves room for the WordPress retries in lib/wp.ts
   trailingSlash: true,
   images: { unoptimized: true },
 };

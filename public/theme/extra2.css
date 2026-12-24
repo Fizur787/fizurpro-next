@@ -124,3 +124,4 @@ html[data-theme=light] .fs2-top,html[data-theme=light] .fs2-x{border-color:rgba(
 html[data-theme=light] .fs2 mark{color:#4338ca}
 html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=true]{background:#eef2ff}
 @media(max-width:640px){.fs2{width:calc(100vw - 20px);margin-top:10px;max-height:calc(100dvh - 20px);border-radius:18px}}
+@media(min-width:1300px){.nav-links{left:calc(50% - 40px)}}

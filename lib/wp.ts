@@ -20,7 +20,7 @@ export type WPPost = {
 async function wp<T>(path: string, fallback: T): Promise<T> {
   if (OFFLINE) return fallback;
   let lastErr: unknown;
-  for (let attempt = 1; attempt <= 4; attempt++) {
+  for (let attempt = 1; attempt <= 6; attempt++) {
     try {
       const res = await fetch(`${WP_URL}/wp-json/wp/v2/${path}`, {
         headers: { Accept: "application/json" },
