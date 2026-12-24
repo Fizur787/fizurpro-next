@@ -136,3 +136,25 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
   .hero .feats{margin-top:6px}
   .hero .rule{display:none}
 }
+
+/* Homepage phone check, Dec 25 */
+@media(max-width:640px){
+  /* the four process cards keep one height; the labels in the workflow map no longer overlap */
+  .dm-map .dm-node{font-size:11px;padding:7px 7px;gap:5px}
+  .dm-map .dm-node svg{width:14px;height:14px}
+  .dm-map .dm-node.ok{left:34%!important}
+  .dm-map .dm-node.ai{left:auto!important;right:1%}
+  /* the CRM tour keeps one height, so the page below does not jump when the tab changes */
+  .fcrm .fcrm-panes{display:grid;min-height:470px}
+  .fcrm #fcrm-p-video{display:grid;align-content:center}
+  .fcrm #fcrm-p-video .fcrm-frame:not(.has-v){aspect-ratio:4/3.4;width:100%}
+  .fcrm .fcrm-link{padding:12px 6px}
+  .hero .hfoot #foot1{max-width:230px;margin:0 auto;text-wrap:balance}
+  .fs-who small,.axis span{font-size:11px}
+  .sd-head .sd-glow{inset:-50px 0}
+}
+/* phones: the chat button becomes a round icon so it stops covering text */
+@media(max-width:520px){
+  body #fzai-btn{width:52px;padding:0;gap:0;justify-content:center}
+  body #fzai-btn>span:not(.fzai-spark){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
