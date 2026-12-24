@@ -6094,7 +6094,7 @@
                 "name": "Can it make outbound calls?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Only to people who have agreed to receive them. In the US, calls with an AI voice need the person’s prior consent. We start most clients with incoming calls."
+                  "text": "Only to people who have agreed to receive them. In the US, calls with an AI voice need the person’s prior consent. We suggest starting with incoming calls."
                 }
               },
               {
