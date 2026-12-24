@@ -160,3 +160,5 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
 }
 @media(max-width:375px){.dm-map .dm-node.ok svg,.dm-map .dm-node.gate svg{display:none}}
 [data-theme=light] .f-panel .bars+.chip{color:#fff}
+/* desktop menu order: search sits between Home and Insights */
+@media(min-width:900px){.nav .nav-links .srch-btn{margin:0 2px;flex:none}.nav .nav-actions+.acct-btn{margin-left:10px}}
