@@ -150,7 +150,7 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
   .fcrm #fcrm-p-video .fcrm-frame:not(.has-v){aspect-ratio:4/3.4;width:100%}
   .fcrm .fcrm-link{padding:12px 6px}
   .hero .hfoot #foot1{max-width:230px;margin:0 auto;text-wrap:balance}
-  .fs-who small,.axis span{font-size:11px}
+  body .fs-who small,body .axis span{font-size:11px}
   .sd-head .sd-glow{inset:-50px 0}
 }
 /* phones: the chat button becomes a round icon so it stops covering text */
@@ -158,3 +158,4 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
   body #fzai-btn{width:52px;padding:0;gap:0;justify-content:center}
   body #fzai-btn>span:not(.fzai-spark){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }
+@media(max-width:375px){.dm-map .dm-node.ok svg,.dm-map .dm-node.gate svg{display:none}}

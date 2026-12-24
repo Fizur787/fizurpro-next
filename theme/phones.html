@@ -3,7 +3,7 @@
 <pre id="o" aria-hidden="true">loading</pre>
 <script>
 var q=new URLSearchParams(location.search),w=+q.get('w')||390,p=q.get('p')||'/preview/',from=+q.get('y')||0,n=+q.get('n')||4,h=+q.get('h')||980,o=document.getElementById('o'),fr=[];
-if(q.get('t'))localStorage.setItem('fzp_theme',q.get('t'));
+if(q.get('t'))localStorage.setItem('fp-theme',q.get('t'));
 for(var i=0;i<n;i++){var f=document.createElement('iframe');f.width=w;f.height=h;f.src=p;f.setAttribute('aria-hidden','true');f.tabIndex=-1;document.body.insertBefore(f,o);fr.push(f)}
 function css(){fr.forEach(function(f){var d=f.contentDocument,t=d.createElement('style');t.textContent='::-webkit-scrollbar{display:none}';d.head.appendChild(t)})}
 addEventListener('keydown',function(e){if(e.key=='n'){from+=n*(h-80);go()}if(e.key=='b'){from-=n*(h-80);go()}});
