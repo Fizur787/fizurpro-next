@@ -7884,6 +7884,14 @@
             "mainEntity": [
               {
                 "@type": "Question",
+                "name": "How much does pest control SEO cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the pests you treat, the cities you serve and how strong your competitors are. You get a fixed quote in writing after a free call, and you see the list of work before you agree to anything."
+                }
+              },
+              {
+                "@type": "Question",
                 "name": "What is pest control SEO?",
                 "acceptedAnswer": {
                   "@type": "Answer",
@@ -8181,6 +8189,14 @@
             "@type": "FAQPage",
             "@id": "https://fizurpro.com/services/healthcare-seo/#faq",
             "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does healthcare SEO cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on how many treatments, doctors and locations you have, and how strong your competitors are. You get a fixed quote in writing after a free call, and you see the list of work before you agree to anything."
+                }
+              },
               {
                 "@type": "Question",
                 "name": "What is healthcare SEO?",
@@ -8482,6 +8498,14 @@
             "mainEntity": [
               {
                 "@type": "Question",
+                "name": "How much does dental SEO cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the treatments you want more of, how many locations you have and how strong nearby practices are. You get a fixed quote in writing after a free call, and you see the list of work before you agree to anything."
+                }
+              },
+              {
+                "@type": "Question",
                 "name": "What is dental SEO?",
                 "acceptedAnswer": {
                   "@type": "Answer",
@@ -8779,6 +8803,14 @@
             "@type": "FAQPage",
             "@id": "https://fizurpro.com/services/roofing-seo/#faq",
             "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much does roofing SEO cost?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the services and towns you want to cover and how strong your competitors are. You get a fixed quote in writing after a free call, and you see the list of work before you agree to anything."
+                }
+              },
               {
                 "@type": "Question",
                 "name": "What is roofing SEO?",
