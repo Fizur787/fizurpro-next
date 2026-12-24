@@ -21,7 +21,7 @@
     fetch(form.getAttribute('data-api'),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
       .then(function(r){return r.json().catch(function(){return {ok:false};});})
       .then(function(j){
-        if(j&&j.ok){try{localStorage.setItem(KEY,'1');}catch(e){}msg.textContent='';unlock();sec.scrollIntoView({behavior:'smooth'});}
+        if(j&&j.ok){try{localStorage.setItem(KEY,'1');}catch(e){}if(window.fpEv)fpEv('sign_up',{method:'resource_library'});msg.textContent='';unlock();sec.scrollIntoView({behavior:'smooth'});}
         else{msg.textContent=(j&&j.error)||'Something went wrong. Please try again.';btn.disabled=false;}
       })
       .catch(function(){msg.textContent='Could not connect. Please try again.';btn.disabled=false;});

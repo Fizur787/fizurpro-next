@@ -33,7 +33,7 @@
   function render(){body.innerHTML='';add('assistant',greet,false);hist.forEach(function(m){add(m.role,m.content,false)});chips.hidden=hist.length>0}
   var CH=['Automate my lead follow-up','What can you build with n8n?','How does pricing work?','Book a call'];
   chips.innerHTML=CH.map(function(c){return '<button type="button">'+c+'</button>'}).join('');
-  chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.textContent==='Book a call'){window.open(C.calendly,'_blank','noopener');return}send(b.textContent)});
+  chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.textContent==='Book a call'){if(window.fpEv)fpEv('book_consultation',{link_location:'chat',page_path:location.pathname});window.open(C.calendly,'_blank','noopener');return}send(b.textContent)});
   function typing(on){
     var t=body.querySelector('.fzai-typing');
     if(on&&!t){t=document.createElement('div');t.className='fzai-m a fzai-typing';t.innerHTML='<span></span><span></span><span></span>';body.appendChild(t);body.scrollTop=body.scrollHeight}
@@ -41,6 +41,7 @@
   }
   function send(text){
     text=(text||'').trim();if(!text||busy)return;busy=true;chips.hidden=true;
+    if(!hist.length&&window.fpEv)fpEv('chat_start',{page_path:location.pathname});
     add('user',text,true);inp.value='';typing(true);
     fetch(C.rest,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:hist.slice(-12),sid:sid})})
       .then(function(r){return r.json()})
