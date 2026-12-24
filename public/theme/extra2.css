@@ -78,3 +78,17 @@ html[data-theme=light] .nav:not(.scrolled) .logo{color:#fff}
 #industries{scroll-margin-top:80px}
 .st-card p a{color:#a5b4fc;text-decoration:underline;text-underline-offset:3px}
 html[data-theme=light] .st-card p a{color:#4f46e5}
+/* Phone menu: Services groups open on tap */
+.mm-g{width:100%;max-width:340px;border-top:1px solid rgba(255,255,255,.12);text-align:left}
+.mm-g:last-of-type{border-bottom:1px solid rgba(255,255,255,.12)}
+.mm-g summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;font-size:20px;cursor:pointer;list-style:none}
+.mm-g summary::-webkit-details-marker{display:none}
+.mm-g summary:focus-visible{outline:2px solid #818cf8;outline-offset:4px;border-radius:6px}
+.mm-pl{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;transition:transform .2s}
+.mm-g[open] .mm-pl{transform:rotate(45deg)}
+.mm-g[open] summary{color:#a5b4fc}
+.mm-sub{display:flex;flex-direction:column;padding:0 0 14px 14px}
+.mm-sub a{display:flex;align-items:center;min-height:46px;font-size:17px;opacity:.88}
+html[data-theme=light] .mm-g{border-color:rgba(0,0,0,.1)}
+html[data-theme=light] .mm-g[open] summary{color:#4f46e5}
+@media(prefers-reduced-motion:reduce){.mm-pl{transition:none}}
