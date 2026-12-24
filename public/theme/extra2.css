@@ -159,3 +159,4 @@ html[data-theme=light] .fs2-r:hover,html[data-theme=light] .fs2-r[aria-selected=
   body #fzai-btn>span:not(.fzai-spark){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }
 @media(max-width:375px){.dm-map .dm-node.ok svg,.dm-map .dm-node.gate svg{display:none}}
+[data-theme=light] .f-panel .bars+.chip{color:#fff}
