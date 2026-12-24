@@ -59,3 +59,17 @@ html[data-theme=light] .post-meta{color:#5c6b7a}
 html[data-theme=light] .post-meta span{border-color:rgba(0,0,0,.12)}
 .c-hero.sm{background:radial-gradient(900px 420px at 50% -10%,rgba(79,70,229,.45),transparent 70%),radial-gradient(600px 300px at 85% 30%,rgba(6,182,212,.18),transparent 70%),#000}
 html[data-theme=light] .c-hero.sm{background:radial-gradient(900px 420px at 50% -10%,rgba(79,70,229,.25),transparent 70%),radial-gradient(600px 300px at 85% 30%,rgba(6,182,212,.15),transparent 70%),#f6f8fc}
+
+/* Comparison tables on service pages */
+.sd-table{overflow-x:auto;border:1px solid rgba(129,140,248,.22);border-radius:18px}
+.sd-table table{width:100%;min-width:560px;border-collapse:collapse;font-size:15px;line-height:1.5}
+.sd-table th,.sd-table td{padding:14px 18px;text-align:left;vertical-align:top;border-top:1px solid rgba(129,140,248,.16);font-weight:400;color:rgba(255,255,255,.72)}
+.sd-table thead th{border-top:0;font-weight:600;color:#a5b4fc}
+.sd-table tbody th{font-weight:500;color:#fff}
+.sd-note{max-width:860px;margin:16px auto 0;text-align:center;font-size:14px;line-height:1.6;color:rgba(255,255,255,.62)}
+.sd-card p a,.sd-box p a,.sd-faq p a{color:#a5b4fc;text-decoration:underline;text-underline-offset:3px}
+html[data-theme=light] .sd-table{border-color:rgba(0,0,0,.1)}
+html[data-theme=light] .sd-table th,html[data-theme=light] .sd-table td{border-color:rgba(0,0,0,.08);color:#5c6b7a}
+html[data-theme=light] .sd-table thead th,html[data-theme=light] .sd-card p a,html[data-theme=light] .sd-box p a,html[data-theme=light] .sd-faq p a{color:#4f46e5}
+html[data-theme=light] .sd-table tbody th{color:#102033}
+html[data-theme=light] .sd-note{color:#5c6b7a}
