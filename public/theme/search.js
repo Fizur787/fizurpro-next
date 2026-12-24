@@ -105,10 +105,14 @@
     var t; input.addEventListener('input', function () { clearTimeout(t); t = setTimeout(show, 90); });
     input.addEventListener('keydown', function (e) {
       if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault(); pick(e.key === 'ArrowDown' ? (sel + 1) % items.length : (sel < 1 ? items.length : sel) - 1); }
-      if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); clearTimeout(t); if (sel < 0) show(); var a = items[sel < 0 ? 0 : sel]; if (a && (sel > -1 || (data && words(input.value).length))) location.href = a.href; }
+      if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); clearTimeout(t); if (sel < 0) show(); var a = items[sel < 0 ? 0 : sel]; if (a && (sel > -1 || (data && words(input.value).length))) { log(); location.href = a.href; } }
     });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-    dlg.addEventListener('close', function () { document.documentElement.style.overflow = ''; });
+    // Tell Google Analytics what was searched for (skips anything that looks like an email address or a phone number).
+    var sent = '';
+    function log() { var q = input.value.trim().toLowerCase(); if (q.length < 2 || q === sent || /@|\d{6}/.test(q)) return; sent = q; if (window.fpEv) window.fpEv('view_search_results', { search_term: q }); }
+    list.addEventListener('click', log, true);
+    dlg.addEventListener('close', function () { log(); document.documentElement.style.overflow = ''; });
   }
   function open() {
     if (!dlg) build();

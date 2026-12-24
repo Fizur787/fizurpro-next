@@ -16,7 +16,7 @@
         .then(function(r){return r.json().catch(function(){return {}})})
         .then(function(j){
           if(j&&j.ok){set({done:1});card.classList.add('done');msg.textContent="You're subscribed. Watch your inbox for the next FizurPro insight.";
-            if(window.gtag)gtag('event','sign_up',{method:'newsletter'});if(window.fbq)fbq('track','Lead');}
+            if(window.fpEv)fpEv('sign_up',{method:'newsletter'});if(window.fbq)fbq('track','Lead');}
           else{msg.className='nl-msg err';msg.textContent=(j&&j.error)||'Something went wrong. Please try again.'}
         })
         .catch(function(){msg.className='nl-msg err';msg.textContent='Could not reach the server. Please try again.'})

@@ -40,7 +40,7 @@ export default function Resources() {
   return (
     <>
       <Shell active="resources" body={body} />
-      <Script src={`${BP}/theme/library.js?v=1`} strategy="afterInteractive" />
+      <Script src={`${BP}/theme/library.js?v=2`} strategy="afterInteractive" />
     </>
   );
 }

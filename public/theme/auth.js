@@ -50,7 +50,7 @@
         if (!j.ok) throw new Error(j.error || "Something went wrong. Please try again.");
         f.querySelectorAll("[data-name]").forEach(function (e) { e.textContent = d.name.split(" ")[0]; });
         step(3);
-        try { window.dataLayer && window.dataLayer.push({ event: "sign_up", method: "crm_free" }); } catch (x) {}
+        if (window.fpEv) window.fpEv("crm_signup", { method: "crm_free" });
       })
       .catch(function (x) { show(x.message || "Something went wrong. Please try again."); b.disabled = false; b.textContent = "Create my free CRM"; });
   });

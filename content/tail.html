@@ -76,8 +76,9 @@
 	}
 	/* Conversion tracking: sends only after the visitor has accepted cookies. */
 	function ev(name,params){if(get()!=='yes'||typeof window.gtag!=='function'){return;}try{gtag('event',name,Object.assign({transport_type:'beacon'},params||{}));}catch(e){}}
+	window.fpEv=ev; /* used by the search, chat, CRM sign-up and library scripts */
 	function fbev(name,params){if(get()!=='yes'){return;}try{if(window.FacebookSignal&&typeof window.FacebookSignal.trackEvent==='function'){window.FacebookSignal.trackEvent(name,params||{});}else if(typeof window.fbq==='function'){window.fbq('track',name,params||{});}}catch(e){}}
-	function where(a){if(a.closest('.site-header')){return 'header';}if(a.closest('.hero')){return 'hero';}if(a.closest('.cta-band')){return 'cta_band';}if(a.closest('.site-footer')){return 'footer';}if(a.closest('.contact-panel')){return 'contact_page';}return 'content';}
+	function where(a){if(a.closest('#fzai')){return 'chat';}if(a.closest('.nav,#mm,.site-header')){return 'header';}if(a.closest('footer')){return 'footer';}if(a.closest('header')){return 'hero';}if(a.closest('.hero')){return 'hero';}if(a.closest('.cta-band')){return 'cta_band';}if(a.closest('.site-footer')){return 'footer';}if(a.closest('.contact-panel')){return 'contact_page';}return 'content';}
 	document.addEventListener('click',function(e){
 		var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a){return;}
 		var h=a.getAttribute('href')||'';
@@ -94,7 +95,7 @@
 	var c=get();
 	if(c==='yes'){hide();load();}else if(c==='no'){hide();}else{show();}
 	/* Page-load events (only fire when consent was given earlier). */
-	if(/[?&]contact=sent(&|$)/.test(location.search)){ev('generate_lead',{form_name:'contact',page_path:location.pathname});fbev('Lead',{content_name:'contact_form'});window.FZ_SENT=1;try{history.replaceState(null,'',location.pathname);}catch(e){}}
+	if(/[?&]contact=sent(&|$)/.test(location.search)){ev('generate_lead',{form_name:/^\/contact\//.test(location.pathname)?'contact':'homepage',page_path:location.pathname});fbev('Lead',{content_name:'contact_form'});window.FZ_SENT=1;try{history.replaceState(null,'',location.pathname);}catch(e){}}
 	var sm=location.pathname.match(/^\/services\/([^\/]+)\/?$/);if(sm){ev('view_service',{service_slug:sm[1]});}
 })();
 </script>

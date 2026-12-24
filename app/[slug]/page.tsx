@@ -56,7 +56,7 @@ ${related.length ? `<section class="rel-sec"><div class="pg-in"><h2 class="rel-h
     <>
       <Shell active="insights" body={body} ld={postLd(post)} />
       <Script id="nl-pop" strategy="afterInteractive">{"window.FP_NL_POPUP=1"}</Script>
-      <Script src={`${BP}/theme/newsletter.js`} strategy="afterInteractive" />
+      <Script src={`${BP}/theme/newsletter.js?v=2`} strategy="afterInteractive" />
     </>
   );
 }

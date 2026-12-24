@@ -19,7 +19,7 @@ export default async function Insights() {
     <>
       <Shell active="insights" body={body} ld={pageLd("insights")} />
       <Script src={`${BP}/theme/insights.js`} strategy="afterInteractive" />
-      <Script src={`${BP}/theme/newsletter.js`} strategy="afterInteractive" />
+      <Script src={`${BP}/theme/newsletter.js?v=2`} strategy="afterInteractive" />
     </>
   );
 }
