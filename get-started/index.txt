@@ -1,0 +1,278 @@
+1:"$Sreact.fragment"
+2:I[9766,[],""]
+3:I[8924,[],""]
+4:I[1402,["477","static/chunks/app/get-started/page-d49cbdc787038b1d.js"],""]
+c:I[7150,[],""]
+0:{"P":null,"b":"YO_yYpJaANwjVLIO7E8A4","p":"/preview-pos","c":["","get-started",""],"i":false,"f":[[["",{"children":["get-started",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://fonts.googleapis.com"}],["$","link",null,{"rel":"stylesheet","href":"https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Inter:wght@300;400;500;600;700&family=Barlow:wght@300;400;500&family=Manrope:wght@500;600;700&display=swap"}],[["$","link","style",{"rel":"stylesheet","href":"/preview-pos/theme/style.css?v=20c611a"}],["$","link","extra",{"rel":"stylesheet","href":"/preview-pos/theme/extra.css?v=20c611a"}],["$","link","extra2",{"rel":"stylesheet","href":"/preview-pos/theme/extra2.css?v=20c611a"}],["$","link","contact",{"rel":"stylesheet","href":"/preview-pos/theme/contact.css?v=20c611a"}],["$","link","pages",{"rel":"stylesheet","href":"/preview-pos/theme/pages.css?v=20c611a"}],["$","link","detail",{"rel":"stylesheet","href":"/preview-pos/theme/detail.css?v=20c611a"}],["$","link","brand",{"rel":"stylesheet","href":"/preview-pos/theme/brand.css?v=20c611a"}],["$","link","blog",{"rel":"stylesheet","href":"/preview-pos/theme/blog.css?v=20c611a"}],["$","link","stack",{"rel":"stylesheet","href":"/preview-pos/theme/stack.css?v=20c611a"}],["$","link","process",{"rel":"stylesheet","href":"/preview-pos/theme/process.css?v=20c611a"}],["$","link","crmvideo",{"rel":"stylesheet","href":"/preview-pos/theme/crmvideo.css?v=20c611a"}],["$","link","footer",{"rel":"stylesheet","href":"/preview-pos/theme/footer.css?v=20c611a"}],["$","link","pos",{"rel":"stylesheet","href":"/preview-pos/theme/pos.css?v=20c611a"}]],["$","link",null,{"rel":"stylesheet","href":"/preview-pos/theme/chat.css?v=20c611a"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"window.FP_WP=\"https://staging.fizurpro.com\";window.fpLink=function(u){return String(u||\"\").replace(/^https?:\\/\\/[^\\/]+/,\"/preview-pos\")};"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem('fp-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}"}}],[]]}],["$","body",null,{"className":"fzv2","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L4",null,{"src":"https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview-pos/theme/app.js?v=20c611a","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview-pos/theme/extra.js?v=20c611a","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview-pos/theme/search.js?v=20c611a","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview-pos/theme/stack.js?v=20c611a","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview-pos/theme/process.js?v=20c611a","strategy":"afterInteractive"}],["$","$L4",null,{"src":"/preview-pos/theme/crmvideo.js?v=20c611a","strategy":"afterInteractive"}],"$L5","$L6","$L7","$L8"]}]]}]]}],{"children":["get-started","$L9",{"children":["__PAGE__","$La",{},null,false]},null,false]},null,false],"$Lb",false]],"m":"$undefined","G":["$c",[]],"s":false,"S":true}
+11:I[4431,[],"ViewportBoundary"]
+13:I[4431,[],"MetadataBoundary"]
+14:"$Sreact.suspense"
+5:["$","$L4",null,{"src":"/preview-pos/theme/pos.js?v=20c611a","strategy":"afterInteractive"}]
+6:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"var FZCHAT={\"rest\":\"https://staging.fizurpro.com/wp-json/fzv2/v1/chat\",\"calendly\":\"https://calendly.com/aiprofizur/consultation\",\"logo\":\"https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg\"};"}}]
+7:["$","$L4",null,{"src":"/preview-pos/theme/chat.js?v=20c611a","strategy":"afterInteractive"}]
+d:T65df,<script id="fizurpro-webmcp">
+(function () {
+  var D = {"email":"aipro@fizur.tech","contact_page":"https://fizurpro.com/contact/","description":"FizurPro builds n8n workflows, AI agents, chatbots and API integrations that cut repetitive work for growing businesses. Book a consultation.","services":[{"name":"AI \u0026 Workflow Automation","url":"https://fizurpro.com/services/ai-workflow-automation/","description":"n8n workflow design, AI agents, chatbots, lead follow-up and API/CRM integrations that connect your tools and remove repetitive manual work.","serviceType":"n8n workflow automation, AI agents and chatbots"},{"name":"Project Management \u0026 Project Controls","url":"https://fizurpro.com/services/project-management-project-controls/","description":"Primavera P6 and MS Project schedules, WBS, resource planning, baselines and progress reporting from a planner with 9+ years on utility projects.","serviceType":"Primavera P6 scheduling and project controls"},{"name":"Website Development \u0026 SEO","url":"https://fizurpro.com/services/website-development-seo/","description":"WordPress site builds, responsive layouts, on-page structure and technical SEO checks that give your business a credible, findable website.","serviceType":"WordPress website development and technical SEO"},{"name":"Python, Excel \u0026 Data Solutions","url":"https://fizurpro.com/services/python-excel-data-solutions/","description":"Python scripts, Excel and VBA automation, data cleaning, dashboards and reporting templates that turn repetitive data tasks into repeatable workflows.","serviceType":"Python, Excel and VBA automation"},{"name":"IT Infrastructure \u0026 Systems Integration","url":"https://fizurpro.com/services/it-infrastructure-systems-integration/","description":"Infrastructure planning, AWS and Windows Server deployment support, system integration and technical documentation for dependable operations.","serviceType":"AWS, Windows Server and systems integration"}],"search_endpoint":"https://staging.fizurpro.com/wp-json/wp/v2/search"};
+  var mc = navigator.modelContext;
+  if (!mc || typeof mc.registerTool !== 'function') { return; }
+  function out(v) { return { content: [{ type: 'text', text: typeof v === 'string' ? v : JSON.stringify(v) }] }; }
+  var noArgs = { type: 'object', properties: {} };
+  var tools = [
+    {
+      name: 'fizurpro_list_services',
+      description: 'List the services FizurPro offers, each with its page URL.',
+      inputSchema: noArgs,
+      annotations: { readOnlyHint: true },
+      execute: function () { return Promise.resolve(out({ about: D.description, services: D.services })); }
+    },
+    {
+      name: 'fizurpro_get_contact',
+      description: 'Get how to contact FizurPro or request a quote (email and contact page URL).',
+      inputSchema: noArgs,
+      annotations: { readOnlyHint: true },
+      execute: function () { return Promise.resolve(out({ email: D.email, contact_page: D.contact_page })); }
+    },
+    {
+      name: 'fizurpro_search_site',
+      description: 'Search FizurPro pages and articles by keyword. Returns up to 10 titles with URLs.',
+      inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'Words to search for' } }, required: ['query'] },
+      annotations: { readOnlyHint: true },
+      execute: function (args) {
+        var q = (args && args.query) ? String(args.query) : '';
+        var sep = D.search_endpoint.indexOf('?') > -1 ? '&' : '?';
+        return fetch(D.search_endpoint + sep + 'per_page=10&search=' + encodeURIComponent(q), { credentials: 'omit' })
+          .then(function (r) { return r.json(); })
+          .then(function (rows) {
+            return out((rows || []).map(function (r) { return { title: r.title, url: r.url }; }));
+          });
+      }
+    }
+  ];
+  tools.forEach(function (t) { try { mc.registerTool(t); } catch (e) {} });
+})();
+</script>
+    <style>
+#fzc{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;z-index:99999;background:#0e1524;color:#e8edf7;border:1px solid #26324a;border-radius:12px;padding:16px 18px;font:14px/1.5 Roboto,Arial,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none}
+#fzc p{margin:0 0 12px}#fzc a{color:#7cc4ff;text-decoration:underline}
+#fzc .fzb{display:flex;gap:8px;flex-wrap:wrap}
+#fzc button{font:inherit;cursor:pointer;border-radius:8px;padding:8px 16px;border:1px solid #3a4a6b;background:transparent;color:#e8edf7}
+#fzc button.fza{background:#4F46E5;border-color:#4F46E5;color:#fff}
+@media (max-width:640px){#fzc{left:0;right:0;bottom:0;max-width:none;border-radius:0;border-width:1px 0 0;padding:10px 14px;font-size:12.5px;line-height:1.4;box-shadow:0 -4px 16px rgba(0,0,0,.3)}#fzc p{margin:0 0 8px}#fzc .fzb{gap:6px}#fzc button{padding:6px 16px;font-size:13px}}
+</style>
+<div id="fzc" role="dialog" aria-label="Cookie notice">
+	<p>We use cookies for analytics and advertising measurement (Google Analytics and Meta Pixel). These run only if you accept. See our <a href="/preview-pos/cookie-policy/">Cookie Policy</a>.</p>
+	<div class="fzb"><button type="button" class="fza" id="fzy">Accept</button><button type="button" id="fzn">Decline</button></div>
+</div>
+<script>
+(function(){
+	var GA="",K='fzp_consent',box=document.getElementById('fzc'),loaded=false;
+	var CS=';path=/;max-age=31536000;SameSite=Lax'+(location.protocol==='https:'?';Secure':'');
+	function get(){try{return localStorage.getItem(K);}catch(e){return null;}}
+	function put(v){try{localStorage.setItem(K,v);}catch(e){}document.cookie=K+'='+v+CS;}
+	function load(){
+		if(loaded||!GA){return;}loaded=true;
+		window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};
+		gtag('js',new Date());gtag('config',GA,{anonymize_ip:true});
+		var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(GA);document.head.appendChild(s);
+	}
+	/* Meta Pixel: release held events after Accept, hold them after Decline. */
+	function meta(on){
+		try{
+			if(window.fbwcsignal&&typeof window.fbwcsignal.release==='function'){
+				(on?window.fbwcsignal.release():window.fbwcsignal.hold())['catch'](function(){});
+			}else{
+				document.cookie='wc_facebook_signals_state='+(on?'active':'held')+CS;
+				if(typeof window.fbq==='function'){window.fbq('consent',on?'grant':'revoke');}
+			}
+		}catch(e){}
+	}
+	/* Conversion tracking: sends only after the visitor has accepted cookies. */
+	function ev(name,params){if(get()!=='yes'||typeof window.gtag!=='function'){return;}try{gtag('event',name,Object.assign({transport_type:'beacon'},params||{}));}catch(e){}}
+	window.fpEv=ev; /* used by the search, chat, CRM sign-up and library scripts */
+	function fbev(name,params){if(get()!=='yes'){return;}try{if(window.FacebookSignal&&typeof window.FacebookSignal.trackEvent==='function'){window.FacebookSignal.trackEvent(name,params||{});}else if(typeof window.fbq==='function'){window.fbq('track',name,params||{});}}catch(e){}}
+	function where(a){if(a.closest('#fzai')){return 'chat';}if(a.closest('.nav,#mm,.site-header')){return 'header';}if(a.closest('footer')){return 'footer';}if(a.closest('header')){return 'hero';}if(a.closest('.hero')){return 'hero';}if(a.closest('.cta-band')){return 'cta_band';}if(a.closest('.site-footer')){return 'footer';}if(a.closest('.contact-panel')){return 'contact_page';}return 'content';}
+	document.addEventListener('click',function(e){
+		var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a){return;}
+		var h=a.getAttribute('href')||'';
+		if(h.indexOf('calendly.com')>-1){ev('book_consultation',{link_location:where(a),page_path:location.pathname});fbev('Schedule',{content_name:'consultation'});}
+		else if(h.indexOf('mailto:')===0){ev('click_email',{link_location:where(a),page_path:location.pathname});}
+		else{var m=h.match(/(linkedin|facebook|instagram)\.com/);if(m){ev('click_social',{platform:m[1],link_location:where(a)});}}
+	},true);
+	function show(){box.style.display='block';}
+	function hide(){box.style.display='none';}
+	document.getElementById('fzy').onclick=function(){put('yes');hide();load();meta(true);};
+	document.getElementById('fzn').onclick=function(){put('no');hide();meta(false);};
+	/* "Cookie settings" link in the footer reopens the notice. */
+	document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('[data-fz-cookie-settings],a[href$="#cookie-settings"]'):null;if(t){e.preventDefault();show();}});
+	var c=get();
+	if(c==='yes'){hide();load();}else if(c==='no'){hide();}else{show();}
+	/* Page-load events (only fire when consent was given earlier). */
+	if(/[?&]contact=sent(&|$)/.test(location.search)){ev('generate_lead',{form_name:/^\/contact\//.test(location.pathname)?'contact':'homepage',page_path:location.pathname});fbev('Lead',{content_name:'contact_form'});window.FZ_SENT=1;try{history.replaceState(null,'',location.pathname);}catch(e){}}
+	var sm=location.pathname.match(/^\/services\/([^\/]+)\/?$/);if(sm){ev('view_service',{service_slug:sm[1]});}
+})();
+</script>
+	<style id="fzpa-css">
+#fzpa-btn{position:fixed;right:20px;bottom:20px;z-index:99990;display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 22px 0 8px;border:0;border-radius:999px;background:#4F46E5;color:#fff;font:600 15px/1 Roboto,Arial,sans-serif;cursor:pointer;box-shadow:0 12px 32px rgba(79,70,229,.38);transition:transform .25s ease,bottom .3s ease}
+#fzpa-btn:hover{transform:translateY(-2px)}
+#fzpa-btn .fzpa-av{width:40px;height:40px;border-radius:50%;background:#0B0D14;display:grid;place-items:center;position:relative}
+#fzpa-btn .fzpa-av img{width:26px;height:26px}
+#fzpa-btn .fzpa-av:after{content:"";position:absolute;right:1px;bottom:1px;width:10px;height:10px;border-radius:50%;background:#22C55E;border:2px solid #4F46E5}
+#fzpa{position:fixed;right:20px;bottom:88px;z-index:99991;width:min(400px,calc(100vw - 24px));height:min(640px,calc(100vh - 116px));display:none;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--fz-surface,#fff);color:var(--fz-text,#0E1220);border:1px solid var(--fz-line2,#DCE1EA);box-shadow:0 28px 70px rgba(0,0,0,.38);font:15px/1.55 Roboto,Arial,sans-serif}
+#fzpa.open{display:flex;animation:fzpaIn .25s ease}
+@keyframes fzpaIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+#fzpa header{display:flex;align-items:center;gap:12px;padding:14px 14px 14px 16px;background:linear-gradient(135deg,#4F46E5,#3730A3);color:#fff}
+#fzpa header .fzpa-av{width:42px;height:42px;border-radius:50%;background:#0B0D14;display:grid;place-items:center;flex:none}
+#fzpa header .fzpa-av img{width:26px;height:26px}
+#fzpa header .fzpa-t{flex:1;min-width:0}
+#fzpa header strong{display:block;font-size:16px;letter-spacing:-.01em}
+#fzpa header small{display:flex;align-items:center;gap:6px;opacity:.9;font-size:12.5px}
+#fzpa header small:before{content:"";width:8px;height:8px;border-radius:50%;background:#22C55E}
+#fzpa header button{border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;line-height:1;cursor:pointer;width:36px;height:36px;border-radius:50%}
+#fzpa header button:hover{background:rgba(255,255,255,.22)}
+#fzpa-log{flex:1;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.fzpa-m{max-width:86%;padding:10px 14px;border-radius:18px;overflow-wrap:anywhere}
+.fzpa-m p{margin:0 0 6px}.fzpa-m p:last-child{margin:0}.fzpa-m ul{margin:4px 0;padding-left:18px}.fzpa-m a{color:inherit;text-decoration:underline}
+.fzpa-b{align-self:flex-start;background:var(--fz-bg,#F6F7FB);border:1px solid var(--fz-line,#E2E6EE);border-bottom-left-radius:6px}
+.fzpa-u{align-self:flex-end;background:#4F46E5;color:#fff;border-bottom-right-radius:6px;white-space:pre-line}
+.fzpa-typing{display:inline-flex;gap:4px;padding:14px 16px}
+.fzpa-typing i{width:7px;height:7px;border-radius:50%;background:var(--fz-muted,#4A5568);opacity:.5;animation:fzpaDot 1.2s infinite}
+.fzpa-typing i:nth-child(2){animation-delay:.15s}.fzpa-typing i:nth-child(3){animation-delay:.3s}
+@keyframes fzpaDot{0%,80%,100%{transform:translateY(0);opacity:.35}40%{transform:translateY(-4px);opacity:.9}}
+.fzpa-opts{display:flex;flex-wrap:wrap;gap:8px}
+.fzpa-opts button,.fzpa-opts a{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--fz-line3,#C6CDD9);background:var(--fz-surface,#fff);color:var(--fz-text,#0E1220);font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none;transition:border-color .2s,background .2s}
+.fzpa-opts button:hover,.fzpa-opts a:hover{border-color:#4F46E5}
+.fzpa-card{align-self:stretch;border:1px solid var(--fz-line2,#DCE1EA);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--fz-bg,#F6F7FB)}
+.fzpa-card strong{font-size:15px}.fzpa-card span{font-size:13px;color:var(--fz-muted,#4A5568)}
+.fzpa-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#4F46E5;color:#fff!important;font:600 15px Roboto,Arial,sans-serif;cursor:pointer;text-decoration:none}
+.fzpa-primary:hover{background:#4338CA}
+.fzpa-link{background:none;border:0;padding:0;color:var(--fz-muted,#4A5568);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer;align-self:flex-start}
+.fzpa-f{display:flex;flex-direction:column;gap:8px}
+.fzpa-f input,.fzpa-f textarea{min-height:42px;padding:9px 12px;border-radius:12px;border:1px solid var(--fz-line3,#C6CDD9);background:var(--fz-surface,#fff);color:var(--fz-text,#0E1220);font:inherit;font-size:14px}
+.fzpa-err{color:#DC2626;font-size:13px}
+#fzpa-in{display:flex;align-items:flex-end;gap:8px;padding:12px;border-top:1px solid var(--fz-line,#E2E6EE);background:var(--fz-surface,#fff)}
+#fzpa-in textarea{flex:1;resize:none;max-height:110px;min-height:44px;padding:11px 14px;border-radius:14px;border:1px solid var(--fz-line3,#C6CDD9);background:var(--fz-bg,#F6F7FB);color:var(--fz-text,#0E1220);font:inherit;font-size:15px;line-height:1.4}
+#fzpa-in textarea:focus{outline:2px solid #4F46E5;outline-offset:0;border-color:transparent}
+#fzpa-in button{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:#4F46E5;color:#fff;cursor:pointer;display:grid;place-items:center}
+#fzpa-in button:disabled{opacity:.45;cursor:default}
+#fzpa-in svg{width:20px;height:20px}
+#fzpa-foot{padding:0 14px 10px;font-size:11.5px;color:var(--fz-muted,#4A5568);background:var(--fz-surface,#fff);text-align:center}
+#fzpa-foot a{color:inherit;text-decoration:underline}
+#fzpa .fzpa-hp{position:absolute;left:-10000px}
+@media (max-width:640px){#fzpa{right:8px;left:8px;width:auto;bottom:80px;height:calc(100vh - 100px)}#fzpa-btn{right:12px;bottom:12px;padding:0 18px 0 6px}}
+@media (prefers-reduced-motion:reduce){#fzpa.open{animation:none}#fzpa-btn{transition:none}.fzpa-typing i{animation:none}}
+</style>
+<button type="button" id="fzpa-btn" aria-controls="fzpa" aria-expanded="false"><span class="fzpa-av"><img src="https://staging.fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="26" height="26"></span><span>Book a call</span></button>
+<section id="fzpa" role="dialog" aria-label="FizurPro assistant">
+<header><span class="fzpa-av"><img src="https://staging.fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="26" height="26"></span><div class="fzpa-t"><strong>FizurPro Assistant</strong><small>Book a consultation in a few taps</small></div><button type="button" id="fzpa-x" aria-label="Close chat">×</button></header>
+<div id="fzpa-log" aria-live="polite"></div>
+</section>
+<script>
+(function(){
+var C={"ai":false,"rest":"https:\/\/staging.fizurpro.com\/wp-json\/fizurpro\/v1\/chat","ajax":"https:\/\/staging.fizurpro.com\/wp-admin\/admin-ajax.php","post":"https:\/\/staging.fizurpro.com\/wp-admin\/admin-post.php","calendly":"https:\/\/calendly.com\/aiprofizur\/consultation","privacy":"\/preview-pos\/privacy-policy\/","logo":"https:\/\/staging.fizurpro.com\/wp-content\/themes\/fizurpro-wordpress-theme\/assets\/img\/fizurpro-mark.svg"};
+var $=function(id){return document.getElementById(id);};
+var btn=$('fzpa-btn'),box=$('fzpa'),log=$('fzpa-log'),txt=$('fzpa-txt'),send=$('fzpa-send'),form=$('fzpa-in');
+var KEY='fzpa_chat_v2',state={msgs:[],goal:'',timing:''},busy=false,started=false,ai=!!C.ai;
+function load(){try{var s=JSON.parse(sessionStorage.getItem(KEY)||'null');if(s&&s.msgs){state=s;}}catch(e){}}
+function save(){try{sessionStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function ev(n,p){try{if(localStorage.getItem('fzp_consent')==='yes'&&typeof window.gtag==='function'){gtag('event',n,p||{});}}catch(e){}}
+function el(t,c,x){var e=document.createElement(t);if(c){e.className=c;}if(x!=null){e.textContent=x;}return e;}
+function down(){log.scrollTop=log.scrollHeight;}
+function esc(s){return s.replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function fmt(s){var h=esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>').replace(/\b([\w.+-]+@[\w-]+\.[\w.]+)\b/g,'<a href="mailto:$1">$1</a>');
+var out='',list=false;h.split('\n').forEach(function(l){var m=l.match(/^\s*[-•*]\s+(.*)/);if(m){if(!list){out+='<ul>';list=true;}out+='<li>'+m[1]+'</li>';}else{if(list){out+='</ul>';list=false;}if(l.trim()){out+='<p>'+l+'</p>';}}});if(list){out+='</ul>';}return out;}
+function bot(t){var d=el('div','fzpa-m fzpa-b');d.innerHTML=fmt(t);log.appendChild(d);down();return d;}
+function me(t){log.appendChild(el('div','fzpa-m fzpa-u',t));down();}
+function clearUi(){log.querySelectorAll('.fzpa-opts,.fzpa-f,.fzpa-typing').forEach(function(n){n.remove();});}
+function chips(list){clearUi();var w=el('div','fzpa-opts');list.forEach(function(o){var b=el('button','',o.label);b.type='button';b.addEventListener('click',o.fn);w.appendChild(b);});log.appendChild(w);down();}
+function typing(){var t=el('div','fzpa-m fzpa-b fzpa-typing');t.innerHTML='<i></i><i></i><i></i>';t.setAttribute('aria-label','Typing');log.appendChild(t);down();return t;}
+function summary(){var u=state.msgs.filter(function(m){return m.role==='user';}).map(function(m){return m.content;}).join(' / ');var s=(state.goal?'Wants to automate: '+state.goal+'. ':'')+(state.timing?'Timeline: '+state.timing+'. ':'')+(u?'Chat: '+u:'');return (s||'Booked via website assistant').slice(0,480);}
+function calUrl(){return C.calendly+'?a1='+encodeURIComponent(summary()+' (via website assistant)')+'&utm_source=fizurpro.com&utm_medium=assistant';}
+function bookCard(){log.querySelectorAll('.fzpa-card').forEach(function(n){n.remove();});var c=el('div','fzpa-card');c.appendChild(el('strong','','Book a consultation'));c.appendChild(el('span','','Pick a time that suits you. Your answers are added to the booking so we can prepare.'));var a=el('a','fzpa-primary','Choose a time ↗︎');a.href=calUrl();a.target='_blank';a.rel='noopener';a.addEventListener('click',function(){ev('assistant_calendly');});c.appendChild(a);var l=el('button','fzpa-link','No time suits me? Send us an email instead');l.type='button';l.addEventListener('click',function(){c.remove();emailForm();});c.appendChild(l);log.appendChild(c);down();}
+function emailForm(){clearUi();var f=el('form','fzpa-f fzpa-card');f.noValidate=true;f.appendChild(el('strong','','Send us your details'));
+var n=el('input');n.placeholder='Your name';n.autocomplete='name';n.setAttribute('aria-label','Your name');var m=el('input');m.type='email';m.placeholder='Work email';m.autocomplete='email';m.setAttribute('aria-label','Work email');
+var t=el('textarea');t.rows=2;t.placeholder='Anything else? (optional)';t.setAttribute('aria-label','Message');var err=el('div','fzpa-err');var go=el('button','fzpa-primary','Send');go.type='submit';
+var s=el('span');s.innerHTML='Used only to reply to you. See our <a href="'+C.privacy+'" target="_blank" rel="noopener">Privacy Policy</a>.';
+[n,m,t,err,go,s].forEach(function(x){f.appendChild(x);});log.appendChild(f);down();n.focus();
+f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';if(!n.value.trim()){err.textContent='Please add your name.';n.focus();return;}if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim())){err.textContent='Please add a valid email address.';m.focus();return;}
+go.disabled=true;go.textContent='Sending…';
+fetch(C.ajax+'?action=fzpa_nonce',{credentials:'same-origin',cache:'no-store'}).then(function(r){return r.json();}).then(function(j){var d=new URLSearchParams();d.append('action','fizurpro_contact');d.append('fizurpro_contact_nonce',j.n);d.append('name',n.value.trim());d.append('email',m.value.trim());if(state.goal){d.append('goals[]',state.goal);}d.append('timing',state.timing);d.append('message',(t.value.trim()?t.value.trim()+'\n\n':'')+summary()+'\n\n(Sent from the website assistant)');d.append('website','');return fetch(C.post,{method:'POST',body:d,credentials:'same-origin'});})
+.then(function(r){f.remove();if(/[?&]contact=sent/.test(r.url)){ev('generate_lead',{form_name:'assistant'});bot('Thank you! Your details are with the FizurPro team and we will reply by email soon. You should also receive a confirmation email.');}else{bot('Sorry, that did not go through. Please email aipro@fizur.tech.');}})
+.catch(function(){f.remove();bot('Sorry, something went wrong. Please email aipro@fizur.tech.');});});}
+/* ---------- AI mode ---------- */
+function ask(text){if(busy||!text.trim()){return;}clearUi();text=text.trim().slice(0,1000);me(text);state.msgs.push({role:'user',content:text});save();busy=true;if(send){send.disabled=true;}var t=typing();
+fetch(C.rest,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'same-origin',body:JSON.stringify({messages:state.msgs.slice(-16),hp:($('fzpa-hp')||{}).value||''})})
+.then(function(r){return r.json();}).then(function(j){t.remove();busy=false;
+if(j&&j.reply){bot(j.reply);state.msgs.push({role:'assistant',content:j.reply});save();if(j.book){bookCard();}else if(j.email){emailForm();}}
+else{ai=false;if(form){form.style.display='none';}bot('I can’t answer free questions right now, but I can still help you book a consultation.');guided();}
+}).catch(function(){t.remove();busy=false;bot('Sorry, I couldn’t reach the server. You can still book a consultation below.');bookCard();}).finally(function(){if(send&&txt){send.disabled=!txt.value.trim();}});}
+function starters(){chips([{label:'Book a consultation',fn:function(){ask('I would like to book a consultation.');}},{label:'What can you automate?',fn:function(){ask('What can you automate for my business?');}},{label:'How much does it cost?',fn:function(){ask('How much does a project cost?');}},{label:'How does it work?',fn:function(){ask('How does working with FizurPro work?');}}]);}
+/* ---------- Guided mode ---------- */
+var GOALS=['Lead capture & follow-up','Customer support / chatbot','Voice AI agent','Orders & inventory','CRM & app integration','Reporting','Something else'],TIMING=['This month','In 1–3 months','Just exploring'];
+function guided(){chips([{label:'Book a consultation',fn:function(){me('Book a consultation');askGoal();}},{label:'What can you automate?',fn:function(){me('What can you automate?');bot('We build n8n workflows, AI agents and chatbots, voice AI agents, and API and CRM integrations. For example: instant lead follow-up, a website chatbot, order and stock updates, and scheduled reports.');guided();}},{label:'How does it work?',fn:function(){me('How does it work?');bot('1. Book a consultation and tell us which task slows your team down.\n2. We suggest a sensible first workflow.\n3. We build it, test it and document it so your team can run it.');guided();}}]);}
+function askGoal(){bot('What would you like to automate first?');chips(GOALS.map(function(g){return{label:g,fn:function(){me(g);state.goal=g;save();bot('How soon do you need it?');chips(TIMING.map(function(t){return{label:t,fn:function(){me(t);state.timing=t;save();clearUi();bot('Thanks! Pick a time that suits you.');bookCard();}};}));}};}));}
+/* ---------- Shell ---------- */
+function hello(){if(ai){bot('Hi there 👋 I’m the FizurPro assistant. I can answer questions about our AI automation services and help you book a consultation. What would you like to automate?');starters();}else{bot('Hi! I can help you book a consultation with FizurPro, or answer a quick question first.');guided();}}
+function restore(){state.msgs.forEach(function(m){if(m.role==='user'){me(m.content);}else{bot(m.content);}});if(ai){starters();}else{guided();}}
+function open(){box.classList.add('open');btn.setAttribute('aria-expanded','true');if(!started){started=true;load();if(state.msgs.length&&ai){restore();}else{hello();}ev('assistant_open');}if(txt){setTimeout(function(){txt.focus();},50);}}
+function close(){box.classList.remove('open');btn.setAttribute('aria-expanded','false');btn.focus();}
+btn.addEventListener('click',function(){box.classList.contains('open')?close():open();});
+$('fzpa-x').addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open')){close();}});
+if(form){form.addEventListener('submit',function(e){e.preventDefault();var v=txt.value;txt.value='';txt.style.height='';send.disabled=true;ask(v);});
+txt.addEventListener('input',function(){send.disabled=!txt.value.trim()||busy;txt.style.height='auto';txt.style.height=Math.min(txt.scrollHeight,110)+'px';});
+txt.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();form.requestSubmit?form.requestSubmit():form.dispatchEvent(new Event('submit'));}});}
+function lift(){var c=$('fzc');var h=(window.innerWidth<=640&&c&&getComputedStyle(c).display!=='none')?Math.round(c.getBoundingClientRect().height)+12:0;btn.style.bottom=h?h+'px':'';box.style.bottom=h?(h+68)+'px':'';box.style.height=h?'calc(100vh - '+(h+88)+'px)':'';}
+lift();setInterval(lift,800);
+})();
+</script>
+	
+8:["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$d"},"style":{"display":"contents"}}]
+9:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:T4264,<link rel="stylesheet" href="/preview-pos/theme/auth.css?v=20c611a"><div class="au au-su"><div class="au-bg" aria-hidden="true"><div class="au-side"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="au-main"><div class="au-top"><img src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="34" height="34"><s></s><span><i></i><i></i><i></i><b></b></span></div>
+<div class="au-tabs"><b></b><s></s></div>
+<div class="au-row1"><div class="au-blk au-wide"><b></b><s></s><em></em></div><div class="au-blk"><i></i><b></b><s></s><s></s></div><div class="au-blk"><i></i><b></b><s></s><s></s></div></div>
+<div class="au-row2"><div class="au-blk"><i></i><b></b><span></span></div><div class="au-blk"><i></i><b></b><span></span></div></div>
+</div></div>
+<main class="au-wrap"><form class="au-card" id="auSignup" data-api="https://staging.fizurpro.com/wp-json/fizurpro-headless/v1/crm-signup" novalidate>
+<img class="au-mark" src="https://fizurpro.com/wp-content/themes/fizurpro-wordpress-theme/assets/img/fizurpro-mark.svg" alt="" width="44" height="44">
+<div class="au-step" data-s="1">
+<h1>Let&rsquo;s get you into your free FizurPro CRM.</h1>
+<p class="au-sub">No credit card required, no software to install. Just takes a few minutes.</p>
+<label>Business email<input type="email" name="email" autocomplete="email" placeholder="name@business-email.com" required></label>
+<button type="button" class="au-btn" data-next>Next</button>
+<p class="au-fine">By continuing you&rsquo;ll be creating or accessing a FizurPro account.</p>
+</div>
+<div class="au-step" data-s="2" hidden>
+<button type="button" class="au-back" data-back>&larr; <span data-email></span></button>
+<h1>Tell us about your business</h1>
+<label>Full name<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+<label>Company<input type="text" name="company" autocomplete="organization" maxlength="190" required></label>
+<label>Country<select name="country" autocomplete="country-name" required><option value="" data-code="">Choose your country</option><option value="Afghanistan" data-code="+93">Afghanistan (+93)</option><option value="Albania" data-code="+355">Albania (+355)</option><option value="Algeria" data-code="+213">Algeria (+213)</option><option value="Andorra" data-code="+376">Andorra (+376)</option><option value="Angola" data-code="+244">Angola (+244)</option><option value="Antigua and Barbuda" data-code="+1">Antigua and Barbuda (+1)</option><option value="Argentina" data-code="+54">Argentina (+54)</option><option value="Armenia" data-code="+374">Armenia (+374)</option><option value="Australia" data-code="+61">Australia (+61)</option><option value="Austria" data-code="+43">Austria (+43)</option><option value="Azerbaijan" data-code="+994">Azerbaijan (+994)</option><option value="Bahamas" data-code="+1">Bahamas (+1)</option><option value="Bahrain" data-code="+973">Bahrain (+973)</option><option value="Bangladesh" data-code="+880">Bangladesh (+880)</option><option value="Barbados" data-code="+1">Barbados (+1)</option><option value="Belarus" data-code="+375">Belarus (+375)</option><option value="Belgium" data-code="+32">Belgium (+32)</option><option value="Belize" data-code="+501">Belize (+501)</option><option value="Benin" data-code="+229">Benin (+229)</option><option value="Bhutan" data-code="+975">Bhutan (+975)</option><option value="Bolivia" data-code="+591">Bolivia (+591)</option><option value="Bosnia and Herzegovina" data-code="+387">Bosnia and Herzegovina (+387)</option><option value="Botswana" data-code="+267">Botswana (+267)</option><option value="Brazil" data-code="+55">Brazil (+55)</option><option value="Brunei" data-code="+673">Brunei (+673)</option><option value="Bulgaria" data-code="+359">Bulgaria (+359)</option><option value="Burkina Faso" data-code="+226">Burkina Faso (+226)</option><option value="Burundi" data-code="+257">Burundi (+257)</option><option value="Cambodia" data-code="+855">Cambodia (+855)</option><option value="Cameroon" data-code="+237">Cameroon (+237)</option><option value="Canada" data-code="+1">Canada (+1)</option><option value="Cape Verde" data-code="+238">Cape Verde (+238)</option><option value="Central African Republic" data-code="+236">Central African Republic (+236)</option><option value="Chad" data-code="+235">Chad (+235)</option><option value="Chile" data-code="+56">Chile (+56)</option><option value="China" data-code="+86">China (+86)</option><option value="Colombia" data-code="+57">Colombia (+57)</option><option value="Comoros" data-code="+269">Comoros (+269)</option><option value="Congo" data-code="+242">Congo (+242)</option><option value="Costa Rica" data-code="+506">Costa Rica (+506)</option><option value="Croatia" data-code="+385">Croatia (+385)</option><option value="Cuba" data-code="+53">Cuba (+53)</option><option value="Cyprus" data-code="+357">Cyprus (+357)</option><option value="Czech Republic" data-code="+420">Czech Republic (+420)</option><option value="Democratic Republic of the Congo" data-code="+243">Democratic Republic of the Congo (+243)</option><option value="Denmark" data-code="+45">Denmark (+45)</option><option value="Djibouti" data-code="+253">Djibouti (+253)</option><option value="Dominica" data-code="+1">Dominica (+1)</option><option value="Dominican Republic" data-code="+1">Dominican Republic (+1)</option><option value="Ecuador" data-code="+593">Ecuador (+593)</option><option value="Egypt" data-code="+20">Egypt (+20)</option><option value="El Salvador" data-code="+503">El Salvador (+503)</option><option value="Equatorial Guinea" data-code="+240">Equatorial Guinea (+240)</option><option value="Eritrea" data-code="+291">Eritrea (+291)</option><option value="Estonia" data-code="+372">Estonia (+372)</option><option value="Eswatini" data-code="+268">Eswatini (+268)</option><option value="Ethiopia" data-code="+251">Ethiopia (+251)</option><option value="Fiji" data-code="+679">Fiji (+679)</option><option value="Finland" data-code="+358">Finland (+358)</option><option value="France" data-code="+33">France (+33)</option><option value="Gabon" data-code="+241">Gabon (+241)</option><option value="Gambia" data-code="+220">Gambia (+220)</option><option value="Georgia" data-code="+995">Georgia (+995)</option><option value="Germany" data-code="+49">Germany (+49)</option><option value="Ghana" data-code="+233">Ghana (+233)</option><option value="Greece" data-code="+30">Greece (+30)</option><option value="Grenada" data-code="+1">Grenada (+1)</option><option value="Guatemala" data-code="+502">Guatemala (+502)</option><option value="Guinea" data-code="+224">Guinea (+224)</option><option value="Guinea-Bissau" data-code="+245">Guinea-Bissau (+245)</option><option value="Guyana" data-code="+592">Guyana (+592)</option><option value="Haiti" data-code="+509">Haiti (+509)</option><option value="Honduras" data-code="+504">Honduras (+504)</option><option value="Hong Kong" data-code="+852">Hong Kong (+852)</option><option value="Hungary" data-code="+36">Hungary (+36)</option><option value="Iceland" data-code="+354">Iceland (+354)</option><option value="India" data-code="+91">India (+91)</option><option value="Indonesia" data-code="+62">Indonesia (+62)</option><option value="Iran" data-code="+98">Iran (+98)</option><option value="Iraq" data-code="+964">Iraq (+964)</option><option value="Ireland" data-code="+353">Ireland (+353)</option><option value="Israel" data-code="+972">Israel (+972)</option><option value="Italy" data-code="+39">Italy (+39)</option><option value="Ivory Coast" data-code="+225">Ivory Coast (+225)</option><option value="Jamaica" data-code="+1">Jamaica (+1)</option><option value="Japan" data-code="+81">Japan (+81)</option><option value="Jordan" data-code="+962">Jordan (+962)</option><option value="Kazakhstan" data-code="+7">Kazakhstan (+7)</option><option value="Kenya" data-code="+254">Kenya (+254)</option><option value="Kiribati" data-code="+686">Kiribati (+686)</option><option value="Kosovo" data-code="+383">Kosovo (+383)</option><option value="Kuwait" data-code="+965">Kuwait (+965)</option><option value="Kyrgyzstan" data-code="+996">Kyrgyzstan (+996)</option><option value="Laos" data-code="+856">Laos (+856)</option><option value="Latvia" data-code="+371">Latvia (+371)</option><option value="Lebanon" data-code="+961">Lebanon (+961)</option><option value="Lesotho" data-code="+266">Lesotho (+266)</option><option value="Liberia" data-code="+231">Liberia (+231)</option><option value="Libya" data-code="+218">Libya (+218)</option><option value="Liechtenstein" data-code="+423">Liechtenstein (+423)</option><option value="Lithuania" data-code="+370">Lithuania (+370)</option><option value="Luxembourg" data-code="+352">Luxembourg (+352)</option><option value="Madagascar" data-code="+261">Madagascar (+261)</option><option value="Malawi" data-code="+265">Malawi (+265)</option><option value="Malaysia" data-code="+60">Malaysia (+60)</option><option value="Maldives" data-code="+960">Maldives (+960)</option><option value="Mali" data-code="+223">Mali (+223)</option><option value="Malta" data-code="+356">Malta (+356)</option><option value="Marshall Islands" data-code="+692">Marshall Islands (+692)</option><option value="Mauritania" data-code="+222">Mauritania (+222)</option><option value="Mauritius" data-code="+230">Mauritius (+230)</option><option value="Mexico" data-code="+52">Mexico (+52)</option><option value="Micronesia" data-code="+691">Micronesia (+691)</option><option value="Moldova" data-code="+373">Moldova (+373)</option><option value="Monaco" data-code="+377">Monaco (+377)</option><option value="Mongolia" data-code="+976">Mongolia (+976)</option><option value="Montenegro" data-code="+382">Montenegro (+382)</option><option value="Morocco" data-code="+212">Morocco (+212)</option><option value="Mozambique" data-code="+258">Mozambique (+258)</option><option value="Myanmar" data-code="+95">Myanmar (+95)</option><option value="Namibia" data-code="+264">Namibia (+264)</option><option value="Nauru" data-code="+674">Nauru (+674)</option><option value="Nepal" data-code="+977">Nepal (+977)</option><option value="Netherlands" data-code="+31">Netherlands (+31)</option><option value="New Zealand" data-code="+64">New Zealand (+64)</option><option value="Nicaragua" data-code="+505">Nicaragua (+505)</option><option value="Niger" data-code="+227">Niger (+227)</option><option value="Nigeria" data-code="+234">Nigeria (+234)</option><option value="North Korea" data-code="+850">North Korea (+850)</option><option value="North Macedonia" data-code="+389">North Macedonia (+389)</option><option value="Norway" data-code="+47">Norway (+47)</option><option value="Oman" data-code="+968">Oman (+968)</option><option value="Pakistan" data-code="+92">Pakistan (+92)</option><option value="Palau" data-code="+680">Palau (+680)</option><option value="Palestine" data-code="+970">Palestine (+970)</option><option value="Panama" data-code="+507">Panama (+507)</option><option value="Papua New Guinea" data-code="+675">Papua New Guinea (+675)</option><option value="Paraguay" data-code="+595">Paraguay (+595)</option><option value="Peru" data-code="+51">Peru (+51)</option><option value="Philippines" data-code="+63">Philippines (+63)</option><option value="Poland" data-code="+48">Poland (+48)</option><option value="Portugal" data-code="+351">Portugal (+351)</option><option value="Qatar" data-code="+974">Qatar (+974)</option><option value="Romania" data-code="+40">Romania (+40)</option><option value="Russia" data-code="+7">Russia (+7)</option><option value="Rwanda" data-code="+250">Rwanda (+250)</option><option value="Saint Kitts and Nevis" data-code="+1">Saint Kitts and Nevis (+1)</option><option value="Saint Lucia" data-code="+1">Saint Lucia (+1)</option><option value="Saint Vincent and the Grenadines" data-code="+1">Saint Vincent and the Grenadines (+1)</option><option value="Samoa" data-code="+685">Samoa (+685)</option><option value="San Marino" data-code="+378">San Marino (+378)</option><option value="Sao Tome and Principe" data-code="+239">Sao Tome and Principe (+239)</option><option value="Saudi Arabia" data-code="+966">Saudi Arabia (+966)</option><option value="Senegal" data-code="+221">Senegal (+221)</option><option value="Serbia" data-code="+381">Serbia (+381)</option><option value="Seychelles" data-code="+248">Seychelles (+248)</option><option value="Sierra Leone" data-code="+232">Sierra Leone (+232)</option><option value="Singapore" data-code="+65">Singapore (+65)</option><option value="Slovakia" data-code="+421">Slovakia (+421)</option><option value="Slovenia" data-code="+386">Slovenia (+386)</option><option value="Solomon Islands" data-code="+677">Solomon Islands (+677)</option><option value="Somalia" data-code="+252">Somalia (+252)</option><option value="South Africa" data-code="+27">South Africa (+27)</option><option value="South Korea" data-code="+82">South Korea (+82)</option><option value="South Sudan" data-code="+211">South Sudan (+211)</option><option value="Spain" data-code="+34">Spain (+34)</option><option value="Sri Lanka" data-code="+94">Sri Lanka (+94)</option><option value="Sudan" data-code="+249">Sudan (+249)</option><option value="Suriname" data-code="+597">Suriname (+597)</option><option value="Sweden" data-code="+46">Sweden (+46)</option><option value="Switzerland" data-code="+41">Switzerland (+41)</option><option value="Syria" data-code="+963">Syria (+963)</option><option value="Taiwan" data-code="+886">Taiwan (+886)</option><option value="Tajikistan" data-code="+992">Tajikistan (+992)</option><option value="Tanzania" data-code="+255">Tanzania (+255)</option><option value="Thailand" data-code="+66">Thailand (+66)</option><option value="Timor-Leste" data-code="+670">Timor-Leste (+670)</option><option value="Togo" data-code="+228">Togo (+228)</option><option value="Tonga" data-code="+676">Tonga (+676)</option><option value="Trinidad and Tobago" data-code="+1">Trinidad and Tobago (+1)</option><option value="Tunisia" data-code="+216">Tunisia (+216)</option><option value="Turkey" data-code="+90">Turkey (+90)</option><option value="Turkmenistan" data-code="+993">Turkmenistan (+993)</option><option value="Tuvalu" data-code="+688">Tuvalu (+688)</option><option value="Uganda" data-code="+256">Uganda (+256)</option><option value="Ukraine" data-code="+380">Ukraine (+380)</option><option value="United Arab Emirates" data-code="+971">United Arab Emirates (+971)</option><option value="United Kingdom" data-code="+44">United Kingdom (+44)</option><option value="United States" data-code="+1">United States (+1)</option><option value="Uruguay" data-code="+598">Uruguay (+598)</option><option value="Uzbekistan" data-code="+998">Uzbekistan (+998)</option><option value="Vanuatu" data-code="+678">Vanuatu (+678)</option><option value="Vatican City" data-code="+39">Vatican City (+39)</option><option value="Venezuela" data-code="+58">Venezuela (+58)</option><option value="Vietnam" data-code="+84">Vietnam (+84)</option><option value="Yemen" data-code="+967">Yemen (+967)</option><option value="Zambia" data-code="+260">Zambia (+260)</option><option value="Zimbabwe" data-code="+263">Zimbabwe (+263)</option></select></label>
+<label>Phone number<div class="au-ph"><span class="au-cc" data-cc aria-label="Country code">+ code</span><input type="tel" name="phone" autocomplete="tel-national" inputmode="tel" maxlength="20" placeholder="Choose a country first" required></div></label>
+<label>Team size<select name="team"><option value="">Choose</option><option>Just me</option><option>2-5</option><option>6-20</option><option>21-100</option><option>100+</option></select></label>
+<input class="au-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="au-chk"><input type="checkbox" name="consent" value="1"> <span>I agree to the <a href="/preview-pos/terms/" target="_blank">Terms</a> and <a href="/preview-pos/privacy-policy/" target="_blank">Privacy Policy</a>.</span></label>
+<button type="submit" class="au-btn">Create my free CRM</button>
+</div>
+<div class="au-step" data-s="3" hidden>
+<div class="au-ok">&#10003;</div>
+<h1>Check your email</h1>
+<p class="au-sub">Thanks, <span data-name></span>. Your free FizurPro CRM is ready. We've sent a link to <b data-email></b> to set your password, then you can log in and open your workspace.</p>
+<a class="au-btn" href="/preview-pos/account/">Go to log in</a>
+</div>
+<p class="au-err" role="alert" hidden></p>
+<p class="au-note">Already have an account? <a href="/preview-pos/account/">Log in</a></p>
+</form></main>
+<footer class="au-foot"><nav><a href="/preview-pos/terms/">Terms of Service</a><a href="/preview-pos/privacy-policy/">Privacy Policy</a><a href="/preview-pos/cookie-policy/">Cookie Policy</a><a href="/preview-pos/contact/">Contact</a></nav><p>&copy; Copyright 2026 FizurPro. All rights reserved. House 29, Road 03, Block C, Aftabnagar, Dhaka-1212.</p></footer>
+</div>a:["$","$1","c",{"children":[[["$","div",null,{"dangerouslySetInnerHTML":{"__html":"$e"},"style":{"display":"contents"}}],"$Lf"],null,"$L10"]}]
+b:["$","$1","h",{"children":[null,[["$","$L11",null,{"children":"$L12"}],null],["$","$L13",null,{"children":["$","div",null,{"hidden":true,"children":["$","$14",null,{"fallback":null,"children":"$L15"}]}]}]]}]
+16:I[4431,[],"OutletBoundary"]
+18:I[5278,[],"AsyncMetadataOutlet"]
+f:["$","$L4",null,{"src":"/preview-pos/theme/auth.js?v=20c611a","strategy":"afterInteractive"}]
+10:["$","$L16",null,{"children":["$L17",["$","$L18",null,{"promise":"$@19"}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:null
+1a:I[622,[],"IconMark"]
+19:{"metadata":[["$","title","0",{"children":"Get started free with FizurPro CRM | FizurPro"}],["$","meta","1",{"name":"description","content":"Start your free FizurPro CRM. Keep leads, deals and follow-ups in one place. No credit card required."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://fizurpro.com/get-started/"}],["$","link","4",{"rel":"icon","href":"https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026-150x150.png","sizes":"32x32"}],["$","link","5",{"rel":"icon","href":"https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026-300x300.png","sizes":"192x192"}],["$","link","6",{"rel":"apple-touch-icon","href":"https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026-300x300.png"}],["$","$L1a","7",{}]],"error":null,"digest":"$undefined"}
+15:"$19:metadata"

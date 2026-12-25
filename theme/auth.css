@@ -1,0 +1,85 @@
+/* Get started / Log in, laid out like the Salesforce trial and log-in pages, in FizurPro CRM colours */
+.au{position:relative;min-height:100vh;min-height:100svh;font-family:Inter,system-ui,sans-serif;color:#03234d;background:#fff}
+.au a{color:#0176d3}
+.au-card label{display:block;text-align:left;margin:0 0 14px;font-size:14px;font-weight:500;color:#181818}
+.au-card input[type=email],.au-card input[type=text],.au-card input[type=tel],.au-card input[type=password],.au-card select{display:block;width:100%;margin-top:6px;padding:11px 14px;border-radius:6px;border:1px solid #747474;background:#fff;color:#181818;font:400 15px Inter,system-ui,sans-serif}
+.au-card input:focus,.au-card select:focus{outline:2px solid #066afe;outline-offset:0;border-color:#066afe}
+.au-card .opt{font-weight:400;color:#747474}
+.au-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.au-chk{display:flex!important;align-items:flex-start;gap:8px;font-weight:400!important;font-size:13.5px!important;color:#3e3e3c!important}
+.au-chk input{margin-top:1px;accent-color:#0176d3;width:16px;height:16px;flex:none}
+.au-btn{display:block;width:100%;margin-top:6px;padding:13px;border:0;border-radius:999px;background:#066afe;color:#fff!important;font:600 16px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none;text-align:center}
+.au-btn:hover{background:#0250d9}.au-btn[disabled]{opacity:.6;cursor:wait}
+.au-back{background:none;border:0;padding:0;margin:0 0 12px;color:#0176d3;font:500 13.5px Inter,sans-serif;cursor:pointer}
+.au-hp{position:absolute!important;left:-9999px;width:1px;height:1px}
+.au-err{margin:12px 0 0;padding:10px 12px;border-radius:6px;background:#fef1ee;color:#ba0517;font-size:13.5px;text-align:left}
+.au-note{margin:18px 0 0;font-size:14px;color:#3e3e3c}
+.au-ok{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:#eef4ff;color:#066afe;display:grid;place-items:center;font-size:28px;font-weight:700}
+
+/* Sign-up: card over a faded workspace */
+.au-su{display:flex;flex-direction:column;overflow:hidden;background:#c9d4e3}
+.au-bg{position:absolute;inset:0;bottom:0;display:flex;pointer-events:none;opacity:.55}
+.au-side{width:72px;background:#e6edf6;display:flex;flex-direction:column;gap:20px;padding:24px 16px}
+.au-side i{display:block;height:40px;border-radius:10px;background:#cfdbea}.au-side i:first-child{background:#b9cff0}
+.au-main{flex:1;display:flex;flex-direction:column;gap:22px;padding:14px 24px 0 24px}
+.au-top{display:flex;align-items:center;gap:16px}.au-top img{opacity:.7}.au-top s{flex:1;max-width:480px;height:40px;margin:0 auto;border-radius:8px;background:#e6edf6;border:1px solid #d8e2ef}
+.au-top span{display:flex;gap:12px}.au-top span i,.au-top span b{width:20px;height:20px;border-radius:50%;background:#c3d0e0}.au-top span b{width:28px;height:28px;background:#b9cff0}
+.au-tabs{display:flex;gap:24px;padding-bottom:16px;border-bottom:1px solid #c3d0e0}.au-tabs b{width:64px;height:20px;border-radius:4px;background:#b6c3d4}.au-tabs s{width:64px;height:14px;margin-top:4px;border-radius:4px;background:#ccd8e6}
+.au-row1{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:20px}.au-row2{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.au-blk{border-radius:16px;background:#e6edf6;border:1px solid #d8e2ef;padding:22px;display:flex;flex-direction:column;gap:12px;min-height:220px}
+.au-wide{background:#cfe0f7}.au-blk b{width:70%;height:22px;border-radius:5px;background:#b6c3d4}.au-blk s{width:85%;height:10px;border-radius:5px;background:#ccd8e6}.au-blk em{width:30%;height:10px;border-radius:5px;background:#a9c4ec}
+.au-blk i{width:30px;height:30px;border-radius:50%;background:#b9cff0}.au-blk span{width:150px;height:150px;margin:20px auto 0;border-radius:50%;background:#b9cff0}
+.au-wrap{position:relative;z-index:1;flex:1;display:flex;align-items:flex-start;justify-content:center;padding:60px 18px 40px}
+.au-su .au-card{width:100%;max-width:420px;background:#fff;border-radius:16px;padding:28px 48px 32px;box-shadow:0 4px 24px rgba(3,35,77,.12);text-align:center}
+.au-mark{display:block;margin:0 auto 12px}
+.au-su .au-card h1{margin:0 0 12px;font:700 24px/1.3 Inter,system-ui,sans-serif;color:#03234d;letter-spacing:-.01em}
+.au-sub{margin:0 0 22px;font-size:14.5px;line-height:1.45;color:#181818}
+.au-fine{margin:26px 0 0;font-size:14px;color:#181818}
+.au-foot{position:relative;z-index:1;background:#fff;padding:22px 32px 24px;font-size:13px;color:#181818}
+.au-foot nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:10px}.au-foot a{color:#181818;text-decoration:underline;text-underline-offset:2px}.au-foot p{margin:0;line-height:1.5}
+
+/* Log-in: card left, free offer right */
+.au-li{display:grid;grid-template-columns:1fr 1fr}
+.au-left{display:flex;align-items:center;justify-content:center;padding:40px 20px;background:#f3f3f3}
+.au-lcard{width:100%;max-width:380px;background:#fff;border:1px solid #d8d8d8;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.08);overflow:hidden;text-align:center}
+.au-lin{padding:36px 32px 20px}
+.au-lmark{display:inline-block;margin-bottom:12px}
+.au-lcard h1{margin:0 0 26px;font:400 24px/1.3 Inter,system-ui,sans-serif;color:#03234d}
+.au-lcard label{font-size:12px;font-weight:600;margin-bottom:12px}
+.au-lcard input[type=text],.au-lcard input[type=password]{padding:8px 12px;border-radius:4px;font-size:14px;margin-top:4px}
+.au-lcard .au-btn{border-radius:4px;padding:9px;font-size:14px;font-weight:500;background:#0176d3}
+.au-lcard .au-btn:hover{background:#014486}
+.au-or{display:flex;align-items:center;gap:10px;margin:16px 0 14px;color:#747474;font-size:13px}.au-or::before,.au-or::after{content:"";flex:1;height:1px;background:#3e3e3c;opacity:.45}
+.au-lfoot{background:#f3f3f3;padding:18px 20px 16px;font-size:13px;color:#181818}.au-lfoot p{margin:0}
+.au-try{display:inline-block;margin-left:12px;padding:6px 14px;border:1px solid #747474;border-radius:4px;background:#fff;text-decoration:none;color:#0176d3!important}
+.au-copy{margin-top:14px!important;font-size:12px;color:#3e3e3c}.au-copy a{text-decoration:none}
+.au-promo{position:relative;overflow:hidden;padding:56px 24px 0 26px;background:linear-gradient(180deg,#eaf5fe 0%,#cfe9fe 60%,#a4d4fb 100%);color:#03234d}
+.au-promo h2{margin:0 0 30px;font:700 44px/1.1 Inter,system-ui,sans-serif;letter-spacing:-.02em}
+.au-promo p{margin:0 0 22px;font-size:18px;color:#181818}.au-promo .au-pb{font-weight:600}
+.au-promo ul{list-style:none;margin:0 0 30px;padding:0;font-size:19px;color:#181818}
+.au-promo li{position:relative;padding-left:40px;margin:0 0 20px}
+.au-promo li::before{content:"";position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:#fff}
+.au-promo li::after{content:"";position:absolute;left:10px;top:6px;width:5px;height:10px;border:solid #03234d;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.au-start{display:block;padding:14px;border-radius:999px;background:#066afe;color:#fff!important;text-align:center;font-weight:600;font-size:16px;text-decoration:none;box-shadow:0 0 0 2px rgba(255,255,255,.6)}
+.au-start:hover{background:#0250d9}
+.au-shot{position:relative;height:250px;margin-top:50px}
+.au-win{position:absolute;left:10%;top:30px;width:62%;height:240px;background:#fff;border-radius:10px;box-shadow:0 10px 30px rgba(3,35,77,.18);overflow:hidden}
+.au-wtop{display:flex;align-items:center;gap:10px;padding:8px 10px;border-bottom:1px solid #e5e5e5}.au-wtop s{width:40%;height:10px;border-radius:5px;background:#e5e5e5;margin:0 auto}
+.au-wbody{display:flex;height:100%}.au-wbody>i{width:28px;background:#03234d}.au-wbody>div{flex:1;padding:12px;display:flex;flex-direction:column;gap:10px}
+.au-wbody b{width:50%;height:12px;border-radius:4px;background:#cfe0f7}.au-wbody em{height:34px;border-radius:6px;background:#f3f6fa}
+.au-task{position:absolute;right:6%;top:0;width:180px;background:#fff;border-radius:8px;box-shadow:0 10px 30px rgba(3,35,77,.2);padding:12px;display:flex;flex-direction:column;gap:9px;font-size:12px;color:#181818}
+.au-task strong{color:#0176d3;font-size:13px}.au-task span{padding-left:20px;position:relative;border-bottom:3px solid #066afe;padding-bottom:4px}.au-task span::before{content:"";position:absolute;left:0;top:1px;width:12px;height:12px;border:1px solid #747474;border-radius:2px}
+.au-tick{position:absolute;right:2%;top:-24px;width:56px;height:56px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(3,35,77,.2);display:grid;place-items:center;color:#066afe;font-size:28px;font-weight:700}
+
+@media(max-width:900px){.au-li{grid-template-columns:1fr}.au-promo{display:none}.au-left{min-height:100vh}}
+@media(max-width:760px){.au-side{display:none}.au-row1{grid-template-columns:1fr}.au-row2{grid-template-columns:1fr}.au-su .au-card{padding:26px 22px 24px}.au-2{grid-template-columns:1fr}.au-wrap{padding-top:28px}}
+
+/* show/hide password */
+.au-pw{position:relative;display:block}.au-pw input{width:100%;padding-right:44px!important}
+.au-eye{position:absolute;right:4px;top:calc(50% + 2px);transform:translateY(-50%);width:34px;height:28px;border:0;background:none;display:grid;place-items:center;cursor:pointer;border-radius:4px;color:#5c5c5c}
+.au-eye:hover{background:#f3f3f3;color:#181818}.au-eye:focus-visible{outline:2px solid #0176d3}
+.au-eye svg{width:20px;height:20px;fill:currentColor}.au-eye .au-ec{display:none}
+.au-eye[aria-pressed=true] .au-eo{display:none}.au-eye[aria-pressed=true] .au-ec{display:block}
+.au-ph{display:flex;gap:8px;margin-top:6px}.au-card .au-ph input[type=tel]{margin-top:0;flex:1;min-width:0}
+.au-cc{flex:none;display:flex;align-items:center;justify-content:center;min-width:72px;padding:0 12px;border:1px solid #747474;border-radius:6px;background:#f3f3f3;color:#706e6b;font:500 15px Inter,system-ui,sans-serif}
+.au-cc.on{color:#181818;background:#fff}

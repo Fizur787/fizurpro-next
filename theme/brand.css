@@ -1,0 +1,196 @@
+/* ===== v10: FizurPro logo palette (indigo #4f46e5 + cyan #06b6d4) ===== */
+:root{--green:#4f46e5;--green-dark:#4338ca;--green-light:#818cf8;--green-soft:rgba(79,70,229,.18);--chev:rgba(165,180,252,.92)}
+html[data-theme=light] body,html[data-theme=light] .benefits,html[data-theme=light] .features,html[data-theme=light] .reviews,html[data-theme=light] .pricing,html[data-theme=light] .insights,html[data-theme=light] .c-wrap,html[data-theme=light] .pg-sec{background:#f7f9fc}
+html[data-theme=light] .cta .fade-t{background:linear-gradient(to bottom,#f7f9fc,transparent)}
+.progress{background:linear-gradient(90deg,#4f46e5,#06b6d4)}
+.nav::before{background:linear-gradient(180deg,rgba(255,255,255,.65),rgba(255,255,255,.12) 40%,rgba(255,255,255,.04) 60%,rgba(6,182,212,.55))}
+.nav-links a.active{color:#c7d2fe;background:rgba(79,70,229,.28)}
+.nav-links a:hover{color:#fff}
+html[data-theme=light] .nav.scrolled::before{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(0,0,0,.06) 50%,rgba(6,182,212,.5))}
+html[data-theme=light] .nav.scrolled .nav-links a.active{color:#4338ca;background:rgba(79,70,229,.1)}
+.btn-hair:hover{border-color:#818cf8}
+a:focus-visible{outline-color:#818cf8}
+/* Neural hero */
+.title em,.c-hero h1 em{background:linear-gradient(90deg,#a5b4fc,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rule{background:linear-gradient(180deg,rgba(129,140,248,.7),rgba(165,180,252,.92) 52%,rgba(6,182,212,.25))}
+.hcta{background:linear-gradient(180deg,rgba(6,12,22,0) 45%,rgba(6,12,22,.12) 78%,rgba(6,12,22,.28) 100%),linear-gradient(90deg,rgba(129,140,248,.22) 0%,rgba(165,180,252,.08) 22%,rgba(176,206,238,.03) 55%,rgba(34,211,238,.1) 100%),linear-gradient(90deg,rgba(255,255,255,.24) 0%,rgba(255,255,255,.17) 12%,rgba(255,255,255,.11) 26%,rgba(255,255,255,.07) 42%,rgba(255,255,255,.05) 60%,rgba(255,255,255,.04) 100%);box-shadow:0 -2px 20px rgba(129,140,248,.25),0 0 34px rgba(34,211,238,.16),inset 0 1.6px 0 0 rgba(240,242,255,.45)}
+.hcta:hover{box-shadow:0 -2px 26px rgba(129,140,248,.45),0 0 44px rgba(79,70,229,.35),inset 0 1.6px 0 0 rgba(240,242,255,.55)}
+.hcta::before{background:linear-gradient(180deg,rgba(246,248,255,.95) 0%,rgba(246,248,255,.2) 45%,rgba(246,248,255,0) 78%),linear-gradient(90deg,rgba(165,180,252,.95) 0%,rgba(199,210,254,.7) 12%,rgba(226,230,234,.03) 32%,rgba(214,226,240,.02) 62%,rgba(165,243,252,.7) 90%,rgba(103,232,249,.95) 100%)}
+.eyebrow i::after{border-color:#818cf8}
+/* Benefits / features */
+.blob{background:#3730a3}
+.f-card,.rv-card,.pv{background:#0c0c14}
+.f-card{border-color:rgba(129,140,248,.22)}.f-card:hover{border-color:rgba(129,140,248,.55)}
+.f-panel{background:radial-gradient(circle at 50% 78%,rgba(79,70,229,.24),transparent 55%),linear-gradient(180deg,#12121c,#0e0e17)}
+.timeline{color:#a5b4fc}.timeline i{border-top-color:rgba(165,180,252,.55)}
+.bar{background:rgba(129,140,248,.25)}.bar.on{box-shadow:0 0 8px rgba(79,70,229,.7)}
+.automate{background:linear-gradient(100deg,#818cf8,#6366f1 40%,#4f46e5);box-shadow:0 6px 20px rgba(79,70,229,.5)}
+.metric span{color:#67e8f9}
+.flow{filter:hue-rotate(92deg)}
+.tilt::after{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(129,140,248,.16),transparent 42%)}
+@media (prefers-reduced-motion:no-preference){@keyframes pulse{50%{box-shadow:0 6px 34px rgba(99,102,241,.9)}}@keyframes glow{50%{box-shadow:0 0 0 6px rgba(79,70,229,.24)}}}
+html[data-theme=light] .f-panel{background:radial-gradient(circle at 50% 78%,rgba(79,70,229,.12),transparent 55%),linear-gradient(180deg,#f6f7ff,#eef0ff)}
+html[data-theme=light] .timeline{color:#4338ca}html[data-theme=light] .timeline i{border-top-color:rgba(67,56,202,.35)}
+html[data-theme=light] .bar{background:rgba(79,70,229,.2)}html[data-theme=light] .bar.on{background:#4f46e5}html[data-theme=light] .metric span{color:#0891b2}
+/* Reviews */
+.rv-card{border-color:rgba(129,140,248,.2)}.rv-card:hover{border-color:rgba(129,140,248,.55)}
+/* Process */
+.process{background:radial-gradient(circle at 15% 20%,#dfe3ff,transparent 45%),radial-gradient(circle at 85% 85%,#d4f4fa,transparent 45%),#f6f7ff;color:#102033}
+.process h2 .g{background-image:linear-gradient(90deg,#4f46e5,#06b6d4 50%,#4f46e5)}
+.p-line{background:linear-gradient(#4f46e5,#06b6d4 50%,rgba(6,182,212,0))}
+.p-dot{background:linear-gradient(135deg,#4f46e5,#06b6d4)}
+.p-chip:hover{box-shadow:0 10px 24px rgba(79,70,229,.25)}
+.process .lead,.pm-items div{color:#5c6b7a}
+/* Pricing */
+.spot::before{background:radial-gradient(circle 460px at var(--x) var(--y),rgba(129,140,248,.85),transparent 60%)}
+.pbadge{background:linear-gradient(110deg,#4f46e5 40%,#a5b4fc 50%,#4f46e5 60%);background-size:250% 100%}
+.ck{border-color:rgba(129,140,248,.5);background:rgba(79,70,229,.16);color:#a5b4fc}
+html[data-theme=light] .ck{color:#4f46e5}
+/* Insights cards */
+.in-all{border-color:rgba(129,140,248,.55);color:#a5b4fc}.in-all:hover{background:#4f46e5;color:#fff}
+.pv{border-color:rgba(129,140,248,.2)}.pv:hover{border-color:rgba(129,140,248,.6);box-shadow:0 22px 50px rgba(79,70,229,.2)}
+.pv-cat{background:#4f46e5}.pv-d,.pv .more{color:#a5b4fc}
+html[data-theme=light] .pv-d,html[data-theme=light] .pv .more,html[data-theme=light] .in-all{color:#4f46e5}
+.pv-art{background:radial-gradient(circle at 20% 30%,rgba(129,140,248,.6),transparent 45%),radial-gradient(circle at 80% 70%,rgba(6,182,212,.5),transparent 50%),linear-gradient(135deg,#1e1b4b,#0b1220);background-size:160% 160%}
+/* CTA + footer */
+.cta video{filter:none}
+.cb.solid{background:#4f46e5}.cb.solid:hover{background:#4338ca}
+.sf-soc a:hover{border-color:#818cf8;color:#a5b4fc;background:rgba(79,70,229,.12)}
+.sf-col a:hover,.sf-bot a:hover{color:#a5b4fc}
+html[data-theme=light] .sf-soc a:hover{color:#4f46e5;border-color:#4f46e5}
+html[data-theme=light] .sf-col a:hover,html[data-theme=light] .sf-bot a:hover{color:#4f46e5}
+/* Contact + pages */
+.c-card{border-color:rgba(129,140,248,.22)}
+.c-card,.st-card,.sv-card{background:#0c0c14}
+.c-btn,.fz-submit{background:#4f46e5}
+.c-btn:hover,.fz-submit:hover{background:#4338ca;box-shadow:0 12px 26px rgba(79,70,229,.4)}
+.chk li::before{color:#a5b4fc;background:rgba(79,70,229,.16);border-color:rgba(129,140,248,.5)}
+.c-mail a{color:#a5b4fc}
+html[data-theme=light] .chk li::before,html[data-theme=light] .c-mail a{color:#4f46e5}
+.fz-chip:hover span{border-color:rgba(129,140,248,.65)}
+.fz-chip input:checked+span,html[data-theme=light] .fz-chip input:checked+span{background:#4f46e5;border-color:#4f46e5;color:#fff;box-shadow:0 6px 18px rgba(79,70,229,.4)}
+.fz-chip input:focus-visible+span{outline-color:#818cf8}
+.fz-form input:focus,.fz-form textarea:focus{border-color:#6366f1;box-shadow:0 0 0 4px rgba(99,102,241,.2)}
+.notice{background:rgba(79,70,229,.12);border-color:rgba(129,140,248,.5);color:#e0e7ff}
+html[data-theme=light] .notice{color:#3730a3}
+html[data-theme=light] .c-card,html[data-theme=light] .st-card,html[data-theme=light] .sv-card{background:#fff}
+/* WordPress admin bar offset */
+.admin-bar .nav{top:44px}@media(max-width:782px){.admin-bar .nav{top:58px}}
+
+/* Centre the main menu links in the header bar on wide screens. */
+@media(min-width:1100px){.nav-links{position:absolute;left:50%;transform:translateX(-50%);margin:0}.nav-actions{margin-left:auto}}
+/* Give the hero a little more space below the header bar. */
+@media(min-width:900px){.hero-in{margin-top:56px}.hero .rule{height:24px}}
+/* Phone menu: one list per level, like a drill-down, with arrows and a back button. */
+.mobile-menu{display:none;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:0;font-family:Sora,sans-serif;font-size:19px;font-weight:400;overflow-y:auto}
+.mobile-menu.open{display:flex}
+.mm-panel{display:none;flex-direction:column;min-height:100%;padding:14px 26px 30px}
+#mm[data-p=main] [data-k=main],#mm[data-p=svc] [data-k=svc],#mm[data-p=abt] [data-k=abt],#mm[data-p=con] [data-k=con]{display:flex;animation:mm-in .28s ease}
+@keyframes mm-in{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.mm-top{height:52px;display:flex;align-items:center;margin-bottom:22px}
+.mm-x,.mm-back{background:none;border:0;color:inherit;padding:8px;margin-left:-8px;cursor:pointer;display:inline-flex}
+.mm-x svg,.mm-back svg,.mm-ar{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.mm-head{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;margin-bottom:22px}
+.mm-head .mm-back{position:absolute;left:0}
+.mm-head span{font-size:20px;font-weight:500;letter-spacing:.08em}
+.mm-row{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:20px 0;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;text-decoration:none}
+.mm-ar{flex:none;opacity:.85}
+.mm-foot{margin-top:auto;padding-top:34px}
+.mm-foot .btn-nav{display:flex;justify-content:center;width:100%}
+.mobile-menu{background:#05080d}html[data-theme=light] .mobile-menu{background:#fff}
+/* Phone menu, centred: no arrows, each list sits in the middle of the screen. */
+.mm-panel{position:relative;justify-content:flex-start;align-items:center;text-align:center;padding:84px 26px 110px}
+.mm-top{position:absolute;top:14px;left:26px;margin:0}
+.mm-ar{display:none}
+.mm-row{justify-content:center;text-align:center;width:auto;padding:14px 0;font-size:21px}
+.mm-head{width:100%;max-width:340px;margin-bottom:18px}
+.mm-foot{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin-top:28px;padding-top:0;width:100%;max-width:280px}
+/* Phone menu: buttons keep their full height, Log in sits under them, and the Ask button hides while the menu is open. */
+.mm-foot .btn-nav{margin:0;min-height:48px;align-items:center}
+.mm-foot .mm-sign{margin-top:6px;align-self:center}
+body:has(#mm.open) #fzai-btn{display:none}
+body:has(#mm.open){overflow:hidden}
+html[data-theme=light] .mm-foot .btn-hair{color:#222325;border-color:rgba(0,0,0,.25)}
+html[data-theme=light] .mm-foot .btn-hair:hover{color:#4f46e5;border-color:#818cf8}
+@media (max-height:640px){.mm-panel{padding-top:72px}.mm-row{padding:10px 0}}
+/* Client cards: logo on top, company name under it, then the business category. */
+.clients .cl-card{position:relative;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:14px;min-width:240px;width:240px;padding:20px 18px 22px}
+.clients .cl-card>span:not(.cl-logo){display:block}
+.clients .cl-card small{margin-top:6px}
+.clients .cl-card i{position:absolute;top:12px;right:14px;margin:0}
+@media(max-width:640px){.clients .cl-card{min-width:210px;width:210px}}
+/* AI card: the cursor glides to the Automate button, clicks it, then drifts off. */
+@media (prefers-reduced-motion:no-preference){
+.f-panel .cursor{animation:fp-cur 5.2s cubic-bezier(.45,.05,.35,1) infinite;translate:none;scale:1;z-index:3}
+.f-panel .cursor::after{content:"";position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.85);opacity:0;animation:fp-ring 5.2s ease-out infinite}
+.f-panel .automate{animation:pulse 2.4s ease-in-out infinite,fp-press 5.2s ease-in-out infinite}
+@keyframes fp-cur{0%{left:82%;top:104%;opacity:0;scale:1}8%{opacity:1}26%{left:58%;top:74%}44%{left:24%;top:83%;scale:1}49%{left:24%;top:83.6%;scale:.78}54%{left:24%;top:83%;scale:1}66%{left:25%;top:82%;rotate:0deg}84%{left:66%;top:62%;opacity:1;rotate:-6deg}100%{left:82%;top:104%;opacity:0;rotate:0deg}}
+@keyframes fp-ring{0%,47%{opacity:0;scale:.3}50%{opacity:.9;scale:.6}64%,100%{opacity:0;scale:1.9}}
+@keyframes fp-press{0%,46%,58%,100%{scale:1;filter:none}50%{scale:.94;filter:brightness(1.25)}}
+}
+/* Desktop mega menus */
+.nd{position:static;display:flex;align-items:center}
+.mega{position:absolute;top:100%;left:50%;width:min(1240px,calc(100vw - 24px));translate:-50% 0;padding-top:16px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility 0s .2s;z-index:50;font-family:Manrope,Sora,sans-serif}
+.nd:hover .mega,.nd:focus-within .mega{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+.mega-in{display:grid;gap:28px;padding:30px 36px 32px;border-radius:24px;background:#0b1018;border:1px solid rgba(255,255,255,.1);box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:left}
+.mg-4{grid-template-columns:repeat(4,1fr)}.mg-3{grid-template-columns:repeat(3,1fr)}.mg-2{grid-template-columns:repeat(2,1fr);max-width:620px;margin:0 auto}
+.mg-col h4{margin:0 0 12px;font:600 12px/1.3 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5fe3a1}
+.nav-links .mega a{display:block;padding:7px 0;border-radius:0;background:none;color:#e8edf5;font-size:14.5px;font-weight:500;animation:none}
+.nav-links .mega a:hover{background:none;color:#5fe3a1}
+.nav-links .nd>a::after{content:"";display:inline-block;width:5px;height:5px;margin-left:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-3px) rotate(45deg);opacity:.6}
+html[data-theme=light] .mega-in{background:#fff;border-color:rgba(0,0,0,.08);box-shadow:0 24px 60px rgba(15,23,42,.14)}
+html[data-theme=light] .nav-links .mega a{color:#222325}
+html[data-theme=light] .mg-col h4{color:#0a8a55}
+/* Account icon */
+.acct-btn{width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#fff;margin-left:10px;transition:background .2s}
+.acct-btn:hover{background:rgba(255,255,255,.14)}
+.acct-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+html[data-theme=light] .nav.scrolled .acct-btn{color:#222325;border-color:rgba(0,0,0,.15);background:rgba(0,0,0,.03)}
+@media(max-width:899px){.acct-btn{margin-left:auto}.acct-btn+.theme-btn{margin-left:8px}}
+.mm-sign{display:block;margin-top:16px;font-size:15px;opacity:.8;text-decoration:underline;text-underline-offset:4px}
+/* Sign-in page */
+.acc-sec{padding:40px 20px 100px}
+.acc-card{max-width:440px;margin:0 auto;padding:34px 30px;border-radius:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.acc-card label{display:block;margin:0 0 16px;font-size:13.5px;font-weight:600}
+.acc-card input[type=text],.acc-card input[type=password]{display:block;width:100%;margin-top:7px;padding:13px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(0,0,0,.25);color:inherit;font:inherit;font-weight:400}
+.acc-card input:focus{outline:2px solid #1dbf73;outline-offset:1px}
+.acc-card .acc-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:-2px 0 22px;font-size:13.5px}
+.acc-card .acc-row label{margin:0;font-weight:500;display:flex;align-items:center;gap:8px}
+.acc-card .acc-row a,.acc-note a{text-decoration:underline;text-underline-offset:3px}
+.acc-card button{width:100%;padding:14px;border:0;border-radius:999px;background:#1dbf73;color:#fff;font:600 15px Sora,sans-serif;cursor:pointer}
+.acc-card button:hover{filter:brightness(1.08)}
+.acc-note{margin:20px 0 0;text-align:center;font-size:13.5px;opacity:.8}
+html[data-theme=light] .acc-card{background:#fff;border-color:rgba(0,0,0,.08);box-shadow:0 20px 50px rgba(15,23,42,.08)}
+html[data-theme=light] .acc-card input[type=text],html[data-theme=light] .acc-card input[type=password]{background:#f7f8fa;border-color:rgba(0,0,0,.14)}
+/* Resource library */
+.lib-sec{padding:30px 20px 100px;max-width:1160px;margin:0 auto}
+.lib-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:44px}
+@media(max-width:900px){.lib-grid{grid-template-columns:1fr}}
+.lib-card{display:flex;flex-direction:column;padding:26px 24px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.lib-kind{font:600 11.5px Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5fe3a1}
+.lib-card h3{margin:12px 0 8px;font-size:19px;line-height:1.3}
+.lib-card p{margin:0 0 22px;font-size:14.5px;line-height:1.6;opacity:.8;flex:1}
+.lib-dl{align-self:flex-start;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-weight:600;font-size:14px}
+.lib-dl::before{content:"\1F512";margin-right:8px;font-size:12px}
+.unlocked .lib-dl{background:#1dbf73;border-color:#1dbf73;color:#fff}
+.unlocked .lib-dl::before{content:"\2193"}
+.lib-join h2,.lib-done h2{margin:0 0 6px;font-size:24px;text-align:center}
+.lib-sub{margin:0 0 22px;text-align:center;font-size:14.5px;opacity:.8}
+.lib-sub a{text-decoration:underline;text-underline-offset:3px}
+.acc-card label .opt{font-weight:400;opacity:.6}
+.lib-join .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.lib-consent{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;font-size:13px!important;line-height:1.5;opacity:.85}
+.lib-consent input{margin-top:3px;flex:none}
+.lib-consent a{text-decoration:underline}
+.lib-msg{margin:14px 0 0;text-align:center;font-size:14px;color:#ff9b9b;min-height:1em}
+.lib-done{display:none}.unlocked .lib-join{display:none}.unlocked .lib-done{display:block}
+html[data-theme=light] .lib-card{background:#fff;border-color:rgba(0,0,0,.08)}
+html[data-theme=light] .lib-kind{color:#0a8a55}
+html[data-theme=light] .lib-dl{border-color:rgba(0,0,0,.2)}
+html[data-theme=light] .lib-msg{color:#c0392b}
+/* light mode: the closing call-to-action band stays dark, so keep its text and outline button light */
+html[data-theme=light] .cta{color:#fff;background:#000}
+html[data-theme=light] .cta h2{color:#fff}
+html[data-theme=light] .cta p{color:rgba(255,255,255,.75)}
+html[data-theme=light] .cta .cb.glass{color:#fff;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08)}
+html[data-theme=light] .cta .cb.glass:hover{background:rgba(255,255,255,.16)}
