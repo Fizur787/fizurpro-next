@@ -9514,5 +9514,331 @@
         "inLanguage": "en"
       }
     ]
+  },
+  "services__pos-system": {
+    "title": "POS System for Shops & Restaurants, CRM Connected | FizurPro",
+    "description": "POS system connected to your CRM, website and reports. Easy setup guide, 3 months free, then from $0.99 a month (৳99 in Bangladesh). Join early access.",
+    "canonical": "https://fizurpro.com/services/pos-system/",
+    "og": {
+      "type": "website",
+      "site_name": "FizurPro",
+      "title": "POS System for Shops & Restaurants, CRM Connected | FizurPro",
+      "description": "POS system connected to your CRM, website and reports. Easy setup guide, 3 months free, then from $0.99 a month (৳99 in Bangladesh). Join early access.",
+      "url": "https://fizurpro.com/services/pos-system/",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg",
+      "image:width": "1200",
+      "image:height": "630",
+      "image:alt": "FizurPro: Automate busywork with n8n and AI"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-share-1200x630-1.jpg"
+    },
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://fizurpro.com/#organization",
+            "name": "FizurPro",
+            "url": "https://fizurpro.com/",
+            "description": "n8n and AI automation agency building workflows, AI agents, chatbots and API/CRM integrations for growing businesses.",
+            "slogan": "Plan Smarter. Automate Faster. Build Reliable Digital Operations.",
+            "email": "aipro@fizur.tech",
+            "founder": {
+              "@id": "https://fizurpro.com/#founder"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "House 29, Road 03, Block C, Aftabnagar",
+              "addressLocality": "Dhaka",
+              "postalCode": "1212",
+              "addressCountry": "BD"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Europe"
+            ],
+            "knowsAbout": [
+              "n8n",
+              "Workflow automation",
+              "AI agents",
+              "Chatbots",
+              "API integration",
+              "CRM integration",
+              "Primavera P6",
+              "Project controls",
+              "AWS",
+              "Windows Server"
+            ],
+            "sameAs": [
+              "https://www.linkedin.com/in/md-mostafizur-rahman-a997883a4/",
+              "https://www.facebook.com/fizurtech",
+              "https://www.instagram.com/fizurtech/",
+              "https://www.fiverr.com/fizur_bd"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "aipro@fizur.tech",
+              "url": "https://calendly.com/aiprofizur/consultation",
+              "availableLanguage": [
+                "English",
+                "Bengali"
+              ],
+              "telephone": "+8801760470637"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "FizurPro Services",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI & Workflow Automation",
+                    "url": "https://fizurpro.com/services/ai-workflow-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Project Management & Project Controls",
+                    "url": "https://fizurpro.com/services/project-management-project-controls/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website Development & SEO",
+                    "url": "https://fizurpro.com/services/website-development-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Python, Excel & Data Solutions",
+                    "url": "https://fizurpro.com/services/python-excel-data-solutions/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "IT Infrastructure & Systems Integration",
+                    "url": "https://fizurpro.com/services/it-infrastructure-systems-integration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Complete Growth Package",
+                    "url": "https://fizurpro.com/services/growth-package/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI SEO",
+                    "url": "https://fizurpro.com/services/ai-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Local SEO",
+                    "url": "https://fizurpro.com/services/local-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Google and Meta Ads Management",
+                    "url": "https://fizurpro.com/services/google-meta-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Video Ads",
+                    "url": "https://fizurpro.com/services/ai-video-ads/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Agents and Chatbots",
+                    "url": "https://fizurpro.com/services/ai-agents-chatbots/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "AI Voice Agents",
+                    "url": "https://fizurpro.com/services/ai-voice-agents/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Business Process Automation",
+                    "url": "https://fizurpro.com/services/business-process-automation/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Zapier to n8n Migration",
+                    "url": "https://fizurpro.com/services/zapier-to-n8n-migration/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hire an n8n Developer",
+                    "url": "https://fizurpro.com/services/hire-n8n-developer/"
+                  }
+                }
+              ]
+            },
+            "logo": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "image": "https://fizurpro.com/wp-content/uploads/2026/11/fizurpro-icon-2026.png",
+            "telephone": "+8801760470637"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://fizurpro.com/services/pos-system/#service",
+            "name": "POS System Set-up and CRM Integration",
+            "serviceType": "POS system set-up and integration",
+            "description": "POS system connected to your CRM, website and reports. Easy setup guide, 3 months free, then from $0.99 a month (৳99 in Bangladesh). Join early access.",
+            "url": "https://fizurpro.com/services/pos-system/",
+            "provider": {
+              "@id": "https://fizurpro.com/#organization"
+            },
+            "areaServed": [
+              "United States",
+              "United Kingdom",
+              "United Arab Emirates",
+              "Bangladesh"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://fizurpro.com/services/pos-system/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is FizurPro POS ready to use today?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is in early access. We are setting up businesses in small groups, so you join the list first and we contact you to plan your set-up."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you set up the POS for me?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Every plan includes a step-by-step setup guide. On plans for up to 10 users and above, we also connect your FizurPro CRM. Website connection and your own domain are paid extras."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When do my 3 free months start?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "On the day your POS is ready to use, not on the day you join the list. You do not need a card to join."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What do I pay after the free months?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "From $0.99 a month for 1 user, or ৳99 in Bangladesh. You decide whether to continue. We do not take card details when you join."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you supply tills, printers or card machines?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hardware and card payment fees are not included in the price. Tell us what you already have and we will check whether it can be used before you decide."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use the POS on my own domain?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, as a custom job. Contact us with your domain and number of users and we will send a quote."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "I already use Square, Shopify or another POS. Can you help?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We can connect many existing tools to a CRM, website or report instead of replacing them. We check the available connections on a free call first."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fizurpro.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://fizurpro.com/services/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "POS System",
+                "item": "https://fizurpro.com/services/pos-system/"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://fizurpro.com/services/pos-system/#webpage",
+        "url": "https://fizurpro.com/services/pos-system/",
+        "name": "POS System for Shops & Restaurants, CRM Connected | FizurPro",
+        "isPartOf": {
+          "@id": "https://fizurpro.com/#website"
+        },
+        "about": {
+          "@id": "https://fizurpro.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
   }
 }

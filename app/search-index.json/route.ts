@@ -29,6 +29,7 @@ export async function GET() {
     extra("Insights and guides", "Articles about n8n, AI automation, websites, SEO and project controls.", "/insights/"),
     extra("Free automation resource library", "Free templates and downloads for automation, data and project work.", "/resources/"),
     extra("Get started free with FizurPro CRM", "Create your free FizurPro CRM account for leads, contacts and sales.", "/get-started/"),
+    extra("Get FizurPro POS early access", "3 months free POS for shops, restaurants and online stores, connected to your CRM.", "/get-started/pos/"),
   ];
   return Response.json(items);
 }

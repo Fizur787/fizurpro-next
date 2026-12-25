@@ -1,0 +1,74 @@
+/* FizurPro POS: homepage section, price cards, "Get started free" menu */
+.pos{padding:96px 20px;background:#070b18;color:#fff}
+.pos-in{max-width:1200px;margin:0 auto}
+.pos-top{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;margin-bottom:72px}
+.pos-tag{display:inline-block;padding:6px 14px;border-radius:999px;font:600 13px Sora,sans-serif;color:#a5f3fc;border:1px solid rgba(34,211,238,.4)}
+.pos h2{font:600 clamp(28px,3.3vw,42px)/1.14 Sora,sans-serif;letter-spacing:-.02em;margin:18px 0 16px;text-wrap:balance}
+.pos h2 em{font-style:normal;color:#67e8f9}
+.pos-copy>p{color:#c3cbe0;font-size:17px;line-height:1.6;margin:0 0 20px;max-width:54ch}
+.pos-copy ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px}
+.pos-copy li{display:flex;gap:10px;align-items:center;font-size:16px;color:#e8edf5}
+.pos-copy li svg{width:16px;height:16px;color:#22d3ee;flex:none}
+.pos-btns{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.pos-btn{padding:15px 28px;border-radius:999px;background:#4f46e5;color:#fff;font:700 16px Sora,sans-serif;text-decoration:none;transition:background .2s}
+.pos-btn:hover{background:#6366f1}
+.pos-link{color:#a5b4fc;font:600 15px Sora,sans-serif;text-underline-offset:4px}
+.pos-copy .pos-fine{font-size:14px;margin:18px 0 0;color:#a3aec8}
+.pos-till{display:grid;grid-template-columns:1.35fr 1fr;border-radius:20px;overflow:hidden;background:#f4f6ff;color:#1e1b4b;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.pt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px;align-content:start}
+.pt-h{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;font:700 15px Sora,sans-serif;padding-bottom:4px}
+.pt-h span{font:600 12px Manrope,sans-serif;padding:3px 10px;border-radius:99px;background:#e0e7ff;color:#3730a3}
+.pt-i{min-height:84px;padding:12px;border-radius:12px;display:flex;flex-direction:column;justify-content:space-between;background:#dbeafe}
+.pt-i.b{background:#ffedd5}.pt-i.c{background:#dcfce7}.pt-i.d{background:#fef3c7}.pt-i.e{background:#fce7f3}.pt-i.f{background:#ffe4d6}
+.pt-i b{font:600 14px Sora,sans-serif}.pt-i span{font-size:13px;font-weight:600;color:#475569}
+.pt-rec{display:flex;flex-direction:column;padding:20px 18px;background:#fff;font-size:13.5px}
+.pt-rec>b{font:700 15px Sora,sans-serif;margin-bottom:12px}
+.pt-rec p{display:flex;justify-content:space-between;gap:8px;margin:0;padding:8px 0;border-bottom:1px dashed #dbe0f0}
+.pt-rec i{font-style:normal;font-variant-numeric:tabular-nums}
+.pt-rec .t{border:0;font-weight:800;font-size:16px;margin-top:auto}
+.pt-pay{margin-top:8px;padding:12px;border-radius:10px;background:#4f46e5;color:#fff;text-align:center;font:700 14px Sora,sans-serif}
+.pt-rec small{margin-top:8px;text-align:center;color:#64748b}
+.pos-ph{font:600 clamp(21px,2.2vw,27px) Sora,sans-serif;margin:0 0 20px}
+.pos-cur{display:inline-flex;padding:4px;margin-bottom:20px;border-radius:999px;background:#161c30;border:1px solid rgba(165,180,252,.25)}
+.pos-cur button{border:0;background:none;color:#c3cbe0;padding:10px 18px;border-radius:999px;font:600 14px Sora,"Noto Sans Bengali",sans-serif;cursor:pointer}
+.pos-cur button[aria-pressed=true]{background:#4f46e5;color:#fff}
+.pos-cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.pos-card{display:flex;flex-direction:column;padding:22px 18px;border-radius:16px;background:#0f1528;border:1px solid rgba(165,180,252,.2);color:#fff}
+.pos-card.hot{border-color:#818cf8}
+.pos-card h3,.pos-card h4{font:600 16px/1.3 Sora,sans-serif;margin:0 0 6px;color:inherit}
+.pos-card p{margin:0 0 18px;font-size:14px;line-height:1.45;color:#b4bed6}
+.pos-card em{font:600 13px/1.4 Sora,sans-serif;font-style:normal;color:#a5f3fc;margin-bottom:18px}
+.pos-extra{margin:18px 0 0;font-size:14px;color:#b4bed6}
+html[data-theme=light] .pos-card em{color:#0e7490}html[data-theme=light] .pos-extra{color:#56607a}
+.pos-amt{margin-top:auto;display:flex;align-items:baseline;gap:4px}
+.pos-amt b{font:700 28px Sora,"Noto Sans Bengali",sans-serif;font-variant-numeric:tabular-nums}
+.pos-amt span,.pos-card small{font-size:13px;color:#a3aec8}
+.pos-card a{margin-top:16px;padding:11px 8px;border-radius:999px;text-align:center;font:600 14px Sora,sans-serif;text-decoration:none;color:#fff;border:1px solid rgba(165,180,252,.45);transition:background .2s}
+.pos-card a:hover,.pos-card.hot a{background:#4f46e5;border-color:#4f46e5}
+html[data-theme=light] .pos{background:#eef1fb;color:#14172b}
+html[data-theme=light] .pos h2 em{color:#0e7490}
+html[data-theme=light] .pos-tag{color:#0e7490;border-color:#0e7490}
+html[data-theme=light] .pos-copy>p,html[data-theme=light] .pos-copy .pos-fine{color:#475069}
+html[data-theme=light] .pos-copy li{color:#23283d}html[data-theme=light] .pos-copy li svg{color:#0891b2}
+html[data-theme=light] .pos-link{color:#4338ca}
+html[data-theme=light] .pos-till{box-shadow:0 24px 50px rgba(30,27,75,.16)}
+html[data-theme=light] .pos-cur{background:#fff}html[data-theme=light] .pos-cur button{color:#475069}html[data-theme=light] .pos-cur button[aria-pressed=true]{color:#fff}
+html[data-theme=light] .pos-card{background:#fff;color:#14172b;border-color:#d5daee}html[data-theme=light] .pos-card.hot{border-color:#4f46e5}
+html[data-theme=light] .pos-card p,html[data-theme=light] .pos-amt span,html[data-theme=light] .pos-card small{color:#56607a}
+html[data-theme=light] .pos-card a{color:#4338ca;border-color:#a5b4fc}html[data-theme=light] .pos-card a:hover,html[data-theme=light] .pos-card.hot a{color:#fff}
+@media(max-width:1100px){.pos-cards{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:980px){.pos-top{grid-template-columns:1fr;gap:40px;margin-bottom:56px}}
+@media(max-width:640px){.pos{padding:64px 16px}.pos-cards{grid-template-columns:1fr 1fr;gap:10px}.pos-card{padding:18px 14px}.pos-card.own{grid-column:1/-1}.pos-amt b{font-size:24px}.pt-grid{padding:12px;gap:8px}.pt-rec{padding:16px 12px;font-size:12.5px}.pt-i b{font-size:12.5px}}
+/* Header "Get started free" menu */
+.gs{position:relative;display:flex}
+.gs>button{border:0;cursor:pointer;gap:8px}
+.gs>button::after{content:"";width:6px;height:6px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-2px) rotate(45deg)}
+.gs-menu{position:absolute;right:0;top:100%;width:310px;padding-top:12px;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .2s,transform .2s,visibility 0s .2s;z-index:60}
+.gs:hover .gs-menu,.gs.open .gs-menu{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+.gs.shut .gs-menu{opacity:0;visibility:hidden}
+.gs-menu>div{padding:8px;border-radius:18px;background:#0b1018;border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.gs-menu a{display:block;padding:14px;border-radius:12px;color:#e8edf5;text-decoration:none;white-space:normal}
+.gs-menu a:hover,.gs-menu a:focus-visible{background:rgba(99,102,241,.22)}
+.gs-menu b{display:block;font:600 15px Sora,sans-serif;margin-bottom:3px}
+.gs-menu span{font:500 13px/1.4 Manrope,sans-serif;color:#b4bed6}
+html[data-theme=light] .gs-menu>div{background:#fff;border-color:rgba(0,0,0,.08)}html[data-theme=light] .gs-menu a{color:#222325}html[data-theme=light] .gs-menu span{color:#56607a}
