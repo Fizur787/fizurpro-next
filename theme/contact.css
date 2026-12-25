@@ -46,6 +46,9 @@
 .fz-submit{justify-self:start;display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:600;font-size:16px;color:#fff;background:#1dbf73;padding:15px 28px;border-radius:12px;transition:background .2s,transform .2s,box-shadow .2s}
 .fz-submit:hover{background:#19a463;transform:translateY(-2px);box-shadow:0 12px 26px rgba(29,191,115,.35)}
 .fz-submit[disabled]{opacity:.6;cursor:wait;transform:none}
+.fz-optin{display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-size:14px;line-height:1.5}
+.fz-optin input{flex:none;width:18px;height:18px;margin:2px 0 0;accent-color:#6366f1}
+.fz-optin input:focus-visible{outline:2px solid #6366f1;outline-offset:2px}
 .fz-note{margin:12px 0 0;color:rgba(255,255,255,.55);font-size:13px;line-height:1.6}
 .fz-note a{text-decoration:underline}
 .notice{padding:14px 16px;border-radius:12px;font-size:14px;line-height:1.55;margin-bottom:20px;background:rgba(29,191,115,.12);border:1px solid rgba(29,191,115,.45);color:#c9f7df}
