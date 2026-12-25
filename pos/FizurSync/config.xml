@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+    <namespace>FizurSync</namespace>
+    <version>1.0.0</version>
+    <author>FizurPro</author>
+    <name>FizurPro Store Link</name>
+    <description>Keeps stock in step with a WooCommerce shop and sends new POS customers to the FizurPro CRM.</description>
+</module>
