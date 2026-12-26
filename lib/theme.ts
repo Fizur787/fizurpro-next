@@ -56,6 +56,9 @@ export const WP = (process.env.NEXT_PUBLIC_WP_FORMS || "https://staging.fizurpro
 export const ANALYTICS = process.env.FP_ANALYTICS === "1";
 const A = (meta as unknown as { _analytics?: { gt: string; pixel: string } })._analytics || { gt: "", pixel: "" };
 
+/** GA4 measurement ID, read from the cookie notice script so it is only set in one place. */
+const GA_ID = html("tail").match(/var GA="(G-[A-Z0-9]+)"/)?.[1] || "";
+
 /** Widgets the live theme prints after the footer: cookie notice, website assistant, agent data, visitor stats. */
 export function tailHtml() {
   const esc = (s: string) => s.replace(/\//g, "\\/");
@@ -75,6 +78,10 @@ export function tailHtml() {
 export function analyticsHead(): { src?: string; code?: string }[] {
   if (!ANALYTICS) return [];
   const out: { src?: string; code?: string }[] = [];
+  // Owner/team devices: opening any page with ?fp_internal=on stops Google Analytics on that browser, =off turns it back on.
+  // Must run before the Google tag loads.
+  if (GA_ID)
+    out.push({ code: `(function(){var K='fzp_internal',m=location.search.match(/[?&]fp_internal=(on|off)(&|$)/),on=false;try{if(m){if(m[1]==='on')localStorage.setItem(K,'1');else localStorage.removeItem(K)}on=localStorage.getItem(K)==='1'}catch(e){}if(on)window['ga-disable-${GA_ID}']=true;if(m)addEventListener('load',function(){setTimeout(function(){try{var u=new URL(location.href);u.searchParams.delete('fp_internal');history.replaceState(history.state,'',u.pathname+u.search+u.hash)}catch(e){}var d=document.createElement('div');d.setAttribute('role','status');d.textContent=on?'Your visits on this browser are no longer counted in Google Analytics.':m[1]==='on'?'Could not save the setting. This browser is blocking site storage.':'Your visits on this browser are counted in Google Analytics again.';d.style.cssText='position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:100000;max-width:90vw;background:#0e1524;color:#fff;border:1px solid #4F46E5;border-radius:10px;padding:12px 18px;font:15px/1.4 Roboto,Arial,sans-serif';document.body.appendChild(d);setTimeout(function(){d.remove()},8000)},300)})})();` });
   // Google Analytics is loaded once, by the cookie notice in tail.html, and only after the visitor accepts.
   if (A.pixel)
     out.push({ code: `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');var c=null;try{c=localStorage.getItem('fzp_consent')}catch(e){}fbq('consent',c==='yes'?'grant':'revoke');fbq('init','${A.pixel}');fbq('track','PageView');` });
