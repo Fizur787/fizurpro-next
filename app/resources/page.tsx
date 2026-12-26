@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import Shell from "../Shell";
-import { BP, WP } from "@/lib/theme";
+import { BP, WP, shareMeta } from "@/lib/theme";
 import { SITE } from "@/lib/seo";
 
+const title = "Free Automation Resource Library | FizurPro";
+const description = "Free n8n workflow template, 30 AI prompts for small business and an automation readiness checklist. Sign up free to download.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Free Automation Resource Library | FizurPro" },
-  description: "Free n8n workflow template, 30 AI prompts for small business and an automation readiness checklist. Sign up free to download.",
+  title: { absolute: title },
+  description,
   alternates: { canonical: `${SITE}/resources/` },
+  ...shareMeta(title, description, `${SITE}/resources/`),
 };
 
 const F = `${BP}/library/fp-k7q2`;

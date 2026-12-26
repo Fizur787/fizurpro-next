@@ -13,20 +13,30 @@ export const meta: Record<string, PageInfo> & { _fonts?: string; _icons?: { rel:
 export const fontsHref = (meta._fonts as unknown as string) || "";
 export const html = (key: string) => fs.readFileSync(path.join(dir, `${key}.html`), "utf8").replaceAll("__BP__", BP);
 export const hasPage = (key: string) => fs.existsSync(path.join(dir, `${key}.html`));
+/** Default sharing tags (the site share image) for pages that have none of their own. */
+export const shareMeta = (title: string, description: string, url?: string): Pick<Metadata, "openGraph" | "twitter"> => {
+  const og = meta.home.og!;
+  return {
+    openGraph: { type: "website", siteName: og.site_name, title, description, url,
+      images: [{ url: og.image, width: Number(og["image:width"]), height: Number(og["image:height"]), alt: og["image:alt"] }] },
+    twitter: { card: "summary_large_image", images: [og.image] },
+  };
+};
 export const pageMeta = (key: string): Metadata => {
   const m = meta[key];
   if (!m) return {};
   const og = m.og || {};
   return {
+    ...(og.image ? {} : shareMeta(m.title, m.description, m.canonical)),
     title: { absolute: m.title },
     description: m.description || undefined,
     alternates: m.canonical ? { canonical: m.canonical } : undefined,
-    openGraph: !og.type ? undefined : {
+    ...(og.type && { openGraph: {
       type: (og.type as "website" | "article") || "website",
       siteName: og.site_name, title: og.title, description: og.description, url: og.url,
       images: og.image ? [{ url: og.image, width: Number(og["image:width"]) || undefined, height: Number(og["image:height"]) || undefined, alt: og["image:alt"] }] : undefined,
-    },
-    twitter: !m.twitter?.card ? undefined : { card: (m.twitter?.card as "summary_large_image") || "summary_large_image", images: m.twitter?.image ? [m.twitter.image] : undefined },
+    } }),
+    ...(m.twitter?.card && { twitter: { card: m.twitter.card as "summary_large_image", images: m.twitter.image ? [m.twitter.image] : undefined } }),
   };
 };
 export const pageLd = (key: string) => meta[key]?.ld || [];

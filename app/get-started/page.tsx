@@ -1,14 +1,18 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { BP, WP } from "@/lib/theme";
+import { BP, WP, shareMeta } from "@/lib/theme";
 import { SITE } from "@/lib/seo";
 import { signupScreen } from "@/lib/auth";
 import { countryOptions } from "@/lib/countries";
 
+const title = "Get started free with FizurPro CRM | FizurPro";
+const description = "Start your free FizurPro CRM. Keep leads, deals and follow-ups in one place. No credit card required.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Get started free with FizurPro CRM | FizurPro" },
-  description: "Start your free FizurPro CRM. Keep leads, deals and follow-ups in one place. No credit card required.",
+  title: { absolute: title },
+  description,
   alternates: { canonical: `${SITE}/get-started/` },
+  ...shareMeta(title, description, `${SITE}/get-started/`),
 };
 
 export default function GetStarted() {
