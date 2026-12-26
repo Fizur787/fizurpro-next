@@ -2,11 +2,11 @@
 /**
  * Plugin Name: FizurPro POS link
  * Description: Keeps the stock of linked WooCommerce products in step with FizurPro POS and saves new POS customers as CRM leads. Only products with the meta _fzpos_link are touched.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: FizurPro
  *
  * Install as a must-use plugin: wp-content/mu-plugins/fizurpro-pos-link.php
- * Options: fzpos_url (https://pos.example.com/api/fizursync), fzpos_secret (same as FIZURSYNC_SECRET).
+ * Options: fzpos_show_stock (1 = shoppers see "8 in stock" on linked products), fzpos_url (https://pos.example.com/api/fizursync), fzpos_secret (same as FIZURSYNC_SECRET).
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -117,3 +117,9 @@ function fzpos_send( $msg, $tries = 0 ) {
 	return $ok;
 }
 add_action( 'fzpos_retry', 'fzpos_send', 10, 2 );
+
+/** For testing: show the stock number on linked products, even where the shop's design hides it. */
+add_filter( 'woocommerce_get_stock_html', function ( $html, $p = null ) {
+	if ( ! get_option( 'fzpos_show_stock' ) || ! $p instanceof WC_Product || '1' !== (string) $p->get_meta( '_fzpos_link' ) || ! $p->is_in_stock() || ! $p->managing_stock() ) { return $html; }
+	return '<p class="stock in-stock fzpos-stock" style="font-weight:700">' . esc_html( wc_stock_amount( $p->get_stock_quantity() ) . ' in stock' ) . '</p>';
+}, 99, 2 );
