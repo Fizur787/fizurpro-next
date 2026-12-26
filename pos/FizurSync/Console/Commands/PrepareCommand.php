@@ -24,6 +24,8 @@ class PrepareCommand extends Command
             'ns_currency_symbol' => '৳', 'ns_currency_iso' => 'BDT', 'ns_currency_position' => 'before', 'ns_currency_precision' => '0',
             'ns_currency_prefered' => 'symbol', 'ns_currency_thousand_separator' => ',', 'ns_currency_decimal_separator' => '.',
             'ns_datetime_timezone' => 'Asia/Dhaka', 'ns_pos_order_types' => [ 'takeaway' ], 'ns_pos_show_quantity' => 'yes',
+            'ns_pos_hide_empty_categories' => 'no', // a category that only holds folders counts as empty
+            'ns_pos_force_autofocus' => 'yes', // scanned barcodes go straight into the sale
             'ns_telemetry_last_sent' => '2099-01-01 00:00:00', // no usage reports to the NexoPOS makers
         ] as $key => $value ) {
             ns()->option->set( $key, $value );

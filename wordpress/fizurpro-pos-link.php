@@ -2,7 +2,7 @@
 /**
  * Plugin Name: FizurPro POS link
  * Description: Keeps the stock of linked WooCommerce products in step with FizurPro POS and saves new POS customers as CRM leads. Only products with the meta _fzpos_link are touched.
- * Version: 1.1.0
+ * Version: 1.2.1
  * Author: FizurPro
  *
  * Install as a must-use plugin: wp-content/mu-plugins/fizurpro-pos-link.php
@@ -13,6 +13,8 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 function fzpos_sign( $time, $body ) { return hash_hmac( 'sha256', $time . '.' . $body, (string) get_option( 'fzpos_secret' ) ); }
 
 function fzpos_allowed( WP_REST_Request $r ) {
+	do_action( 'litespeed_control_set_nocache', 'FizurPro POS link' ); // a cached answer would be old, and would skip this check
+	if ( ! headers_sent() ) { header( 'X-LiteSpeed-Cache-Control: no-cache' ); header( 'Cache-Control: no-store, private' ); }
 	$t = (string) $r->get_header( 'x_fz_time' );
 	return strlen( (string) get_option( 'fzpos_secret' ) ) >= 32 && ctype_digit( $t ) && abs( time() - (int) $t ) <= 300
 		&& hash_equals( fzpos_sign( $t, (string) $r->get_body() ), (string) $r->get_header( 'x_fz_signature' ) );
@@ -30,11 +32,14 @@ add_action( 'rest_api_init', function () {
 
 function fzpos_products() {
 	$out = array();
-	foreach ( wc_get_products( array( 'limit' => 200, 'status' => 'publish', 'type' => 'simple', 'meta_key' => '_fzpos_link', 'meta_value' => '1' ) ) as $p ) { // phpcs:ignore
+	foreach ( wc_get_products( array( 'limit' => 200, 'status' => 'publish', 'type' => array( 'simple', 'variation' ), 'meta_key' => '_fzpos_link', 'meta_value' => '1' ) ) as $p ) { // phpcs:ignore
 		if ( ! $p->get_sku() || ! $p->managing_stock() ) { continue; }
-		$terms = wp_get_post_terms( $p->get_id(), 'product_cat', array( 'fields' => 'names' ) );
+		$parent = $p->is_type( 'variation' ) ? wc_get_product( $p->get_parent_id() ) : null; // a size or colour of a product
+		if ( $p->is_type( 'variation' ) && ( ! $parent || 'publish' !== $parent->get_status() ) ) { continue; }
+		$option = $parent ? html_entity_decode( wp_strip_all_tags( wc_get_formatted_variation( $p, true, false ) ) ) : '';
+		$terms  = wp_get_post_terms( $parent ? $parent->get_id() : $p->get_id(), 'product_cat', array( 'fields' => 'names' ) );
 		$out[] = array(
-			'sku' => $p->get_sku(), 'name' => $p->get_name(), 'price' => (float) $p->get_price(), 'quantity' => max( 0, (float) $p->get_stock_quantity() ),
+			'sku' => $p->get_sku(), 'barcode' => (string) ( ( method_exists( $p, 'get_global_unique_id' ) ? $p->get_global_unique_id() : '' ) ?: $p->get_meta( '_ks_barcode' ) ), 'name' => $parent ? trim( $parent->get_name() . ' ' . $option ) : $p->get_name(), 'group' => $parent ? $parent->get_name() : '', 'price' => (float) $p->get_price(), 'quantity' => max( 0, (float) $p->get_stock_quantity() ),
 			'category' => is_array( $terms ) && $terms ? html_entity_decode( $terms[0] ) : 'Shop',
 			'image' => $p->get_image_id() ? (string) wp_get_attachment_image_url( $p->get_image_id(), 'medium' ) : '',
 		);
@@ -81,14 +86,33 @@ function fzpos_customer( WP_REST_Request $r ) {
 /**
  * Shop -> POS. WooCommerce reports the new quantity, not the change, so the last known quantity is kept in _fzpos_qty.
  */
-add_action( 'woocommerce_product_set_stock', function ( $p ) {
+function fzpos_stock_changed( $p ) {
 	if ( '1' !== (string) get_post_meta( $p->get_id(), '_fzpos_link', true ) ) { return; }
 	$now = (float) $p->get_stock_quantity();
 	$old = get_post_meta( $p->get_id(), '_fzpos_qty', true );
 	update_post_meta( $p->get_id(), '_fzpos_qty', $now );
 	if ( ! empty( $GLOBALS['fzpos_muted'] ) || '' === $old || (float) $old === $now ) { return; }
 	fzpos_queue( array( 'event_id' => 'shop-' . wp_generate_uuid4(), 'sku' => $p->get_sku(), 'change' => $now - (float) $old, 'reason' => 'shop' ) );
-} );
+}
+add_action( 'woocommerce_product_set_stock', 'fzpos_stock_changed' );
+add_action( 'woocommerce_variation_set_stock', 'fzpos_stock_changed' ); // sizes and colours
+
+/**
+ * Links a product, or every size and colour of it, to the POS: wp eval 'print_r( fzpos_link( 130 ) );'
+ * Then run "php artisan fizursync:import" on the POS. Items without a SKU or a tracked stock number are left out.
+ */
+function fzpos_link( $id ) {
+	$p    = wc_get_product( $id );
+	$done = array( 'linked' => array(), 'left_out' => array() );
+	foreach ( $p && $p->is_type( 'variable' ) ? array_map( 'wc_get_product', $p->get_children() ) : array( $p ) as $item ) {
+		if ( ! $item ) { continue; }
+		if ( ! $item->get_sku( 'edit' ) || true !== $item->get_manage_stock() ) { $done['left_out'][] = $item->get_id(); continue; }
+		update_post_meta( $item->get_id(), '_fzpos_qty', (float) $item->get_stock_quantity() );
+		update_post_meta( $item->get_id(), '_fzpos_link', '1' );
+		$done['linked'][ $item->get_sku() ] = $item->get_stock_quantity();
+	}
+	return $done;
+}
 
 function fzpos_queue( $msg ) {
 	if ( empty( $GLOBALS['fzpos_out'] ) ) { add_action( 'shutdown', 'fzpos_send_all', 100 ); }
