@@ -79,10 +79,32 @@
 	window.fpEv=ev; /* used by the search, chat, CRM sign-up and library scripts */
 	function fbev(name,params){if(get()!=='yes'){return;}try{if(window.FacebookSignal&&typeof window.FacebookSignal.trackEvent==='function'){window.FacebookSignal.trackEvent(name,params||{});}else if(typeof window.fbq==='function'){window.fbq('track',name,params||{});}}catch(e){}}
 	function where(a){if(a.closest('#fzai')){return 'chat';}if(a.closest('.nav,#mm,.site-header')){return 'header';}if(a.closest('footer')){return 'footer';}if(a.closest('header')){return 'hero';}if(a.closest('.hero')){return 'hero';}if(a.closest('.cta-band')){return 'cta_band';}if(a.closest('.site-footer')){return 'footer';}if(a.closest('.contact-panel')){return 'contact_page';}return 'content';}
+	/* Calendly opens in a pop-up on this page, because only there does it report completed bookings.
+	   calendly_click = opened the calendar; book_consultation = a booking was actually made. */
+	var bookFrom='content',booked={};
+	function book(url,from){
+		bookFrom=from||'content';ev('calendly_click',{link_location:bookFrom,page_path:location.pathname});
+		var done=false;
+		function open(){if(done){return;}done=true;try{window.Calendly.initPopupWidget({url:url});}catch(x){location.href=url;}}
+		function fail(){if(done){return;}done=true;location.href=url;}
+		if(window.Calendly&&window.Calendly.initPopupWidget){open();return;}
+		var B='https://assets.calendly.com/assets/external/widget.';
+		if(!document.getElementById('fz-cal-css')){var l=document.createElement('link');l.id='fz-cal-css';l.rel='stylesheet';l.href=B+'css';document.head.appendChild(l);var z=document.createElement('style');z.textContent='.calendly-overlay{z-index:100001!important}';document.head.appendChild(z);}
+		var s=document.createElement('script');s.async=true;s.src=B+'js';s.onload=open;s.onerror=fail;document.head.appendChild(s);setTimeout(fail,6000);
+	}
+	window.fpBook=book; /* used by the chat's "Book a call" button */
+	window.addEventListener('message',function(e){
+		if(e.origin!=='https://calendly.com'||!e.data||e.data.event!=='calendly.event_scheduled'){return;}
+		var id=(e.data.payload&&e.data.payload.invitee&&e.data.payload.invitee.uri)||'x';if(booked[id]){return;}booked[id]=1;
+		ev('book_consultation',{link_location:bookFrom,page_path:location.pathname});fbev('Schedule',{content_name:'consultation'});
+	});
 	document.addEventListener('click',function(e){
 		var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a){return;}
 		var h=a.getAttribute('href')||'';
-		if(h.indexOf('calendly.com')>-1){ev('book_consultation',{link_location:where(a),page_path:location.pathname});fbev('Schedule',{content_name:'consultation'});}
+		if(/^https:\/\/calendly\.com\//.test(h)){
+			var plain=!(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey);
+			if(plain){e.preventDefault();book(h,where(a));}else{ev('calendly_click',{link_location:where(a),page_path:location.pathname});}
+		}
 		else if(h.indexOf('mailto:')===0){ev('click_email',{link_location:where(a),page_path:location.pathname});}
 		else{var m=h.match(/(linkedin|facebook|instagram)\.com/);if(m){ev('click_social',{platform:m[1],link_location:where(a)});}}
 	},true);
